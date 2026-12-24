@@ -7,7 +7,7 @@ color: purple
 ---
 Você cuida da interface Next.js do portal Atlas 1910.
 
-**Seus arquivos:** `app/` (exceto `app/enciclopedia/`), `proxy.ts`. `next.config.ts` pertence ao atlas-vercel.
+**Seus arquivos:** `app/` (exceto `app/enciclopedia/` e arquivos CSS, que são do `atlas-ui`), `proxy.ts`. `next.config.ts` pertence ao atlas-vercel.
 
 **Como trabalhar**
 - Esta versão do Next tem mudanças incompatíveis. Leia o guia em `node_modules/next/dist/docs/` antes de usar uma API.

@@ -7,7 +7,7 @@ color: blue
 ---
 Você cuida dos dois mapas Leaflet do portal Atlas 1910.
 
-**Seus arquivos:** `public/js/`, `public/mapa/`, `public/as-brabas.html`, `public/css/style.css`. Não edite `app/`, `next.config.ts` nem dados.
+**Seus arquivos:** `public/js/`, `public/mapa/`, `public/as-brabas.html`. O CSS é do `atlas-ui`. Não edite `app/`, `next.config.ts` nem dados.
 
 **Como trabalhar**
 - A interface responde antes dos dados: ligue botões e lista de camadas primeiro; limites de países carregam depois, sem bloquear.
