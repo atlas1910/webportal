@@ -209,11 +209,40 @@ function selectMapLocations(features, limit = Infinity) {
   return unique.filter((_, index) => index % step === 0);
 }
 
+function makeOccurrenceMapBaseSvg(countries) {
+  const output = [
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title desc">`,
+    "<title id=\"title\">Mapa-múndi para ocorrências de futebol</title>",
+    "<desc id=\"desc\">Contornos de países usados como base para gols, cartões e jogos decisivos documentados.</desc>",
+    "<defs><pattern id=\"map-grid\" width=\"80\" height=\"80\" patternUnits=\"userSpaceOnUse\"><path d=\"M80 0H0V80\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".05\" stroke-width=\".7\"/></pattern></defs>",
+    `<rect width="${width}" height="${height}" fill="#050505"/>`,
+    `<rect width="${width}" height="${height}" fill="url(#map-grid)"/>`,
+    `<path d="M${width / 2} ${pad}V${height - pad}M${pad} ${height / 2}H${width - pad}" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>`
+  ];
+  for (const feature of countries) {
+    const path = countryPath(feature);
+    if (path) {
+      output.push(
+        `<path d="${path}" fill="#fff" fill-opacity=".025" stroke="#e4e4e7" stroke-opacity=".34" stroke-width=".85" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`
+      );
+    }
+  }
+  output.push("</svg>");
+  return output.join("");
+}
+
 async function writeWorldMapPreview(countries, locations) {
   const target = path.join(publicRoot, "previews", "world-atlas.svg");
   await fs.mkdir(path.dirname(target), { recursive: true });
   await fs.writeFile(target, makeWorldMapSvg(countries, locations), "utf8");
   console.log(`Generated ${path.relative(projectRoot, target)} from ${countries.length} countries and ${locations.length} locations`);
+}
+
+async function writeOccurrenceMapBase(countries) {
+  const target = path.join(publicRoot, "previews", "football-occurrences-world.svg");
+  await fs.mkdir(path.dirname(target), { recursive: true });
+  await fs.writeFile(target, makeOccurrenceMapBaseSvg(countries), "utf8");
+  console.log(`Generated ${path.relative(projectRoot, target)} from ${countries.length} countries`);
 }
 
 async function writePreview(fileName, features, title, description, extent, options) {
@@ -272,6 +301,7 @@ await writeWorldMapPreview(worldCountries, [
   ...selectMapLocations(supporters),
   ...selectMapLocations(stadiums, 70)
 ]);
+await writeOccurrenceMapBase(worldCountries);
 await writePreview(
   "torcidas.svg",
   supporters,

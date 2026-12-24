@@ -4,11 +4,13 @@ import Image from "next/image";
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <span>ATLAS1910 - Acervo Cartográfico do Corinthians</span>
+      <span>ATLAS1910 · Atlas Geográfico e Atlas Histórico do Corinthians</span>
       <span>
-        <Link href="/acervo/">Sobre o acervo</Link>
+        <Link href="/sccp-principal/" prefetch={false}>Atlas Geográfico</Link>
         {" · "}
-        <Link href="/sccp-principal/" prefetch={false}>Abrir o mapa</Link>
+        <Link href="/enciclopedia/">Atlas Histórico</Link>
+        {" · "}
+        <Link href="/acervo/">Sobre o acervo</Link>
       </span>
       <nav className="atlas-social-links" aria-label="Redes sociais do ATLAS1910">
         <a

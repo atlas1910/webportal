@@ -6,17 +6,17 @@ import { SiteHeader } from "./components/SiteHeader";
 import { siteUrl } from "./site-config";
 
 export const metadata: Metadata = {
-  title: "História do Corinthians em mapas: acervo ATLAS1910",
+  title: "Atlas Geográfico e Histórico do Corinthians | ATLAS1910",
   description:
-    "Explore a história espacial do Corinthians: estádios, estatísticas, deslocamentos, competições e a presença da Fiel pelo mundo.",
+    "Explore o Corinthians em mapas no Atlas Geográfico e conheça personagens, acontecimentos e fontes no Atlas Histórico do ATLAS1910.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "ATLAS1910 - História do Corinthians em mapas",
+    title: "ATLAS1910: Atlas Geográfico e Atlas Histórico do Corinthians",
     description:
-      "Um acervo cartográfico para explorar estádios, partidas, competições e temáticas corinthianas.",
+      "Do mapa de estádios, partidas e competições às histórias de personagens corinthianos documentadas no acervo.",
     url: "/",
     images: [{ url: "/opengraph-image/", alt: "ATLAS1910 - História do Corinthians em mapas" }]
   }
@@ -68,7 +68,7 @@ export default function Home() {
     name: "ATLAS1910",
     url: siteUrl,
     description:
-      "Acervo cartográfico para explorar a história espacial do Sport Club Corinthians Paulista.",
+      "Projeto dividido entre o Atlas Geográfico, com mapas e dados espaciais do Corinthians, e o Atlas Histórico, com personagens, acontecimentos e fontes documentais.",
     inLanguage: "pt-BR",
     publisher: {
       "@type": "Organization",
@@ -102,25 +102,32 @@ export default function Home() {
             />
           </div>
           <div className="hero-content">
-            <span className="eyebrow">Acervo cartográfico · Desde 1910</span>
+            <span className="eyebrow">Atlas Geográfico · Atlas Histórico · Desde 1910</span>
             <h1 id="hero-title">
               O Corinthians visto em mapa
               <br />
               <span>e sob uma perspectiva espacial.</span>
             </h1>
             <p className="hero-copy">
-              O Atlas é um compilado de mapas autorais que espacializam dados e histórias do clube. São materiais que exploram partidas, competições e a presença da Fiel Torcida.
+              O ATLAS1910 reúne duas formas de conhecer a história do Corinthians:
+              o Atlas Geográfico organiza mapas e dados espaciais; o Atlas
+              Histórico apresenta personagens, acontecimentos e referências do
+              acervo.
             </p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/sccp-principal/" prefetch={false}>
-                Explorar o mapa principal <span className="button-arrow" aria-hidden="true">↗</span>
+                Abrir o Atlas Geográfico <span className="button-arrow" aria-hidden="true">↗</span>
               </Link>
               <a className="button button-brabas" href="/as-brabas/">
                 As Brabas
               </a>
+              <Link className="button" href="/enciclopedia/">
+                Explorar o Atlas Histórico
+              </Link>
             </div>
             <p className="hero-note">
-              Selecione uma temática para abrir o mapa diretamente na camada correspondente.
+              O Atlas Geográfico é o mapa interativo; o Atlas Histórico é a
+              enciclopédia documental e editorial do Corinthians.
             </p>
           </div>
         </section>
@@ -160,6 +167,23 @@ export default function Home() {
                 <span className="topic-cta">Abrir esta temática <span aria-hidden="true">↗</span></span>
               </Link>
             ))}
+          </div>
+        </section>
+
+        <section className="content-section" aria-labelledby="encyclopedia-title">
+          <div className="encyclopedia-home-feature">
+            <div>
+              <span className="eyebrow">Atlas Histórico · Memória corinthiana</span>
+              <h2 id="encyclopedia-title">Histórias e personagens do Corinthians</h2>
+              <p>
+                Consulte perfis de jogadores, fundadores, dirigentes, torcedores
+                e outras figuras. Os artigos relacionam trajetórias e
+                acontecimentos a livros, páginas e registros identificados.
+              </p>
+            </div>
+            <Link className="button button-primary" href="/enciclopedia/">
+              Entrar no Atlas Histórico <span className="button-arrow" aria-hidden="true">↗</span>
+            </Link>
           </div>
         </section>
 

@@ -26,28 +26,31 @@ const specialGothic = Special_Gothic_Expanded_One({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ATLAS1910 | História do Corinthians em mapas",
+    default: "ATLAS1910 | Atlas Geográfico e Histórico do Corinthians",
     template: "%s | ATLAS1910"
   },
   description:
-    "Explore a história do Corinthians por mapas, estádios, partidas, competições e trajetórias da Fiel desde 1910.",
+    "Explore o Corinthians em duas perspectivas: mapas e dados no Atlas Geográfico; personagens, acontecimentos e memória no Atlas Histórico.",
   applicationName: "ATLAS1910",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "ATLAS1910 | História do Corinthians em mapas",
+    title: "ATLAS1910 | Atlas Geográfico e Histórico do Corinthians",
     description:
-      "Um acervo cartográfico para explorar estádios, partidas, competições e a presença corinthiana pelo mundo.",
+      "Conheça os mapas do Corinthians no Atlas Geográfico e as histórias, personagens e fontes do Atlas Histórico.",
     url: "/",
-    images: [{ url: "/opengraph-image/", alt: "ATLAS1910 - História do Corinthians em mapas" }]
+    images: [{
+      url: "/opengraph-image/",
+      alt: "ATLAS1910 - Atlas Geográfico e Atlas Histórico do Corinthians"
+    }]
   },
   twitter: {
     card: "summary_large_image",
-    title: "ATLAS1910 | História do Corinthians em mapas",
+    title: "ATLAS1910 | Atlas Geográfico e Histórico do Corinthians",
     description:
-      "Explore a história espacial do Corinthians e descubra o acervo cartográfico.",
+      "Explore o Atlas Geográfico e o Atlas Histórico do Corinthians: mapas, personagens, partidas e memória do clube.",
     images: ["/opengraph-image/"]
   },
   robots: { index: true, follow: true, "max-image-preview": "large" },

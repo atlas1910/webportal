@@ -1,0 +1,1036 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": "corinthians_unificado.sqlite",
+  "catalogId": "REVISTA_CORINTHIANS",
+  "occurrenceCount": 29,
+  "occurrences": [
+    {
+      "id": "RC-E001",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1931",
+      "title": "Corinthians foi campeão dos quadros secundários de bola ao cesto em 1931",
+      "type": "título / basquetebol",
+      "summary": "A edição comemorativa dos 27 anos apresenta o Corinthians como campeão dos quadros secundários da Federação Paulista de Bola ao Cesto em 1931. A página não informa placar nem identifica os adversários da campanha.",
+      "confidence": "high",
+      "uncertainty": "O periódico não fornece detalhes dos jogos nesta passagem.",
+      "pages": "PDF p. 2",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Quadro de títulos e conquistas na página esquerda do PDF, em edição identificada pela capa como 27º aniversário.",
+          "uncertainty": "O periódico não fornece detalhes dos jogos nesta passagem.",
+          "pdfPages": [
+            "2"
+          ],
+          "printedPages": []
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E002",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1936",
+      "title": "Primeiro quadro do Corinthians conquistou o título de bola ao cesto em 1936",
+      "type": "título / basquetebol",
+      "summary": "O quadro de conquistas da edição comemorativa informa que o primeiro quadro do Corinthians foi campeão absoluto da Federação Paulista de Bola ao Cesto em 1936.",
+      "confidence": "high",
+      "uncertainty": "A revista não detalha o formato ou os resultados do campeonato nesta passagem.",
+      "pages": "PDF p. 2",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Quadro de títulos e conquistas na página esquerda do PDF.",
+          "uncertainty": "A revista não detalha o formato ou os resultados do campeonato nesta passagem.",
+          "pdfPages": [
+            "2"
+          ],
+          "printedPages": []
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E003",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Por volta de 1933",
+      "title": "Matéria retrospectiva situa o início recente do atletismo corinthiano por volta de 1933",
+      "type": "modalidade / atletismo",
+      "summary": "Em matéria publicada na edição comemorativa, Ary Silva afirma que o interesse do Corinthians pelo atletismo surgiu quatro anos antes, em 1933, durante a gestão de Alfredo Schürig. A passagem permite situar o início da modalidade aproximadamente nesse ano, mas não fornece uma data de fundação formal da seção.",
+      "confidence": "high",
+      "uncertainty": "Relato retrospectivo publicado quatro anos depois; não equivale a uma ata de criação da modalidade.",
+      "pages": "p. 22",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "reprinted_newspaper_article",
+          "citation": null,
+          "evidence": "Matéria intitulada “O Athletismo no Sport Club Corinthians Paulista”, assinada por Ary Silva e identificada como proveniente do Diário de S. Paulo; o texto situa o surgimento do interesse pela prática em 1933.",
+          "uncertainty": "Relato retrospectivo publicado quatro anos depois; não equivale a uma ata de criação da modalidade.",
+          "pdfPages": [
+            "11"
+          ],
+          "printedPages": [
+            "22"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Alfredo Schürig",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "alfredo-schurig-rc-p002",
+          "name": "Alfredo Schürig",
+          "categories": []
+        }
+      ]
+    },
+    {
+      "id": "RC-E004",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1937",
+      "title": "Edição comemorativa registra diferentes modalidades e departamentos esportivos do clube",
+      "type": "estrutura esportiva / modalidades",
+      "summary": "A edição lista departamentos ou direções de futebol, futebol juvenil, bola ao cesto, atletismo, remo, ginástica, natação e volley, além de descrever campo de futebol, quadras, campo de atletismo e atividades de regatas e recreação no espaço esportivo do Parque São Jorge. Trata-se de um retrato institucional da época, não das datas de criação de cada modalidade.",
+      "confidence": "high",
+      "uncertainty": "A lista não é apresentada como relação completa de todas as modalidades praticadas.",
+      "pages": "PDF p. 2",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Diretoria e Departamento Technico aparecem na página esquerda; a matéria “Vinte e sete annos...” descreve as instalações na página direita.",
+          "uncertainty": "A lista não é apresentada como relação completa de todas as modalidades praticadas.",
+          "pdfPages": [
+            "2"
+          ],
+          "printedPages": []
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E005",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Março de 1937",
+      "title": "Corinthians venceu a segunda disputa da Taça Alfredo Schürig no atletismo",
+      "type": "competição / atletismo",
+      "summary": "Segundo a matéria de atletismo, o Corinthians obteve vantagem de 48 pontos sobre a A. A. Além de Esportes na segunda disputa da Taça Alfredo Schürig. Como o adversário havia vencido a primeira disputa por 38 pontos, o periódico afirma que o Corinthians passou a vencer a taça por 10 pontos no acumulado.",
+      "confidence": "high",
+      "uncertainty": "A quarta e última disputa ainda era anunciada como futura no texto.",
+      "pages": "p. 23",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "reprinted_newspaper_article",
+          "citation": null,
+          "evidence": "Matéria de Ary Silva descreve a segunda disputa da taça e diferencia a vantagem daquela disputa do resultado acumulado.",
+          "uncertainty": "A quarta e última disputa ainda era anunciada como futura no texto.",
+          "pdfPages": [
+            "11"
+          ],
+          "printedPages": [
+            "23"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Associação Atlética Além de Esportes",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E006",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "11 de julho de 1937",
+      "title": "A. A. Além de Esportes venceu o Corinthians por um ponto na terceira disputa da taça",
+      "type": "competição / atletismo",
+      "summary": "Na terceira disputa da Taça Alfredo Schürig, a A. A. Além de Esportes venceu o Corinthians por 165 a 164 pontos. A revista observa que o Corinthians continuou com o troféu por causa da vantagem acumulada na disputa anterior.",
+      "confidence": "high",
+      "uncertainty": "O texto prevê uma quarta e última disputa para novembro, sem registrar aqui seu resultado.",
+      "pages": "p. 23",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "reprinted_newspaper_article",
+          "citation": null,
+          "evidence": "A matéria registra a terceira disputa em 11 de julho, o resultado de 165 a 164 e a manutenção temporária do troféu pelo Corinthians.",
+          "uncertainty": "O texto prevê uma quarta e última disputa para novembro, sem registrar aqui seu resultado.",
+          "pdfPages": [
+            "11"
+          ],
+          "printedPages": [
+            "23"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Associação Atlética Além de Esportes",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E007",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "18 de julho de 1937",
+      "title": "Infantis e juvenis corinthianos venceram torneio da L. P. A. com 285 pontos",
+      "type": "competição juvenil / atletismo",
+      "summary": "A matéria informa que os atletas infantis e juvenis do Corinthians conquistaram o primeiro posto no torneio da L. P. A., com 285 pontos, contra 105 do segundo colocado.",
+      "confidence": "high",
+      "uncertainty": "A edição usa a sigla L. P. A. sem expandi-la nesta passagem.",
+      "pages": "p. 23",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "reprinted_newspaper_article",
+          "citation": null,
+          "evidence": "A matéria de Ary Silva atribui a vitória aos atletas infantis e juvenis do clube e fornece as pontuações.",
+          "uncertainty": "A edição usa a sigla L. P. A. sem expandi-la nesta passagem.",
+          "pdfPages": [
+            "11"
+          ],
+          "printedPages": [
+            "23"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E008",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "4 de agosto de 1937",
+      "title": "Oito atletas representaram o Corinthians no campeonato de estreantes de atletismo",
+      "type": "competição / atletismo",
+      "summary": "No campeonato de estreantes da Federação Paulista de Atletismo, o Corinthians apresentou oito atletas e terminou em quinto lugar. A matéria afirma que a equipe venceu representantes do S. C. Germania, A. A. Além de Esportes, Palestra Itália, S. C. Syrio e Campineiro.",
+      "confidence": "high",
+      "uncertainty": "A matéria é assinada por Ary Silva, do Diário de S. Paulo.",
+      "pages": "p. 23, 24",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "reprinted_newspaper_article",
+          "citation": null,
+          "evidence": "O campeonato é datado de 4 de agosto na página impressa 23; a página 24 informa o número de atletas, a quinta colocação e os adversários derrotados.",
+          "uncertainty": "A matéria é assinada por Ary Silva, do Diário de S. Paulo.",
+          "pdfPages": [
+            "11",
+            "12"
+          ],
+          "printedPages": [
+            "23",
+            "24"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Associação Atlética Além de Esportes",
+        "Campineiro",
+        "Palestra Itália",
+        "S. C. Germania",
+        "S. C. Syrio",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E009",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "15 de abril de 1937",
+      "title": "Praça de esportes do Parque São Jorge tornou-se propriedade definitiva do clube",
+      "type": "patrimônio / instalações",
+      "summary": "A edição comemorativa afirma que, em 15 de abril de 1937, a praça de esportes do Parque São Jorge passou a ser propriedade definitiva do Sport Club Corinthians Paulista.",
+      "confidence": "high",
+      "uncertainty": "O periódico não reproduz o instrumento jurídico da transferência nesta passagem.",
+      "pages": "p. 24",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Texto na página impressa 24 declara a data e a mudança da situação patrimonial.",
+          "uncertainty": "O periódico não reproduz o instrumento jurídico da transferência nesta passagem.",
+          "pdfPages": [
+            "12"
+          ],
+          "printedPages": [
+            "24"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E010",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1937 (parcial, à época da edição)",
+      "title": "Teleco liderava a artilharia do Campeonato Paulista com 12 gols",
+      "type": "futebol / artilharia",
+      "summary": "Ao comentar a campanha corinthiana no certame da Liga Paulista de Futebol, a revista identifica Uriel Fernandes, conhecido como Teleco, como líder dos artilheiros e informa que ele havia marcado 12 gols até aquele momento.",
+      "confidence": "high",
+      "uncertainty": "É um total parcial no momento da publicação, não o total definitivo da temporada.",
+      "pages": "p. 5",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A seção de resultados da página impressa 5 identifica Uriel Fernandes como Teleco e registra 12 gols.",
+          "uncertainty": "É um total parcial no momento da publicação, não o total definitivo da temporada.",
+          "pdfPages": [
+            "3"
+          ],
+          "printedPages": [
+            "5"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista",
+        "Uriel Fernandes (Teleco)"
+      ],
+      "people": [
+        {
+          "slug": "uriel-fernandes-teleco-rc-p005",
+          "name": "Uriel Fernandes (Teleco)",
+          "categories": [
+            "jogador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E011",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1937 (edição comemorativa)",
+      "title": "Anúncio da revista afirma que o clube oferecia onze modalidades esportivas",
+      "type": "modalidades / estrutura esportiva",
+      "summary": "Um anúncio publicado na edição afirma que o clube contava com onze modalidades diferentes e convida os associados a se inscreverem. O anúncio não enumera quais eram as onze modalidades.",
+      "confidence": "high",
+      "uncertainty": "O número é uma declaração publicitária da época; a lista completa das modalidades não aparece no anúncio.",
+      "pages": "p. 10",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Anúncio na página impressa 10 declara onze modalidades esportivas.",
+          "uncertainty": "O número é uma declaração publicitária da época; a lista completa das modalidades não aparece no anúncio.",
+          "pdfPages": [
+            "6"
+          ],
+          "printedPages": [
+            "10"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E012",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Fevereiro de 1950",
+      "title": "Revista oficial afirma que o Corinthians tinha 25 mil associados",
+      "type": "quadro associativo",
+      "summary": "No artigo “Honra em ser Corinthiano!”, a edição nº 4 declara que o quadro associativo do clube chegava a 25 mil pessoas. A revista não apresenta método ou documentação da contagem; o catálogo preserva a afirmação editorial, sem tratá-la como número verificado independentemente.",
+      "confidence": "high",
+      "uncertainty": "Número atribuído ao periódico; sem contagem ou método independente apresentado.",
+      "pages": "PDF p. 2",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Artigo “Honra em ser Corinthiano!” afirma que o quadro associativo chegava a 25 mil.",
+          "uncertainty": "Número atribuído ao periódico; sem contagem ou método independente apresentado.",
+          "pdfPages": [
+            "2"
+          ],
+          "printedPages": []
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E013",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "21 de julho de 1928",
+      "title": "Bola ao cesto do Corinthians venceu seu primeiro jogo interestadual em 1928",
+      "type": "partida / basquetebol",
+      "summary": "O retrospecto publicado na edição de 1933 identifica como primeiro jogo interestadual da equipe de bola ao cesto do Corinthians a vitória por 20 a 2 sobre o América F. C. do Rio, em 21 de julho de 1928. O registro preserva a afirmação retrospectiva da revista e a denominação do adversário conforme a fonte.",
+      "confidence": "high",
+      "uncertainty": "Informação retrospectiva publicada em 1933; o adversário é mantido com a forma nominal usada pela revista, sem fusão automática com entidades homônimas.",
+      "pages": "p. 14",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Retrospecto de jogos de bola ao cesto aponta a partida de 21 de julho de 1928 contra o América F. C. do Rio, por 20 a 2, como o primeiro jogo interestadual do clube.",
+          "uncertainty": "Informação retrospectiva publicada em 1933; o adversário é mantido com a forma nominal usada pela revista, sem fusão automática com entidades homônimas.",
+          "pdfPages": [
+            "9"
+          ],
+          "printedPages": [
+            "14"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "América F. C. do Rio",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E014",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Até 31 de agosto de 1933",
+      "title": "Gráfico da revista registra 3.615 associados ao Corinthians até agosto de 1933",
+      "type": "estatística / quadro associativo",
+      "summary": "Um gráfico do quadro de sócios, cobrindo 1928 a 1933, registra 3.615 associados em 1933 e indica que a série vai até 31 de agosto. O número é atribuído à revista; não há documentação de auditoria independente no exemplar.",
+      "confidence": "high",
+      "uncertainty": "Contagem divulgada pelo periódico, sem método de apuração ou confirmação independente apresentados.",
+      "pages": "p. 20",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Gráfico intitulado como demonstrativo do quadro de sócios de 1928 a 1933; a barra de 1933 está anotada com 3.615 e a nota indica dados até 31 de agosto.",
+          "uncertainty": "Contagem divulgada pelo periódico, sem método de apuração ou confirmação independente apresentados.",
+          "pdfPages": [
+            "13"
+          ],
+          "printedPages": [
+            "20"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E015",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "9 de abril de 1933",
+      "title": "Seção de atletismo filiou-se à federação e competiu pela primeira vez em abril de 1933",
+      "type": "marco / atletismo",
+      "summary": "A revista relata que a seção de atletismo começou no início de fevereiro de 1933, filiou-se à Federação Paulista de Atletismo em março e competiu pela primeira vez no atletismo paulista em 9 de abril, com uma equipe de vinte atletas. O relato não apresenta ata ou documento formal de fundação.",
+      "confidence": "high",
+      "uncertainty": "Relato publicado no periódico; a página citada não fornece número impresso legível nem documento administrativo de fundação.",
+      "pages": "PDF p. 12",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A matéria sobre o progresso do atletismo afirma que a seção começou em fevereiro, filiou-se à federação em março e estreou na competição paulista em 9 de abril com vinte atletas.",
+          "uncertainty": "Relato publicado no periódico; a página citada não fornece número impresso legível nem documento administrativo de fundação.",
+          "pdfPages": [
+            "12"
+          ],
+          "printedPages": []
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E016",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "2 de abril de 1933",
+      "title": "Revista lista Theodomiro de Andrade como recordista interno do arremesso do dardo",
+      "type": "recorde / atletismo",
+      "summary": "A tabela de recordes internos do Corinthians lista Theodomiro de Andrade no arremesso do dardo, com data de 2 de abril de 1933 e resultado grafado como “51 mt. 540”. O catálogo preserva a notação do periódico sem convertê-la para evitar interpretação indevida.",
+      "confidence": "high",
+      "uncertainty": "A unidade e a grafia numérica são mantidas como impressas; a revista também o chama de recordista da classe de estreantes, mas esta entrada se limita ao registro da tabela interna.",
+      "pages": "p. 26",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A tabela “Recordes Internos do Corinthians Paulista” relaciona a prova de arremesso do dardo a Theodomiro de Andrade, com data 2/4/1933 e resultado impresso “51 mt. 540”.",
+          "uncertainty": "A unidade e a grafia numérica são mantidas como impressas; a revista também o chama de recordista da classe de estreantes, mas esta entrada se limita ao registro da tabela interna.",
+          "pdfPages": [
+            "14"
+          ],
+          "printedPages": [
+            "26"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista",
+        "Theodomiro de Andrade"
+      ],
+      "people": [
+        {
+          "slug": "theodomiro-de-andrade",
+          "name": "Theodomiro de Andrade",
+          "categories": [
+            "atleta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E017",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "6 de agosto de 1933",
+      "title": "Pedro Lima estabeleceu recorde de 300 metros na primeira vitória oficial do atletismo",
+      "type": "competição e recorde / atletismo",
+      "summary": "A matéria relata que o Corinthians obteve sua primeira vitória oficial no atletismo em um torneio realizado em 6 de agosto de 1933. No mesmo relato, Pedro Lima é apontado como autor de novo recorde dos estreantes na prova de 300 metros, com tempo impresso como 37 segundos e 8 décimos.",
+      "confidence": "high",
+      "uncertainty": "Resultado e recorde são atribuídos ao relato da revista; o tempo é mantido conforme a notação impressa.",
+      "pages": "p. 24",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A matéria atribui a primeira vitória oficial do atletismo corinthiano ao torneio de 6 de agosto e registra Pedro Lima como recordista dos estreantes nos 300 metros, com tempo “37\" 8/10”.",
+          "uncertainty": "Resultado e recorde são atribuídos ao relato da revista; o tempo é mantido conforme a notação impressa.",
+          "pdfPages": [
+            "15"
+          ],
+          "printedPages": [
+            "24"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Pedro Lima",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "pedro-lima-rc-p011",
+          "name": "Pedro Lima",
+          "categories": [
+            "atleta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E018",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Até setembro de 1940; ano da competição não indicado",
+      "title": "Hilda Coltro foi vice-campeã brasileira adulta dos 200 metros peito",
+      "type": "título / natação",
+      "summary": "A seção de natação da edição especial identifica Hilda Coltro como vice-campeã brasileira adulta nos 200 metros peito. A matéria afirma que ela ficou sete segundos atrás de Maria Lenk, mas não informa o ano da prova.",
+      "confidence": "high",
+      "uncertainty": "O exemplar não informa a data ou o ano da competição; o fato é atribuído à revista.",
+      "pages": "p. 32",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Na matéria “A Natação do Corinthians”, Hilda Coltro é apresentada como vice-campeã brasileira de adultos nos 200 metros nado de peito; o texto informa diferença de sete segundos em relação a Maria Lenk.",
+          "uncertainty": "O exemplar não informa a data ou o ano da competição; o fato é atribuído à revista.",
+          "pdfPages": [
+            "15"
+          ],
+          "printedPages": [
+            "32"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Hilda Coltro",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "hilda-coltro",
+          "name": "Hilda Coltro",
+          "categories": [
+            "nadadora"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E019",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Até setembro de 1940; ano da competição não indicado",
+      "title": "Helena Froncillo foi campeã brasileira juvenil dos 100 metros peito",
+      "type": "título / natação",
+      "summary": "A matéria e a legenda da fotografia identificam Helena Froncillo como campeã brasileira juvenil dos 100 metros nado de peito. O periódico chama a conquista de primeiro título brasileiro do Corinthians, sem informar o ano da competição.",
+      "confidence": "high",
+      "uncertainty": "A edição chama a conquista de primeiro título brasileiro do Corinthians no contexto da natação; não informa o ano da prova.",
+      "pages": "p. 32",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "O corpo do texto e a legenda da fotografia apresentam Helena Froncillo como campeã brasileira juvenil de 100 metros nado de peito.",
+          "uncertainty": "A edição chama a conquista de primeiro título brasileiro do Corinthians no contexto da natação; não informa o ano da prova.",
+          "pdfPages": [
+            "15"
+          ],
+          "printedPages": [
+            "32"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Helena Froncillo",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "helena-froncillo",
+          "name": "Helena Froncillo",
+          "categories": [
+            "nadadora"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E020",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Até setembro de 1940; ano da competição não indicado",
+      "title": "Zella Coltro foi vice-campeã brasileira juvenil de natação",
+      "type": "título / natação",
+      "summary": "A edição especial lista Zella Coltro como vice-campeã brasileira na classe juvenil. A matéria não especifica a prova nem o ano da competição.",
+      "confidence": "high",
+      "uncertainty": "A prova e o ano do campeonato não são indicados; atribuição preservada como declaração da revista.",
+      "pages": "p. 32",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Na sequência dos resultados brasileiros de natação, a revista identifica Zella Coltro como vice-campeã brasileira da classe juvenil.",
+          "uncertainty": "A prova e o ano do campeonato não são indicados; atribuição preservada como declaração da revista.",
+          "pdfPages": [
+            "15"
+          ],
+          "printedPages": [
+            "32"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista",
+        "Zella Coltro"
+      ],
+      "people": [
+        {
+          "slug": "zella-coltro",
+          "name": "Zella Coltro",
+          "categories": [
+            "nadadora"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E021",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1938",
+      "title": "Estreantes do Corinthians conquistaram título de polo aquático em 1938",
+      "type": "título / polo aquático",
+      "summary": "A matéria sobre polo aquático informa que a equipe de estreantes do Corinthians foi campeã da categoria em 1938. O texto cita Tietê e Esperia entre os adversários, mas não especifica o nome ou o nível do torneio.",
+      "confidence": "high",
+      "uncertainty": "O periódico não informa o nome nem o nível do campeonato; não é classificado aqui como estadual ou nacional.",
+      "pages": "p. 36",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "Na matéria intitulada “Polo Aquático”, o periódico afirma que os estreantes do Corinthians conquistaram o título da categoria em 1938 e menciona Tietê e Esperia entre os adversários.",
+          "uncertainty": "O periódico não informa o nome nem o nível do campeonato; não é classificado aqui como estadual ou nacional.",
+          "pdfPages": [
+            "16"
+          ],
+          "printedPages": [
+            "36"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E022",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1926",
+      "title": "Corinthians comprou o Parque São Jorge em 1926",
+      "type": "aquisição patrimonial / sede",
+      "summary": "O artigo sobre a história do remo afirma que o Corinthians comprou o Parque São Jorge em 1926. A publicação identifica o local como o então estádio Alfredo Schürig, mas não data a atribuição desse nome.",
+      "confidence": "high",
+      "uncertainty": "O dado é atribuído ao artigo da revista; a página não informa dia ou mês da compra.",
+      "pages": "p. 38",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "O artigo “Um pouco de história do remo do Corinthians”, de Francisco Marcon, abre afirmando: “Em 1926, o Corinthians comprou o Parque São Jorge”.",
+          "uncertainty": "O dado é atribuído ao artigo da revista; a página não informa dia ou mês da compra.",
+          "pdfPages": [
+            "17"
+          ],
+          "printedPages": [
+            "38"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E023",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1936",
+      "title": "Remadores do Corinthians venceram prova estadual de aut-rigger a dois em 1936",
+      "type": "campeonato estadual / remo",
+      "summary": "Segundo o artigo, o Corinthians venceu o Campeonato do Estado na categoria aut-rigger a dois remos, sem patrão, com casco liso. A matéria atribui o resultado a João Mani e Carlos de Lion, conhecido como Bimbó.",
+      "confidence": "high",
+      "uncertainty": "Grafia dos nomes e denominação da categoria preservadas conforme o periódico; não foi acrescentada a expansão moderna do termo técnico.",
+      "pages": "p. 40",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "O texto informa que, em 1936, o clube venceu o Campeonato do Estado de aut-rigger a dois remos, sem patrão, casco liso, por intermédio de João Mani e Carlos de Lion (Bimbó).",
+          "uncertainty": "Grafia dos nomes e denominação da categoria preservadas conforme o periódico; não foi acrescentada a expansão moderna do termo técnico.",
+          "pdfPages": [
+            "18"
+          ],
+          "printedPages": [
+            "40"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Carlos de Lion",
+        "João Mani",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "carlos-de-lion",
+          "name": "Carlos de Lion",
+          "categories": [
+            "remador"
+          ]
+        },
+        {
+          "slug": "joao-mani",
+          "name": "João Mani",
+          "categories": [
+            "remador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E024",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1936",
+      "title": "Américo Piaggi foi vice-campeão de single-sculler em 1936",
+      "type": "vice-campeonato / remo",
+      "summary": "No mesmo trecho que relata o Campeonato do Estado de 1936, a revista informa que Américo Piaggi, conhecido como Pendura, foi vice-campeão de single-sculler. O texto não detalha a regata nem a classificação além dessa declaração.",
+      "confidence": "high",
+      "uncertainty": "O artigo não nomeia a regata; a associação ao Campeonato do Estado decorre da continuidade da mesma frase.",
+      "pages": "p. 40",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A mesma passagem sobre os resultados de 1936 afirma que o Corinthians foi vice-campeão de single-sculler, tripulado por Américo Piaggi (Pendura).",
+          "uncertainty": "O artigo não nomeia a regata; a associação ao Campeonato do Estado decorre da continuidade da mesma frase.",
+          "pdfPages": [
+            "18"
+          ],
+          "printedPages": [
+            "40"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Américo Piaggi",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "americo-piaggi",
+          "name": "Américo Piaggi",
+          "categories": [
+            "remador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E025",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1936",
+      "title": "Remadores paulistas com representantes corinthianos ficaram em segundo no Brasileiro de 1936",
+      "type": "campeonato brasileiro / remo",
+      "summary": "A revista relata que uma guarnição paulista de aut-rigger a dois, sem patrão, formada por Bimbó e Napoli, obteve o segundo lugar no campeonato brasileiro realizado na Bahia. O trecho associa a participação ao mesmo ano de 1936.",
+      "confidence": "high",
+      "uncertainty": "A revista identifica os atletas apenas como Bimbó e Napoli neste trecho; o nome completo de Napoli não é informado.",
+      "pages": "p. 40",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A matéria diz que, no mesmo ano, a dupla Bimbó e Napoli representou São Paulo no campeonato brasileiro de aut-rigger a dois, sem patrão, em águas baianas e obteve o segundo lugar para o Estado.",
+          "uncertainty": "A revista identifica os atletas apenas como Bimbó e Napoli neste trecho; o nome completo de Napoli não é informado.",
+          "pdfPages": [
+            "18"
+          ],
+          "printedPages": [
+            "40"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Carlos de Lion",
+        "Napoli",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "carlos-de-lion",
+          "name": "Carlos de Lion",
+          "categories": [
+            "remador"
+          ]
+        },
+        {
+          "slug": "napoli-rc-p018",
+          "name": "Napoli",
+          "categories": [
+            "remador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E026",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Antes de setembro de 1940; ano da estreia não informado",
+      "title": "Corinthians estreou em regatas oficiais com barcos emprestados",
+      "type": "estreia esportiva / remo",
+      "summary": "A história do remo relata que a estreia corinthiana em regatas oficiais ocorreu com barcos emprestados pelo Clube Tietê e pela Escola de Educação Física da Força Pública, além de uma embarcação encomendada pelo clube. A matéria cita os barcos Irapuan, Vesper, São Paulo e Lili e informa que Raul Macêdo de Carvalho assumiu o treinamento pouco depois.",
+      "confidence": "high",
+      "uncertainty": "O texto não informa o ano da estreia; a ordem dos fatos é mantida conforme o relato retrospectivo.",
+      "pages": "p. 40",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "O artigo informa que o Corinthians estreou em regatas oficiais com barcos obtidos por empréstimo do Clube Tietê e da Escola de Educação Física da Força Pública; cita Irapuan (Aut-Rigers), Vesper (canoê), São Paulo e Lili, e nomeia Raul Macêdo de Carvalho como treinador contratado pouco depois.",
+          "uncertainty": "O texto não informa o ano da estreia; a ordem dos fatos é mantida conforme o relato retrospectivo.",
+          "pdfPages": [
+            "18"
+          ],
+          "printedPages": [
+            "40"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Clube Tietê",
+        "Escola de Educação Física da Força Pública",
+        "Raul Macêdo de Carvalho",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "raul-macedo-de-carvalho-rc-p019",
+          "name": "Raul Macêdo de Carvalho",
+          "categories": [
+            "treinador de remo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E027",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "Por volta de setembro de 1940",
+      "title": "Seção de remo tinha cerca de 65 catraias e uma garagem recém-construída em 1940",
+      "type": "estrutura esportiva / remo",
+      "summary": "Em seu panorama da seção, Francisco Marcon afirma que o Corinthians possuía cerca de 65 catraias, além de barcos escolares e de passeio, e descreve a garagem de barcos como recém-construída. O número e a descrição são atribuídos ao artigo.",
+      "confidence": "high",
+      "uncertainty": "“Cerca de 65” e “recém-construída” são expressões do artigo, sem data exata ou verificação independente.",
+      "pages": "p. 40",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A matéria relata que o clube possuía cerca de 65 catraias e outros barcos para uso escolar e recreativo; descreve também a garagem como uma construção recente.",
+          "uncertainty": "“Cerca de 65” e “recém-construída” são expressões do artigo, sem data exata ou verificação independente.",
+          "pdfPages": [
+            "18"
+          ],
+          "printedPages": [
+            "40"
+          ]
+        }
+      ],
+      "mentionedEntities": [
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": []
+    },
+    {
+      "id": "RC-E028",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1951",
+      "title": "Legenda da Revista atribuiu a Jackson um gol na partida decisiva contra o Guarani",
+      "type": "gol / futebol",
+      "summary": "Na reportagem sobre a partida contra o Guarani que decidiu o Campeonato Paulista de 1951, a legenda de uma fotografia diz: “Em baixo: Jackson assinalando magistral tento.” O periódico não fornece, nessa legenda, o placar, a data exata ou o nome completo do jogador.",
+      "confidence": "high",
+      "uncertainty": "O jogador é identificado apenas como Jackson e a legenda não informa placar nem data da partida. O contexto liga a imagem ao relato sobre a decisão, sem acrescentar dados externos.",
+      "pages": "PDF p. 19, 20",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A página 19 traz a reportagem “Campeão! Campeão!” e identifica a partida contra o Guarani; a legenda fotográfica da página 20 nomeia Jackson como autor de um tento.",
+          "uncertainty": "O jogador é identificado apenas como Jackson e a legenda não informa placar nem data da partida. O contexto liga a imagem ao relato sobre a decisão, sem acrescentar dados externos.",
+          "pdfPages": [
+            "19",
+            "20"
+          ],
+          "printedPages": []
+        }
+      ],
+      "mentionedEntities": [
+        "Jackson",
+        "Sport Club Corinthians Paulista"
+      ],
+      "people": [
+        {
+          "slug": "jackson-rc-p022",
+          "name": "Jackson",
+          "categories": [
+            "jogador"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-E029",
+      "catalogId": "REVISTA_CORINTHIANS",
+      "date": "1952",
+      "title": "Maria Rosa aparecia entre as candidatas cotadas a Rainha do Corinthians de 1952",
+      "type": "concurso / vida social",
+      "summary": "A legenda de uma fotografia informa que Maria Rosa obteve boa votação na segunda apuração do concurso e previa que ela estaria entre as candidatas mais credenciadas ao título de Rainha do Corinthians de 1952. A página não informa o resultado final.",
+      "confidence": "high",
+      "uncertainty": "É uma expectativa registrada durante o concurso, não confirmação de vitória; a fonte só fornece o nome Maria Rosa.",
+      "pages": "PDF p. 25",
+      "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
+      "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
+      "sourceEvidence": [
+        {
+          "type": "official_club_periodical",
+          "citation": null,
+          "evidence": "A legenda identificada como “MARIA ROSA” diz que, na segunda apuração, ela contou com bom número de votos e poderia figurar entre as candidatas mais credenciadas ao título de Rainha do Corinthians de 1952.",
+          "uncertainty": "É uma expectativa registrada durante o concurso, não confirmação de vitória; a fonte só fornece o nome Maria Rosa.",
+          "pdfPages": [
+            "25"
+          ],
+          "printedPages": []
+        }
+      ],
+      "mentionedEntities": [
+        "Maria Rosa"
+      ],
+      "people": [
+        {
+          "slug": "maria-rosa",
+          "name": "Maria Rosa",
+          "categories": [
+            "participante de concurso social"
+          ]
+        }
+      ]
+    }
+  ]
+}

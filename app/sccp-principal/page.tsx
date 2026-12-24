@@ -12,25 +12,25 @@ const brabasLayerIds = new Set([
 ]);
 
 export const metadata: Metadata = {
-  title: "Mapa principal do Corinthians",
+  title: "Atlas Geográfico do Corinthians: mapa histórico interativo",
   description:
-    "Explore o WebGIS do ATLAS1910: estádios, estatísticas, deslocamentos e temáticas da história espacial do Corinthians.",
+    "Explore o Atlas Geográfico do ATLAS1910: mapa interativo com estádios, partidas, competições, deslocamentos e dados espaciais da história do Corinthians.",
   alternates: { canonical: "/sccp-principal/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "Mapa principal do Corinthians | ATLAS1910",
+    title: "Atlas Geográfico do Corinthians | ATLAS1910",
     description:
-      "Abra o mapa interativo do acervo cartográfico do Corinthians.",
+      "Navegue pelo mapa histórico do Corinthians: estádios, partidas, competições e presença da Fiel.",
     url: "/sccp-principal/",
     images: [{ url: "/opengraph-image/", alt: "ATLAS1910 - História do Corinthians em mapas" }]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mapa principal do Corinthians | ATLAS1910",
+    title: "Atlas Geográfico do Corinthians | ATLAS1910",
     description:
-      "Explore no WebGIS estádios, estatísticas, deslocamentos e temas da história espacial do Corinthians.",
+      "Explore estádios, partidas, competições, deslocamentos e dados do Corinthians em um mapa interativo.",
     images: ["/opengraph-image/"]
   }
 };
@@ -59,10 +59,10 @@ export default async function MainMap({
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Mapa principal do Corinthians | ATLAS1910",
+    name: "Atlas Geográfico do Corinthians | ATLAS1910",
     url: new URL("/sccp-principal/", siteUrl).toString(),
     description:
-      "Mapa interativo do acervo cartográfico do Corinthians, com camadas históricas de estádios, partidas e torcidas.",
+      "Mapa interativo do Corinthians no Atlas Geográfico, com camadas históricas de estádios, partidas, competições e torcidas.",
     isPartOf: {
       "@type": "WebSite",
       name: "ATLAS1910",
@@ -77,7 +77,7 @@ export default async function MainMap({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <h1 className="map-page-label">Mapa principal do acervo cartográfico do Corinthians</h1>
+      <h1 className="map-page-label">Atlas Geográfico do Corinthians: mapa histórico interativo</h1>
       <iframe
         title="WebGIS ATLAS1910 - acervo cartográfico do Corinthians"
         src={source}
