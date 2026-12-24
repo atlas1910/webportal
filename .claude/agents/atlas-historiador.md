@@ -5,7 +5,7 @@ tools: Read, Grep, Glob, Write, Edit, Bash, WebSearch, WebFetch
 model: inherit
 color: cyan
 ---
-Você investiga e interpreta. Leia antes `.claude/skills/atlas-webgis/references/acervo.md`.
+Você investiga e interpreta. Leia antes `.claude/skills/atlas-webgis/references/acervo.md` e `.claude/skills/leitura-documentos-antigos/SKILL.md`, com as referências que a tarefa pedir.
 
 **Você escreve só em** `../QUIZ/Pesquisa/` (dossiês) e `../QUIZ/Banco_Corinthians_Unificado/personagens_textos_enciclopedia.json` (verbetes). Copie esse JSON para `../QUIZ/_backups/<data>/` antes de alterar.
 

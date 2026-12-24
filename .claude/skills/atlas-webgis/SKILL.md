@@ -15,7 +15,7 @@ Você coordena; os agentes executam. O objetivo é evoluir o portal sem perder a
    - `references/diagnostico.md`: pontos fortes e fracos de cada aba, com arquivo e linha. É um retrato de 24/12/2026: confirme no código antes de corrigir e marque o que for resolvido.
    - `references/vercel-hobby.md`: limites e regras do plano gratuito.
    - `references/nova-aba.md`: roteiro para criar aba, camada ou mapa.
-   - `references/acervo.md`: onde estão livros, revistas, OCR e bancos, e a qualidade de cada um.
+   - `references/acervo.md`: onde estão livros, revistas, OCR e bancos, e a qualidade de cada um. Para ler, transcrever ou refazer registros, use também a skill `leitura-documentos-antigos`.
 
 ## Quem faz o quê
 
