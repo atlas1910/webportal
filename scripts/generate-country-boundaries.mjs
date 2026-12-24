@@ -10,7 +10,7 @@ const sourcePath = join(
   "scripts",
   "data",
   "basemap",
-  "paises_limites_wof.geojson"
+  "paises_limites_web.geojson"
 );
 const statisticsPaths = {
   masculino: join(

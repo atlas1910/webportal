@@ -2582,6 +2582,11 @@ body[data-section="brabas"][data-theme="light"] .map-theme-toggle {
 /* --------------------------------------------------------------------------
    BOTÃO DE NAVEGAÇÃO "AS BRABAS" / "VOLTAR PARA A HOME"
    -------------------------------------------------------------------------- */
+.layer-row.is-loading .layer-name::after {
+  content: " · carregando…";
+  color: var(--text-muted);
+  font-weight: 400;
+}
 .portal-nav {
   display: flex;
   flex-wrap: wrap;

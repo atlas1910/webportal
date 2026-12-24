@@ -47,8 +47,6 @@
       return;
     }
 
-    await carregarHistoricoNomesEstadios();
-
     // 1. Carregar tema preferido salvo (ou padrão dark)
     const savedTheme = localStorage.getItem('atlas1910_theme') || "dark";
     applyTheme(savedTheme, false);
@@ -96,13 +94,7 @@
     // 4. Ativar Mecanismos de Proteção contra Download e Cópia
     setupProtection();
 
-    // 5. Carregar todas as camadas definidas no CATALOGO_TEMAS
-    await loadAllCatalogLayers(requestedShareId, sharedSubgroup);
-
-    // 6. Renderizar Lista de Temáticas na Barra Lateral
-    renderThemesUI();
-
-    // 7. Configurar Ouvintes de Eventos da Interface
+    // 5. Configurar Ouvintes de Eventos da Interface (antes dos dados, para nada ficar travado)
     setupUIEvents();
 
     // Shared links keep the initial request focused on the selected layer.
@@ -112,6 +104,10 @@
       const mapFilterPanel = document.getElementById('map-filter-panel');
       if (mapFilterPanel) mapFilterPanel.hidden = true;
     }
+
+    // 6. Montar a lista de temáticas e carregar as camadas iniciais do CATALOGO_TEMAS
+    await loadAllCatalogLayers(requestedShareId, sharedSubgroup);
+
   }
 
   /* ==========================================================================
@@ -141,6 +137,85 @@
   /* ==========================================================================
      3. CARREGAMENTO DAS CAMADAS DO QGIS / GEOJSON
      ========================================================================== */
+  // Camadas iniciais ainda em download: a lista já aparece ligada enquanto elas chegam.
+  const pendingLayerIds = new Set();
+  const layerRequests = new Map(); // evita baixar a mesma camada duas vezes
+
+  function isLayerOnMap(id) {
+    return Boolean(loadedLayers[id] && map.hasLayer(loadedLayers[id].leafletLayer));
+  }
+
+  function isLayerActiveOrPending(id) {
+    return isLayerOnMap(id) || pendingLayerIds.has(id);
+  }
+
+  function requestCatalogLayer(tema, camada) {
+    if (loadedLayers[camada.id]) return Promise.resolve(loadedLayers[camada.id]);
+    if (!layerRequests.has(camada.id)) {
+      layerRequests.set(camada.id, carregarHistoricoNomesEstadios()
+        .then(() => loadCatalogLayer(tema, camada))
+        .finally(() => layerRequests.delete(camada.id)));
+    }
+    return layerRequests.get(camada.id);
+  }
+
+  function getLayerSwitch(id) {
+    return document.querySelector(`#theme-list input.layer-switch[data-layer-id="${id}"]`);
+  }
+
+  // Cada camada entra no mapa assim que chega, se o usuário não a desligou antes.
+  async function loadInitialLayer(tema, camada) {
+    try {
+      const layer = await requestCatalogLayer(tema, camada);
+      const input = getLayerSwitch(camada.id);
+      if (layer && (!input || input.checked)) layer.leafletLayer.addTo(map);
+    } catch (err) {
+      console.warn(`Aviso: Camada '${camada.nome}' (${camada.arquivo}) não pôde ser carregada:`, err.message);
+    } finally {
+      pendingLayerIds.delete(camada.id);
+      syncLayerSwitches();
+      if (camada.classificacao === 'jenks' || activeComp !== 'todas') refreshStadiumData();
+    }
+  }
+
+  // Atualiza contador, filtro e números que o usuário já tenha aberto durante a carga.
+  function refreshStadiumData() {
+    if (activeComp !== 'todas') {
+      applyStadiumFilters();
+    } else {
+      const countBadge = document.getElementById('filtered-stadium-count');
+      if (countBadge) countBadge.textContent = `${getMappedStadiumCount()} estádios`;
+    }
+    if (document.getElementById('numbers-dialog')?.open) updateStats();
+  }
+
+  function syncLayerSwitches() {
+    const syncParent = (parentSwitch, inputs) => {
+      if (!parentSwitch) return;
+      const ids = inputs.map(input => input.dataset.layerId).filter(isLayerActiveOrPending);
+      parentSwitch.checked = inputs.some(input => input.checked);
+      if (parentSwitch.checked && ids.length) parentSwitch.dataset.restoreLayerIds = JSON.stringify(ids);
+    };
+    const childInputs = root => [...root.querySelectorAll('input.layer-switch[data-layer-id]')];
+
+    childInputs(document.getElementById('theme-list')).forEach(input => {
+      const id = input.dataset.layerId;
+      const pending = pendingLayerIds.has(id) || layerRequests.has(id);
+      if (!pending) input.checked = isLayerOnMap(id);
+      input.closest('.layer-row')?.classList.toggle('is-loading', pendingLayerIds.has(id));
+    });
+    document.querySelectorAll('#theme-list .layer-group').forEach(group =>
+      syncParent(group.querySelector('.group-layer-switch'), childInputs(group)));
+    document.querySelectorAll('#theme-list .theme-layer-root').forEach(root =>
+      syncParent(root.querySelector('.theme-group-switch'), childInputs(root)));
+
+    const activeBadge = document.getElementById('active-layer-count');
+    if (activeBadge) {
+      activeBadge.textContent = `${Object.keys(loadedLayers).filter(isLayerOnMap).length} ativas`;
+    }
+    updateJenksLegend();
+  }
+
   async function loadAllCatalogLayers(sharedShareId = null, sharedSubgroup = null) {
     if (typeof CATALOGO_TEMAS === 'undefined') {
       console.error("CATALOGO_TEMAS não definido em js/camadas.js");
@@ -159,14 +234,10 @@
           : camada.ativa)
       .map(camada => ({ tema, camada })));
 
-    await Promise.all(initialLayers.map(async ({ tema, camada }) => {
-      try {
-        const layer = await loadCatalogLayer(tema, camada);
-        if (layer && (targetId || sharedLayerIds || camada.ativa)) layer.leafletLayer.addTo(map);
-      } catch (err) {
-        console.warn(`Aviso: Camada '${camada.nome}' (${camada.arquivo}) não pôde ser carregada:`, err.message);
-      }
-    }));
+    // Lista e botões ficam prontos antes de qualquer download.
+    initialLayers.forEach(({ camada }) => pendingLayerIds.add(camada.id));
+    renderThemesUI();
+    await Promise.all(initialLayers.map(({ tema, camada }) => loadInitialLayer(tema, camada)));
 
     if (targetId) {
       const activeObj = Object.values(loadedLayers).find(
@@ -211,7 +282,7 @@
     for (const tema of CATALOGO_TEMAS) {
       const camada = tema.camadas.find(candidate => candidate.id === layerId);
       if (!camada) continue;
-      return loadCatalogLayer(tema, camada);
+      return requestCatalogLayer(tema, camada);
     }
     return null;
   }
@@ -803,7 +874,7 @@
       };
 
       const getActiveIds = layers => layers
-        .filter(layer => loadedLayers[layer.id] && map.hasLayer(loadedLayers[layer.id].leafletLayer))
+        .filter(layer => isLayerActiveOrPending(layer.id))
         .map(layer => layer.id);
       const initialActiveIds = getActiveIds(tema.camadas);
       themeSwitch.checked = initialActiveIds.length > 0;
@@ -841,11 +912,10 @@
       };
 
       const appendLayerRow = (parent, camada, label = camada.nome) => {
-        const loaded = loadedLayers[camada.id];
-        const isChecked = loaded && map.hasLayer(loaded.leafletLayer);
+        const isChecked = isLayerActiveOrPending(camada.id);
 
         const row = document.createElement('div');
-        row.className = 'layer-row';
+        row.className = `layer-row${pendingLayerIds.has(camada.id) ? ' is-loading' : ''}`;
         row.innerHTML = `
           <div class="layer-main">
             <label class="layer-switch-control">

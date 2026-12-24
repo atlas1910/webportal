@@ -36,9 +36,9 @@ Fortes: atalhos temáticos funcionam; página leve (7 KB comprimidos); metadados
 
 Fortes: 6.346 jogos coerentes entre arquivos; partidas só baixam sob demanda; textos escapados.
 
-- [ ] **M1 alta** Botões só funcionam depois de baixar tudo. `public/js/app.js:100-106`
+- [x] **M1 alta** (corrigido em 24/12/2026) Botões só funcionam depois de baixar tudo. `public/js/app.js:100-106`
 - [ ] **M2 alta** Ficha leva até 3,4 s e filtro até 4 s, medidos em Node num PC. Comparação de nomes a cada par. `public/js/camadas.js:1122-1171`
-- [ ] **M3 alta** Limites de países: 6 MB (2 MB comprimidos) na abertura. Teste de simplificação chegou a 371 KB.
+- [x] **M3 alta** (corrigido em 24/12/2026) Limites de países: 6 MB (2 MB comprimidos) na abertura. Agora 420 KB comprimidos (Brabas: 127 KB), gerados por `scripts/simplificar_limites.py`.
 - [ ] **M4 média** Falhas de rede invisíveis. `public/js/app.js:166,1641`
 - [ ] **M5 média** Legenda não explica o tamanho dos círculos. `public/js/camadas.js:172-216,1711`
 - [ ] **M6 média** Crédito das fontes com 6 px; rotas sem crédito OSM. `public/css/style.css:1567`
@@ -50,7 +50,7 @@ Fortes: 6.346 jogos coerentes entre arquivos; partidas só baixam sob demanda; t
 
 Fortes: 567 partidas batem com os estádios; filtros corretos nas 10 categorias; links antigos preservados.
 
-- [ ] **B1 alta** Mesmo travamento na carga. `public/js/brabas.js:164-176`
+- [x] **B1 alta** (corrigido em 24/12/2026) Mesmo travamento na carga. `public/js/brabas.js:164-176`
 - [ ] **B2 alta** 21 partidas em 10 registros sem coordenada, inalcançáveis no mapa.
 - [ ] **B3 alta** 144 jogos sem geometria em `as_brabas_jogos.geojson`; a cópia de setembro tinha 3. Não afeta o mapa atual.
 - [ ] **B4 média** Total de títulos fixo em 19 no código. `public/js/brabas.js:1163`. Conferir em fonte oficial.

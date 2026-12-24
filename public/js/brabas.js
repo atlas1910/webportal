@@ -129,8 +129,6 @@
       return;
     }
 
-    await carregarHistoricoNomesEstadios();
-
     const savedTheme = localStorage.getItem('atlas1910_brabas_theme') || "dark";
     applyTheme(savedTheme, false);
 
@@ -161,8 +159,8 @@
     BasemapManager.setupMapNavigationControls(map);
 
     setupProtection();
+    setupEvents(); // antes dos dados, para nenhum botão ficar travado
     await loadAllCatalogLayers(requestedShareId, sharedSubgroup);
-    renderThemesUI();
     if (brabasLayerStatistics.length) {
       renderBrabasStats();
     } else if (requestedShareId || sharedSubgroup) {
@@ -173,7 +171,6 @@
     } else {
       renderBrabasStats();
     }
-    setupEvents();
   }
 
   function setupProtection() {
@@ -280,6 +277,75 @@
   /* ==========================================================================
      3. CARREGAMENTO DAS CAMADAS DO CATÁLOGO DAS BRABAS
      ========================================================================== */
+  // Camadas iniciais ainda em download: a lista já aparece ligada enquanto elas chegam.
+  const pendingLayerIds = new Set();
+  const layerRequests = new Map(); // evita baixar a mesma camada duas vezes
+
+  function isLayerOnMap(id) {
+    return Boolean(loadedLayers[id] && map.hasLayer(loadedLayers[id].leafletLayer));
+  }
+
+  function isLayerActiveOrPending(id) {
+    return isLayerOnMap(id) || pendingLayerIds.has(id);
+  }
+
+  function requestCatalogLayer(tema, camada) {
+    if (loadedLayers[camada.id]) return Promise.resolve(loadedLayers[camada.id]);
+    if (!layerRequests.has(camada.id)) {
+      layerRequests.set(camada.id, carregarHistoricoNomesEstadios()
+        .then(() => loadBrabasCatalogLayer(tema, camada))
+        .finally(() => layerRequests.delete(camada.id)));
+    }
+    return layerRequests.get(camada.id);
+  }
+
+  function getLayerSwitch(id) {
+    return document.querySelector(`#theme-list input.layer-switch[data-layer-id="${id}"]`);
+  }
+
+  // Cada camada entra no mapa assim que chega, se o usuário não a desligou antes.
+  async function loadInitialLayer(tema, camada) {
+    try {
+      const layer = await requestCatalogLayer(tema, camada);
+      const input = getLayerSwitch(camada.id);
+      if (layer && (!input || input.checked)) layer.leafletLayer.addTo(map);
+    } catch (err) {
+      console.warn(`Aviso: Camada '${camada.nome}' (${camada.arquivo}) não pôde ser carregada:`, err.message);
+    } finally {
+      pendingLayerIds.delete(camada.id);
+      syncLayerSwitches();
+      applyFiltersToActiveLayers();
+      if (brabasLayerStatistics.length) renderBrabasStats();
+    }
+  }
+
+  function syncLayerSwitches() {
+    const syncParent = (parentSwitch, inputs) => {
+      if (!parentSwitch) return;
+      const ids = inputs.map(input => input.dataset.layerId).filter(isLayerActiveOrPending);
+      parentSwitch.checked = inputs.some(input => input.checked);
+      if (parentSwitch.checked && ids.length) parentSwitch.dataset.restoreLayerIds = JSON.stringify(ids);
+    };
+    const childInputs = root => [...root.querySelectorAll('input.layer-switch[data-layer-id]')];
+
+    childInputs(document.getElementById('theme-list')).forEach(input => {
+      const id = input.dataset.layerId;
+      const pending = pendingLayerIds.has(id) || layerRequests.has(id);
+      if (!pending) input.checked = isLayerOnMap(id);
+      input.closest('.layer-row')?.classList.toggle('is-loading', pendingLayerIds.has(id));
+    });
+    document.querySelectorAll('#theme-list .layer-group').forEach(group =>
+      syncParent(group.querySelector('.group-layer-switch'), childInputs(group)));
+    document.querySelectorAll('#theme-list .theme-layer-root').forEach(root =>
+      syncParent(root.querySelector('.theme-group-switch'), childInputs(root)));
+
+    const activeBadge = document.getElementById('active-layer-count');
+    if (activeBadge) {
+      activeBadge.textContent = `${Object.keys(loadedLayers).filter(isLayerOnMap).length} ativas`;
+    }
+    updateJenksLegend();
+  }
+
   async function loadAllCatalogLayers(sharedShareId = null, sharedSubgroup = null) {
     if (typeof CATALOGO_TEMAS_BRABAS === 'undefined') {
       console.error("CATALOGO_TEMAS_BRABAS não definido em js/camadas.js");
@@ -299,14 +365,10 @@
             : camada.ativa)
         .map(camada => ({ tema, camada }))
     );
-    await Promise.all(activeLayers.map(async ({ tema, camada }) => {
-      try {
-        const layer = await loadBrabasCatalogLayer(tema, camada);
-        if (layer && (targetId || sharedLayerIds || camada.ativa)) layer.leafletLayer.addTo(map);
-      } catch (err) {
-        console.warn(`Aviso: Camada '${camada.nome}' (${camada.arquivo}) não pôde ser carregada:`, err.message);
-      }
-    }));
+    // Lista e botões ficam prontos antes de qualquer download.
+    activeLayers.forEach(({ camada }) => pendingLayerIds.add(camada.id));
+    renderThemesUI();
+    await Promise.all(activeLayers.map(({ tema, camada }) => loadInitialLayer(tema, camada)));
     if (sharedSubgroup) {
       const bounds = L.latLngBounds();
       sharedSubgroup.layers.forEach(camada => {
@@ -408,7 +470,7 @@
     if (!catalogEntry) return null;
 
     const { theme, layer } = catalogEntry;
-    const loadedLayer = await loadBrabasCatalogLayer(theme, layer);
+    const loadedLayer = await requestCatalogLayer(theme, layer);
     return loadedLayer;
   }
 
@@ -673,7 +735,7 @@
         themeContent.hidden = !expanded;
       };
       const getActiveIds = layers => layers
-        .filter(layer => loadedLayers[layer.id] && map.hasLayer(loadedLayers[layer.id].leafletLayer))
+        .filter(layer => isLayerActiveOrPending(layer.id))
         .map(layer => layer.id);
       const initialActiveIds = getActiveIds(tema.camadas);
       themeSwitch.checked = initialActiveIds.length > 0;
@@ -682,12 +744,11 @@
       themeRoot.append(themeHeader, themeContent);
 
       const appendLayerRow = (parent, camada, label = camada.nome) => {
-        const loaded = loadedLayers[camada.id];
-        const isChecked = loaded && map.hasLayer(loaded.leafletLayer);
-        if (isChecked) totalActive++;
+        const isChecked = isLayerActiveOrPending(camada.id);
+        if (isLayerOnMap(camada.id)) totalActive++;
 
         const row = document.createElement('div');
-        row.className = 'layer-row';
+        row.className = `layer-row${pendingLayerIds.has(camada.id) ? ' is-loading' : ''}`;
         row.innerHTML = `
           <div class="layer-main">
             <label class="layer-switch-control">
@@ -1109,7 +1170,11 @@
     });
 
     const countBadge = document.getElementById('filtered-stadium-count');
-    if (countBadge) {
+    const statisticsPending = [...pendingLayerIds].some(id =>
+      findBrabasCatalogLayer(id)?.layer.classificacao === 'jenks');
+    if (countBadge && statisticsPending) {
+      countBadge.textContent = 'Carregando...';
+    } else if (countBadge) {
       const allCompetitions = activeCompeticao === 'todas';
       const displayedStadiums = new Set();
       Object.values(loadedLayers)
