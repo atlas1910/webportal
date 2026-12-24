@@ -5,7 +5,7 @@ Retrato de 24/12/2026, sobre a cópia local. Feito por leitura de código e medi
 ## Situação geral
 
 - Site no ar em https://atlas1910.vercel.app, plano Hobby, publicação diária automática, nenhum erro de execução nos últimos 7 dias.
-- A Enciclopédia não está publicada (404) nem em commit: só existe no disco local.
+- A Enciclopédia não está publicada (404); está em commit local, no branch `atlas/skill-webgis-agentes`, ainda sem push.
 - A cópia local está 83 commits atrás do GitHub, todos do robô de dados. Nenhum toca nos arquivos alterados localmente.
 
 ## Ordem sugerida
@@ -20,8 +20,8 @@ Retrato de 24/12/2026, sobre a cópia local. Feito por leitura de código e medi
 
 ## Navegação
 
-- [ ] **N1 alta** "As Brabas" abre dentro do iframe do mapa masculino, e a volta empilha outro. `public/mapa/sccp-principal.html:83`, `public/as-brabas.html:86`, `public/js/app.js:42,46`. Usar `target="_top"` e `window.top.location`.
-- [ ] **N2 alta** Os mapas não têm link para a home, o acervo ou a enciclopédia; "Voltar para a home" leva ao mapa masculino.
+- [x] **N1 alta** (corrigido em 24/12/2026) "As Brabas" abre dentro do iframe do mapa masculino, e a volta empilha outro. `public/mapa/sccp-principal.html:83`, `public/as-brabas.html:86`, `public/js/app.js:42,46`. Usar `target="_top"` e `window.top.location`.
+- [x] **N2 alta** (corrigido em 24/12/2026) Os mapas não têm link para a home, o acervo ou a enciclopédia; "Voltar para a home" leva ao mapa masculino.
 
 ## Home
 

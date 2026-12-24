@@ -51,7 +51,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Host+Grotesk:wght@300;400;500;700;800&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="css/style.css?v=20260930-bottom-controls-right-v1">
+  <link rel="stylesheet" href="css/style.css?v=20261224-portal-nav-v1">
 </head>
 <body data-section="brabas" data-theme="dark">
   <a class="skip-link" href="#map-container">Pular para o mapa interativo</a>
@@ -81,13 +81,19 @@
           </div>
         </div>
 
-        <!-- Botão Voltar para a Home (Na mesma posição e com o mesmo ícone temático dinâmico) -->
+        <nav class="portal-nav" aria-label="Navegação do portal">
+          <a href="/" target="_top">Início</a>
+          <a href="/enciclopedia/" target="_top">Atlas Histórico</a>
+          <a href="/acervo/" target="_top">O acervo</a>
+        </nav>
+
+        <!-- Botão para o mapa masculino (mesma posição e ícone temático dinâmico) -->
         <div class="section-switch-container">
-          <a href="/sccp-principal/" id="btn-section-nav" class="btn-section-nav home-mode" title="Voltar para a página principal">
+          <a href="/sccp-principal/" target="_top" id="btn-section-nav" class="btn-section-nav home-mode" title="Ir para o mapa do futebol masculino">
             <img id="brabas-icon-img" class="brabas-nav-img" src="assets/brabas-dark.png" alt="As Brabas">
             <span class="nav-text-group">
-              <span class="nav-title">VOLTAR PARA A HOME</span>
-              <span class="nav-subtitle">&larr; Acervo Geral ATLAS1910</span>
+              <span class="nav-title">ATLAS GEOGRÁFICO</span>
+              <span class="nav-subtitle">&larr; Mapa do futebol masculino</span>
             </span>
           </a>
         </div>
