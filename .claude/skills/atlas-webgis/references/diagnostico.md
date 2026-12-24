@@ -70,7 +70,7 @@ Fortes: 1.040 perfis e 665 ocorrências; toda ocorrência com fonte; JSON grande
 
 - [ ] **E1 alta** Filtro "Jogadores" mostra 25; 994 perfis sem categoria caem em "Outras pessoas". `app/enciclopedia/PersonSearch.tsx:48`
 - [ ] **E2 alta** 145 nomes repetidos em 348 perfis, sem ligação entre si.
-- [ ] **E3 alta** 993 perfis sem conteúdo, misturados aos completos.
+- [ ] **E3 alta** 993 perfis sem conteúdo. Dos 47 com algum conteúdo, 33 já estão entre os 60 primeiros da lista; os demais ficam espalhados até o fim.
 - [ ] **E4 média** 24 de 26 blocos de "Números no futebol" vazios. `app/enciclopedia/personagens/[slug]/page.tsx:390`
 - [ ] **E5 média** Datas ordenadas como texto. `app/enciclopedia/ocorrencias/page.tsx:46`
 - [ ] **E6 média** 50 ocorrências sem ano somem da linha do tempo. `app/enciclopedia/ocorrencias/page.tsx:55`
