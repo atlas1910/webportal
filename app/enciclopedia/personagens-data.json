@@ -7814,10 +7814,10 @@
         {
           "id": "RC-E003",
           "catalogId": "REVISTA_CORINTHIANS",
-          "date": "Por volta de 1933",
-          "title": "Matéria retrospectiva situa o início recente do atletismo corinthiano por volta de 1933",
+          "date": "1933",
+          "title": "Atletismo do Corinthians surgiu em 1933, na gestão de Alfredo Schürig",
           "type": "modalidade / atletismo",
-          "summary": "Em matéria publicada na edição comemorativa, Ary Silva afirma que o interesse do Corinthians pelo atletismo surgiu quatro anos antes, em 1933, durante a gestão de Alfredo Schürig. A passagem permite situar o início da modalidade aproximadamente nesse ano, mas não fornece uma data de fundação formal da seção.",
+          "summary": "Em matéria publicada na edição comemorativa, Ary Silva afirma que o interesse do Corinthians pelo atletismo surgiu quatro anos antes, em 1933, durante a gestão de Alfredo Schürig. A revista de 1933 confirma o ano e situa o começo da seção no início de fevereiro.",
           "confidence": "high",
           "uncertainty": "Relato retrospectivo publicado quatro anos depois; não equivale a uma ata de criação da modalidade.",
           "pages": null,
@@ -45091,11 +45091,12 @@
         "atleta"
       ],
       "entityType": "pessoa",
-      "summary": "Atleta corinthiano identificado pela revista de 1933 como recordista dos estreantes na prova de 300 metros, com resultado registrado em agosto daquele ano.",
+      "summary": "Atleta corinthiano identificado pela revista de 1933 como recordista dos estreantes na prova de 300 metros, com resultado registrado em abril daquele ano.",
       "biography": [],
       "externalContext": [],
       "aliases": [],
       "pages": [
+        14,
         15
       ],
       "reviewStatus": "revisado",
@@ -45122,10 +45123,10 @@
         {
           "id": "RC-E017",
           "catalogId": "REVISTA_CORINTHIANS",
-          "date": "6 de agosto de 1933",
+          "date": "23 de abril de 1933",
           "title": "Pedro Lima estabeleceu recorde de 300 metros na primeira vitória oficial do atletismo",
           "type": "competição e recorde / atletismo",
-          "summary": "A matéria relata que o Corinthians obteve sua primeira vitória oficial no atletismo em um torneio realizado em 6 de agosto de 1933. No mesmo relato, Pedro Lima é apontado como autor de novo recorde dos estreantes na prova de 300 metros, com tempo impresso como 37 segundos e 8 décimos.",
+          "summary": "A matéria relata que o Corinthians obteve sua primeira vitória oficial no atletismo em 23 de abril de 1933, na competição “Estreantes-Perdedores”, com 144 pontos contra 71 do segundo colocado. No mesmo torneio, Pedro Lima registrou novo recorde dos estreantes nos 300 metros, com 37 segundos e 8 décimos.",
           "confidence": "high",
           "uncertainty": "Resultado e recorde são atribuídos ao relato da revista; o tempo é mantido conforme a notação impressa.",
           "pages": null,

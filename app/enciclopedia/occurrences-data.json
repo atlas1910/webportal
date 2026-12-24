@@ -12,7 +12,7 @@
       "type": "título / basquetebol",
       "summary": "A edição comemorativa dos 27 anos apresenta o Corinthians como campeão dos quadros secundários da Federação Paulista de Bola ao Cesto em 1931. A página não informa placar nem identifica os adversários da campanha.",
       "confidence": "high",
-      "uncertainty": "O periódico não fornece detalhes dos jogos nesta passagem.",
+      "uncertainty": "Ano em conflito: as revistas de 1933 e de 1937 dizem 1931; Lourenço Diaféria, em Coração Corinthiano, p. 251, diz 1932. O periódico não detalha os jogos.",
       "pages": "PDF p. 2",
       "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
       "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
@@ -21,7 +21,7 @@
           "type": "official_club_periodical",
           "citation": null,
           "evidence": "Quadro de títulos e conquistas na página esquerda do PDF, em edição identificada pela capa como 27º aniversário.",
-          "uncertainty": "O periódico não fornece detalhes dos jogos nesta passagem.",
+          "uncertainty": "Ano em conflito: as revistas de 1933 e de 1937 dizem 1931; Lourenço Diaféria, em Coração Corinthiano, p. 251, diz 1932. O periódico não detalha os jogos.",
           "pdfPages": [
             "2"
           ],
@@ -39,22 +39,26 @@
       "date": "1936",
       "title": "Primeiro quadro do Corinthians conquistou o título de bola ao cesto em 1936",
       "type": "título / basquetebol",
-      "summary": "O quadro de conquistas da edição comemorativa informa que o primeiro quadro do Corinthians foi campeão absoluto da Federação Paulista de Bola ao Cesto em 1936.",
+      "summary": "O quadro de conquistas da edição comemorativa e uma matéria do capitão da equipe, A. Bernardo Montá, informam que o primeiro quadro do Corinthians foi campeão da Federação Paulista de Bola ao Cesto em 1936. A legenda nomeia Ennio, Caveda, Tony, Bettoi, Foguinho, Tonini e Raul.",
       "confidence": "high",
-      "uncertainty": "A revista não detalha o formato ou os resultados do campeonato nesta passagem.",
-      "pages": "PDF p. 2",
+      "uncertainty": "Diaféria situa um título com esses mesmos sete jogadores em 1937 (p. 235), mas também registra o título em 1936 (p. 252). A revista da época sustenta 1936.",
+      "pages": "p. 2, 9",
       "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
       "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
       "sourceEvidence": [
         {
           "type": "official_club_periodical",
           "citation": null,
-          "evidence": "Quadro de títulos e conquistas na página esquerda do PDF.",
-          "uncertainty": "A revista não detalha o formato ou os resultados do campeonato nesta passagem.",
+          "evidence": "Quadro de títulos na página 2 e matéria com foto da equipe na página impressa 9.",
+          "uncertainty": "Diaféria situa um título com esses mesmos sete jogadores em 1937 (p. 235), mas também registra o título em 1936 (p. 252). A revista da época sustenta 1936.",
           "pdfPages": [
-            "2"
+            "2",
+            "5"
           ],
-          "printedPages": []
+          "printedPages": [
+            "2",
+            "9"
+          ]
         }
       ],
       "mentionedEntities": [
@@ -65,10 +69,10 @@
     {
       "id": "RC-E003",
       "catalogId": "REVISTA_CORINTHIANS",
-      "date": "Por volta de 1933",
-      "title": "Matéria retrospectiva situa o início recente do atletismo corinthiano por volta de 1933",
+      "date": "1933",
+      "title": "Atletismo do Corinthians surgiu em 1933, na gestão de Alfredo Schürig",
       "type": "modalidade / atletismo",
-      "summary": "Em matéria publicada na edição comemorativa, Ary Silva afirma que o interesse do Corinthians pelo atletismo surgiu quatro anos antes, em 1933, durante a gestão de Alfredo Schürig. A passagem permite situar o início da modalidade aproximadamente nesse ano, mas não fornece uma data de fundação formal da seção.",
+      "summary": "Em matéria publicada na edição comemorativa, Ary Silva afirma que o interesse do Corinthians pelo atletismo surgiu quatro anos antes, em 1933, durante a gestão de Alfredo Schürig. A revista de 1933 confirma o ano e situa o começo da seção no início de fevereiro.",
       "confidence": "high",
       "uncertainty": "Relato retrospectivo publicado quatro anos depois; não equivale a uma ata de criação da modalidade.",
       "pages": "p. 22",
@@ -135,7 +139,7 @@
       "date": "Março de 1937",
       "title": "Corinthians venceu a segunda disputa da Taça Alfredo Schürig no atletismo",
       "type": "competição / atletismo",
-      "summary": "Segundo a matéria de atletismo, o Corinthians obteve vantagem de 48 pontos sobre a A. A. Além de Esportes na segunda disputa da Taça Alfredo Schürig. Como o adversário havia vencido a primeira disputa por 38 pontos, o periódico afirma que o Corinthians passou a vencer a taça por 10 pontos no acumulado.",
+      "summary": "Segundo a matéria de atletismo, o Corinthians obteve vantagem de 48 pontos sobre a Associação Allemã de Esportes na segunda disputa da Taça Alfredo Schürig. Como o adversário havia vencido a primeira disputa por 38 pontos, o periódico afirma que o Corinthians passou a vencer a taça por 10 pontos no acumulado.",
       "confidence": "high",
       "uncertainty": "A quarta e última disputa ainda era anunciada como futura no texto.",
       "pages": "p. 23",
@@ -145,7 +149,7 @@
         {
           "type": "reprinted_newspaper_article",
           "citation": null,
-          "evidence": "Matéria de Ary Silva descreve a segunda disputa da taça e diferencia a vantagem daquela disputa do resultado acumulado.",
+          "evidence": "Matéria de Ary Silva descreve a segunda disputa da taça. A vantagem de 38 pontos na primeira disputa confere com a revista de 1933: 179 a 141.",
           "uncertainty": "A quarta e última disputa ainda era anunciada como futura no texto.",
           "pdfPages": [
             "11"
@@ -156,7 +160,7 @@
         }
       ],
       "mentionedEntities": [
-        "Associação Atlética Além de Esportes",
+        "Associação Allemã de Esportes",
         "Sport Club Corinthians Paulista"
       ],
       "people": []
@@ -165,9 +169,9 @@
       "id": "RC-E006",
       "catalogId": "REVISTA_CORINTHIANS",
       "date": "11 de julho de 1937",
-      "title": "A. A. Além de Esportes venceu o Corinthians por um ponto na terceira disputa da taça",
+      "title": "Associação Allemã de Esportes venceu o Corinthians por um ponto na terceira disputa da taça",
       "type": "competição / atletismo",
-      "summary": "Na terceira disputa da Taça Alfredo Schürig, a A. A. Além de Esportes venceu o Corinthians por 165 a 164 pontos. A revista observa que o Corinthians continuou com o troféu por causa da vantagem acumulada na disputa anterior.",
+      "summary": "Na terceira disputa da Taça Alfredo Schürig, a Associação Allemã de Esportes venceu o Corinthians por 165 a 164 pontos. O Corinthians continuou com o troféu porque, somadas as disputas, ainda tinha 9 pontos de vantagem.",
       "confidence": "high",
       "uncertainty": "O texto prevê uma quarta e última disputa para novembro, sem registrar aqui seu resultado.",
       "pages": "p. 23",
@@ -188,7 +192,7 @@
         }
       ],
       "mentionedEntities": [
-        "Associação Atlética Além de Esportes",
+        "Associação Allemã de Esportes",
         "Sport Club Corinthians Paulista"
       ],
       "people": []
@@ -230,7 +234,7 @@
       "date": "4 de agosto de 1937",
       "title": "Oito atletas representaram o Corinthians no campeonato de estreantes de atletismo",
       "type": "competição / atletismo",
-      "summary": "No campeonato de estreantes da Federação Paulista de Atletismo, o Corinthians apresentou oito atletas e terminou em quinto lugar. A matéria afirma que a equipe venceu representantes do S. C. Germania, A. A. Além de Esportes, Palestra Itália, S. C. Syrio e Campineiro.",
+      "summary": "No campeonato de estreantes da Federação Paulista de Atletismo, o Corinthians apresentou oito atletas e terminou em quinto lugar, à frente de S. C. Germania, Associação Allemã de Esportes, Palestra Itália, S. C. Syrio e Campineiro.",
       "confidence": "high",
       "uncertainty": "A matéria é assinada por Ary Silva, do Diário de S. Paulo.",
       "pages": "p. 23, 24",
@@ -253,7 +257,7 @@
         }
       ],
       "mentionedEntities": [
-        "Associação Atlética Além de Esportes",
+        "Associação Allemã de Esportes",
         "Campineiro",
         "Palestra Itália",
         "S. C. Germania",
@@ -265,12 +269,12 @@
     {
       "id": "RC-E009",
       "catalogId": "REVISTA_CORINTHIANS",
-      "date": "15 de abril de 1937",
+      "date": "Abril de 1937",
       "title": "Praça de esportes do Parque São Jorge tornou-se propriedade definitiva do clube",
       "type": "patrimônio / instalações",
-      "summary": "A edição comemorativa afirma que, em 15 de abril de 1937, a praça de esportes do Parque São Jorge passou a ser propriedade definitiva do Sport Club Corinthians Paulista.",
+      "summary": "A edição comemorativa afirma que, em 15 de abril de 1937, a praça de esportes do Parque São Jorge passou a ser propriedade definitiva do Sport Club Corinthians Paulista. Lourenço Diaféria data a escritura definitiva da primeira gleba de 5 de abril de 1937.",
       "confidence": "high",
-      "uncertainty": "O periódico não reproduz o instrumento jurídico da transferência nesta passagem.",
+      "uncertainty": "Dia em conflito: 15 de abril na revista de 1937; 5 de abril em Coração Corinthiano, p. 371, que cita o 11º Tabelião de Notas de São Paulo. Só a escritura pode decidir.",
       "pages": "p. 24",
       "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
       "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
@@ -279,7 +283,7 @@
           "type": "official_club_periodical",
           "citation": null,
           "evidence": "Texto na página impressa 24 declara a data e a mudança da situação patrimonial.",
-          "uncertainty": "O periódico não reproduz o instrumento jurídico da transferência nesta passagem.",
+          "uncertainty": "Dia em conflito: 15 de abril na revista de 1937; 5 de abril em Coração Corinthiano, p. 371, que cita o 11º Tabelião de Notas de São Paulo. Só a escritura pode decidir.",
           "pdfPages": [
             "12"
           ],
@@ -528,25 +532,27 @@
     {
       "id": "RC-E017",
       "catalogId": "REVISTA_CORINTHIANS",
-      "date": "6 de agosto de 1933",
+      "date": "23 de abril de 1933",
       "title": "Pedro Lima estabeleceu recorde de 300 metros na primeira vitória oficial do atletismo",
       "type": "competição e recorde / atletismo",
-      "summary": "A matéria relata que o Corinthians obteve sua primeira vitória oficial no atletismo em um torneio realizado em 6 de agosto de 1933. No mesmo relato, Pedro Lima é apontado como autor de novo recorde dos estreantes na prova de 300 metros, com tempo impresso como 37 segundos e 8 décimos.",
+      "summary": "A matéria relata que o Corinthians obteve sua primeira vitória oficial no atletismo em 23 de abril de 1933, na competição “Estreantes-Perdedores”, com 144 pontos contra 71 do segundo colocado. No mesmo torneio, Pedro Lima registrou novo recorde dos estreantes nos 300 metros, com 37 segundos e 8 décimos.",
       "confidence": "high",
       "uncertainty": "Resultado e recorde são atribuídos ao relato da revista; o tempo é mantido conforme a notação impressa.",
-      "pages": "p. 24",
+      "pages": "p. 23, 24",
       "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
       "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
       "sourceEvidence": [
         {
           "type": "official_club_periodical",
           "citation": null,
-          "evidence": "A matéria atribui a primeira vitória oficial do atletismo corinthiano ao torneio de 6 de agosto e registra Pedro Lima como recordista dos estreantes nos 300 metros, com tempo “37\" 8/10”.",
+          "evidence": "A data está no fim da página impressa 23; o resultado e o recorde de Pedro Lima, no início da página 24.",
           "uncertainty": "Resultado e recorde são atribuídos ao relato da revista; o tempo é mantido conforme a notação impressa.",
           "pdfPages": [
-            "15"
+            "13",
+            "14"
           ],
           "printedPages": [
+            "23",
             "24"
           ]
         }
