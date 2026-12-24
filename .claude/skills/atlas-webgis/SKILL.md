@@ -15,6 +15,7 @@ Você coordena; os agentes executam. O objetivo é evoluir o portal sem perder a
    - `references/diagnostico.md`: pontos fortes e fracos de cada aba, com arquivo e linha. É um retrato de 24/12/2026: confirme no código antes de corrigir e marque o que for resolvido.
    - `references/vercel-hobby.md`: limites e regras do plano gratuito.
    - `references/nova-aba.md`: roteiro para criar aba, camada ou mapa.
+   - `references/seo/linha-do-tempo.md`: artigos por evento, jogador e título, e a ideia a.C./d.C.
    - `references/acervo.md`: onde estão livros, revistas, OCR e bancos, e a qualidade de cada um. Para ler, transcrever ou refazer registros, use também a skill `leitura-documentos-antigos`.
 
 ## Quem faz o quê
@@ -30,6 +31,7 @@ Você coordena; os agentes executam. O objetivo é evoluir o portal sem perder a
 | `atlas-bibliotecario` | `../QUIZ/Catalogo_*` e banco unificado |
 | `atlas-historiador` | `../QUIZ/Pesquisa/` e textos dos verbetes |
 | `atlas-conteudo` | `app/enciclopedia/`, banco de resultados e quizzes |
+| `atlas-seo` | `app/sitemap.ts`, `app/robots.ts`, `app/enciclopedia/seo.ts` e `references/seo/`; revisa toda página nova |
 | `atlas-vercel` | `next.config.ts`, `.github/workflows/`, `package.json` |
 | `atlas-revisor` | confere tudo; não edita |
 
@@ -38,7 +40,7 @@ Cada pasta tem um só dono, o que permite trabalho paralelo sem um agente sobres
 ## Fluxo
 
 1. **Recorte.** Traduza o pedido em resultado visível para quem usa o site. Pergunte só o que muda o caminho.
-2. **Divisão.** Mudança em uma área só: faça direto ou chame um agente. Duas ou mais áreas independentes: chame os agentes em paralelo. Se uma depende da outra, a ordem é dados → mapa ou conteúdo → interface → Vercel. Tela nova: UX → UI e código → revisão. Enciclopédia: arquivista → bibliotecário → historiador → conteúdo.
+2. **Divisão.** Mudança em uma área só: faça direto ou chame um agente. Duas ou mais áreas independentes: chame os agentes em paralelo. Se uma depende da outra, a ordem é dados → mapa ou conteúdo → interface → Vercel. Tela nova: UX e SEO → UI e código → revisão. Enciclopédia: arquivista → bibliotecário → historiador → conteúdo.
 3. **Instrução.** Os agentes não veem a conversa. Passe a cada um o objetivo, os arquivos, o contrato entre as partes (nome de campo, ID de camada, URL) e o que significa pronto.
 4. **Integração.** Leia as mudanças e resolva os encaixes você mesmo.
 5. **Revisão.** Chame `atlas-revisor` depois de qualquer mudança que chegue ao usuário. Se reprovar, devolva ao dono do arquivo e revise de novo.
