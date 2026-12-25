@@ -11,7 +11,7 @@ import { PersonSearch } from "./PersonSearch";
 import { serializeJsonLd } from "./seo";
 
 export const metadata: Metadata = {
-  title: "Atlas em Linha do Tempo do Corinthians: personagens e histórias",
+  title: { absolute: "Atlas em Linha do Tempo: personagens do Corinthians" },
   description:
     "Conheça jogadores, fundadores, dirigentes e outros personagens da história do Corinthians em perfis documentados por livros e fontes identificadas.",
   alternates: { canonical: "/enciclopedia/" },

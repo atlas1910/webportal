@@ -12,7 +12,7 @@ const brabasLayerIds = new Set([
 ]);
 
 export const metadata: Metadata = {
-  title: "Atlas em Mapa do Corinthians: mapa histórico interativo",
+  title: { absolute: "Atlas em Mapa do Corinthians: mapa histórico interativo" },
   description:
     "Explore o Atlas em Mapa do ATLAS1910: mapa interativo com estádios, partidas, competições, deslocamentos e dados espaciais da história do Corinthians.",
   alternates: { canonical: "/sccp-principal/" },

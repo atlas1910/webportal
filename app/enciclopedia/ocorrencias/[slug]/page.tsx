@@ -12,24 +12,11 @@ import {
   occurrencePath,
   occurrenceSlug
 } from "../../events";
-import { formatarData, getFato, getRegua, getVizinhos } from "../../linha-do-tempo";
+import { formatarData, formatConfidence, getFato, getRegua, getVizinhos } from "../../linha-do-tempo";
 import { LUGARES, linkDoPeriodo, nomeDoPeriodo } from "../../linha-do-tempo-tipos";
 import "../../linha-do-tempo.css";
 import { Regua } from "../../Regua";
 import { isOccurrenceIndexable, occurrencePageTitle, serializeJsonLd } from "../../seo";
-
-function formatConfidence(value: string) {
-  switch (value.toLocaleLowerCase("pt-BR")) {
-    case "high":
-      return "alta";
-    case "medium":
-      return "média";
-    case "low":
-      return "baixa";
-    default:
-      return value;
-  }
-}
 
 const CONFERENCIAS: Record<string, { titulo: string; texto: string }> = {
   confirmado: {
@@ -129,6 +116,7 @@ export default async function OccurrenceArticlePage({
     "@context": "https://schema.org",
     "@type": "Article",
     headline: occurrence.title,
+    alternativeHeadline: occurrence.tituloCompleto,
     description: occurrence.summary,
     mainEntityOfPage: articleUrl,
     articleSection: occurrence.type || "História do Corinthians",

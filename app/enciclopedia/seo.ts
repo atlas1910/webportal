@@ -82,6 +82,12 @@ export function occurrencePageTitle(title: string, ano?: number | null) {
   return suffix ? `${title} | ${suffix}` : title;
 }
 
+// Usa a primeira opção que couber; o nome do site só entra se sobrar espaço.
+export function tituloDaBusca(...opcoes: string[]) {
+  const titulo = opcoes.find((opcao) => opcao.length <= 60) ?? opcoes[opcoes.length - 1];
+  return titulo.length + 12 <= 60 ? `${titulo} | ATLAS1910` : titulo;
+}
+
 export function serializeJsonLd(value: object) {
   return JSON.stringify(value).replace(/</g, "\\u003c");
 }

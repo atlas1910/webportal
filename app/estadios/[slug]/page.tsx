@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AtlasTopo } from "../../components/AtlasTopo";
 import { SiteFooter } from "../../components/SiteFooter";
-import { serializeJsonLd } from "../../enciclopedia/seo";
+import { serializeJsonLd, tituloDaBusca } from "../../enciclopedia/seo";
 import "../../enciclopedia/linha-do-tempo.css";
 import { siteUrl } from "../../site-config";
 import {
@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const description = `${estadio.nome}, ${estadio.local}: ${plural(estadio.resumo.jogos, "jogo", "jogos")} do Corinthians, com ${campanha(estadio.resumo)}. Veja placares e adversários.`;
   const url = estadioPath(estadio);
   return {
-    title,
+    title: { absolute: tituloDaBusca(title) },
     description,
     alternates: { canonical: url },
     openGraph: { type: "article", locale: "pt_BR", siteName: "ATLAS1910", title, description, url, images: ["/opengraph-image/"] },

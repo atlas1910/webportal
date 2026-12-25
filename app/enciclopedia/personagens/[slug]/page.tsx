@@ -7,8 +7,9 @@ import { AtlasTopo } from "../../../components/AtlasTopo";
 import { siteUrl } from "../../../site-config";
 import { FootballStats } from "./FootballStats";
 import encyclopedia from "../../personagens-data.json";
-import { occurrencePath } from "../../events";
-import { isProfileIndexable, serializeJsonLd } from "../../seo";
+import { occurrencePath, tituloCurto } from "../../events";
+import { formatarData, formatConfidence } from "../../linha-do-tempo";
+import { isProfileIndexable, serializeJsonLd, tituloDaBusca } from "../../seo";
 import "../../linha-do-tempo.css";
 
 type Person = (typeof encyclopedia.people)[number];
@@ -85,12 +86,18 @@ export async function generateMetadata({
       ? descriptionSource
       : `${descriptionSource.slice(0, 157).replace(/\s+\S*$/, "")}...`;
   const canonical = `/enciclopedia/personagens/${person.slug}/`;
-  const title = isHomonymousProfile(person)
-    ? `${person.name} (${sourceDisambiguator(person)})`
-    : `${person.name}: história no Corinthians`;
+  const fonte = sourceDisambiguator(person);
+  const opcoesDeTitulo = isHomonymousProfile(person)
+    ? [`${person.name} (${fonte})`, `${person.name} (${fonte.split(" ").at(-1)})`]
+    : [
+        `${person.name}: história no Corinthians`,
+        `${person.name} no Corinthians`,
+        person.name
+      ];
+  const title = opcoesDeTitulo[0];
 
   return {
-    title,
+    title: { absolute: tituloDaBusca(...opcoesDeTitulo) },
     description,
     alternates: { canonical },
     robots: {
@@ -430,15 +437,16 @@ export default async function PersonArticlePage({
                           <details className="encyclopedia-event-disclosure">
                             <summary>
                               <span className="encyclopedia-event-summary-meta">
-                                {event.date && <time>{event.date}</time>}
+                                {event.date && <time>{formatarData(event.date)}</time>}
                                 {event.confidence && (
                                   <span>
-                                    Confiança da extração: {event.confidence}
+                                    Confiança da extração:{" "}
+                                    {formatConfidence(event.confidence)}
                                   </span>
                                 )}
                               </span>
                               <span className="encyclopedia-event-summary-title">
-                                {event.title}
+                                {tituloCurto(event)}
                               </span>
                               <span className="encyclopedia-event-open-label">
                                 Abrir ocorrência

@@ -19,7 +19,10 @@ const PADROES: [LugarId, RegExp][] = [
 ];
 
 function lugarDe(occurrence: OccurrenceRecord): LugarId | null {
-  for (const texto of [occurrence.title, occurrence.summary ?? ""]) {
+  for (const texto of [
+    occurrence.tituloCompleto ?? occurrence.title,
+    occurrence.summary ?? ""
+  ]) {
     const achado = PADROES.find(([, padrao]) => padrao.test(texto));
     if (achado) return achado[0];
   }
@@ -28,7 +31,9 @@ function lugarDe(occurrence: OccurrenceRecord): LugarId | null {
 
 function categoriaDe(occurrence: OccurrenceRecord): Categoria {
   const tipo = (occurrence.type ?? "").toLocaleLowerCase("pt-BR");
-  const titulo = occurrence.title.toLocaleLowerCase("pt-BR");
+  const titulo = (occurrence.tituloCompleto ?? occurrence.title).toLocaleLowerCase(
+    "pt-BR"
+  );
   // Vice-campeonato é acontecimento, não título conquistado.
   if (/t[íi]tulo/.test(tipo) && !/vice|segundo lugar/.test(titulo)) return "Títulos";
   if (/jogador|trajet|personag|recorde/.test(tipo)) return "Jogadores";
@@ -44,6 +49,19 @@ export function formatarData(date: string | null | undefined) {
   if (!date) return "Data não informada";
   const partes = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(date);
   return partes ? [partes[3], partes[2], partes[1]].filter(Boolean).join("/") : date;
+}
+
+export function formatConfidence(value: string) {
+  switch (value.toLocaleLowerCase("pt-BR")) {
+    case "high":
+      return "alta";
+    case "medium":
+      return "média";
+    case "low":
+      return "baixa";
+    default:
+      return value;
+  }
 }
 
 function formatarPaginas(pages: string | null | undefined) {

@@ -8,7 +8,7 @@ import { serializeJsonLd } from "../seo";
 import "../linha-do-tempo.css";
 
 export const metadata: Metadata = {
-  title: "Ocorrências documentadas da história do Corinthians",
+  title: { absolute: "Ocorrências documentadas da história do Corinthians" },
   description:
     "Explore ocorrências históricas do Corinthians catalogadas por fonte, período e personagens, com páginas individuais e referências do acervo.",
   alternates: { canonical: "/enciclopedia/ocorrencias/" },

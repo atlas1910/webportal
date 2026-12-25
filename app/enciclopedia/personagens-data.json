@@ -235,10 +235,10 @@
         {
           "text": "A biografia consultada situa a chegada de Amílcar Barbuy ao Corinthians no fim de 1912, vindo do Botafogo da várzea. Em 1917, ele passou da posição de centroavante para a de centro-médio e integrou as equipes campeãs paulistas de 1914, 1916, 1922 e 1923.",
           "source": {
-            "title": "Amílcar Barbuy",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Am%C3%ADlcar_Barbuy",
+            "title": "Amílcar Barbuy",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Am%C3%ADlcar_Barbuy",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -465,10 +465,10 @@
         {
           "text": "A história institucional do clube situa a fundação em 1º de setembro de 1910, às 20h30, no Bom Retiro, e relaciona Anselmo Correia entre os cinco fundadores.",
           "source": {
-            "title": "História do Corinthians",
             "publisher": "Sport Club Corinthians Paulista",
-            "url": "https://www.corinthians.com.br/clube/historia",
+            "title": "História do Corinthians",
             "license": "Fonte institucional; fatos resumidos e atribuídos",
+            "url": "https://www.corinthians.com.br/clube/historia",
             "licenseUrl": ""
           }
         }
@@ -514,7 +514,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -587,12 +587,12 @@
         {
           "id": "CC-FULL-0004",
           "catalogId": "DIAFERIA",
-          "date": "May 1910",
+          "date": "Maio de 1910",
           "title": "Uma antiga tradição ligou a concepção do clube ao cometa Halley",
           "type": "tradição de fundação",
           "summary": "Uma antiga versão situa cinco jovens trabalhadores sob o cometa luminoso no Bom Retiro e diz que imaginaram um time de futebol que brilhasse como Halley. Ela cita Antonio Pereira, Joaquim Ambrosio, Anselmo Correia, Carlos da Silva e Rafael Perrone.",
           "confidence": "medium",
-          "uncertainty": "The book calls this an old version of the birth story; its later account dates the definitive founding decision to September 1, 1910.",
+          "uncertainty": "O livro trata esta como uma versão antiga da história do nascimento; adiante, data a decisão definitiva de fundar o clube de 1º de setembro de 1910.",
           "pages": "13",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -600,12 +600,12 @@
         {
           "id": "CC-FULL-0005",
           "catalogId": "DIAFERIA",
-          "date": "Mid-1910",
+          "date": "Meados de 1910",
           "title": "Os cinco operários planejaram o clube sob os lampiões da Rua dos Imigrantes",
           "type": "fundação",
           "summary": "Sem sede, os trabalhadores se reuniam à noite ao ar livre para discutir um clube organizado, um campo perto do Lenheiro, uma bola e o recrutamento de jogadores. O terreno pretendido ficava na região das atuais ruas Prates, Ribeiro de Lima e José Paulino, com aluguel mensal de 30 mil-réis.",
           "confidence": "high",
-          "uncertainty": "The narrative places planning around mid-July and August without exact dates for individual meetings.",
+          "uncertainty": "A narrativa situa o planejamento entre meados de julho e agosto, sem datas exatas para cada reunião.",
           "pages": "19-20",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -613,12 +613,12 @@
         {
           "id": "CC-FULL-0065",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira bola do Corinthians ficou lembrada como uma compra cara",
           "type": "artefato do clube",
           "summary": "Os fundadores juntaram dinheiro para comprar uma bola nova de couro importada na Casa Fuchs, depois de viajar de bonde do Bom Retiro ao centro comercial. As fontes divergem sobre o preço de seis mil-réis, e uma tradição alternativa aponta a Casa São Caetano.",
           "confidence": "medium",
-          "uncertainty": "The amount and shop are disputed in the sources summarized by the book; the original ball is no longer extant.",
+          "uncertainty": "O valor e a loja são motivo de divergência nas fontes resumidas pelo livro; a bola original não existe mais.",
           "pages": "22, 85-88",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -657,10 +657,10 @@
         {
           "text": "A história institucional do clube situa a fundação em 1º de setembro de 1910, às 20h30, no Bom Retiro, e relaciona Antônio Pereira entre os cinco fundadores.",
           "source": {
-            "title": "História do Corinthians",
             "publisher": "Sport Club Corinthians Paulista",
-            "url": "https://www.corinthians.com.br/clube/historia",
+            "title": "História do Corinthians",
             "license": "Fonte institucional; fatos resumidos e atribuídos",
+            "url": "https://www.corinthians.com.br/clube/historia",
             "licenseUrl": ""
           }
         }
@@ -760,10 +760,10 @@
         {
           "text": "O perfil institucional registra 253 partidas e 29 gols de Basílio pelo Corinthians, além dos títulos paulistas de 1977 e 1979. Também relaciona passagens dele como treinador do clube em 1987, 1989, 1990 e 1992.",
           "source": {
-            "title": "Autor do gol do histórico título de 1977, Basílio completa 74 anos",
             "publisher": "Sport Club Corinthians Paulista",
-            "url": "https://www.corinthians.com.br/noticias/autor-do-gol-do-historico-titulo-de-1977-basilio-completa-74-anos-neste-sabado",
+            "title": "Autor do gol do histórico título de 1977, Basílio completa 74 anos",
             "license": "Fonte institucional; fatos resumidos e atribuídos",
+            "url": "https://www.corinthians.com.br/noticias/autor-do-gol-do-historico-titulo-de-1977-basilio-completa-74-anos-neste-sabado",
             "licenseUrl": ""
           }
         }
@@ -1000,7 +1000,7 @@
           "type": "personagens e relações raciais",
           "summary": "Davi, ferroviário e respeitado meia, jogou pelo Corinthians e era considerado um pioneiro entre os craques negros do futebol paulista. Thomaz Mazzoni afirmava que ele atuou apenas no segundo quadro; o veterano Horacio De Vincenzi apontava Bingo como o primeiro negro a jogar no primeiro quadro.",
           "confidence": "medium",
-          "uncertainty": "Sources disagree about whether Davi played for the first team and identify Bingo differently as the first Black first-team player.",
+          "uncertainty": "As fontes discordam sobre Davi ter jogado no primeiro quadro e apontam Bingo, de formas diferentes, como o primeiro jogador negro da equipe principal.",
           "pages": "59-61",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1025,10 +1025,10 @@
         {
           "text": "Segundo o perfil institucional, Carbone disputou 231 partidas e marcou 135 gols pelo Corinthians. A fonte registra os títulos paulistas de 1951, 1952 e 1954, os torneios Rio-São Paulo de 1953 e 1954 e 30 gols no Paulista de 1951.",
           "source": {
-            "title": "Carbone estreava com a camisa do Corinthians há 70 anos",
             "publisher": "Sport Club Corinthians Paulista",
-            "url": "https://www.corinthians.com.br/noticias/carbone-estreava-com-a-camisa-do-corinthians-ha-70-anos",
+            "title": "Carbone estreava com a camisa do Corinthians há 70 anos",
             "license": "Fonte institucional; fatos resumidos e atribuídos",
+            "url": "https://www.corinthians.com.br/noticias/carbone-estreava-com-a-camisa-do-corinthians-ha-70-anos",
             "licenseUrl": ""
           }
         }
@@ -1174,10 +1174,10 @@
         {
           "text": "A história institucional do clube situa a fundação em 1º de setembro de 1910, às 20h30, no Bom Retiro, e relaciona Carlos da Silva entre os cinco fundadores.",
           "source": {
-            "title": "História do Corinthians",
             "publisher": "Sport Club Corinthians Paulista",
-            "url": "https://www.corinthians.com.br/clube/historia",
+            "title": "História do Corinthians",
             "license": "Fonte institucional; fatos resumidos e atribuídos",
+            "url": "https://www.corinthians.com.br/clube/historia",
             "licenseUrl": ""
           }
         }
@@ -1216,7 +1216,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1237,12 +1237,12 @@
         {
           "id": "CC-FULL-0004",
           "catalogId": "DIAFERIA",
-          "date": "May 1910",
+          "date": "Maio de 1910",
           "title": "Uma antiga tradição ligou a concepção do clube ao cometa Halley",
           "type": "tradição de fundação",
           "summary": "Uma antiga versão situa cinco jovens trabalhadores sob o cometa luminoso no Bom Retiro e diz que imaginaram um time de futebol que brilhasse como Halley. Ela cita Antonio Pereira, Joaquim Ambrosio, Anselmo Correia, Carlos da Silva e Rafael Perrone.",
           "confidence": "medium",
-          "uncertainty": "The book calls this an old version of the birth story; its later account dates the definitive founding decision to September 1, 1910.",
+          "uncertainty": "O livro trata esta como uma versão antiga da história do nascimento; adiante, data a decisão definitiva de fundar o clube de 1º de setembro de 1910.",
           "pages": "13",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1250,12 +1250,12 @@
         {
           "id": "CC-FULL-0005",
           "catalogId": "DIAFERIA",
-          "date": "Mid-1910",
+          "date": "Meados de 1910",
           "title": "Os cinco operários planejaram o clube sob os lampiões da Rua dos Imigrantes",
           "type": "fundação",
           "summary": "Sem sede, os trabalhadores se reuniam à noite ao ar livre para discutir um clube organizado, um campo perto do Lenheiro, uma bola e o recrutamento de jogadores. O terreno pretendido ficava na região das atuais ruas Prates, Ribeiro de Lima e José Paulino, com aluguel mensal de 30 mil-réis.",
           "confidence": "high",
-          "uncertainty": "The narrative places planning around mid-July and August without exact dates for individual meetings.",
+          "uncertainty": "A narrativa situa o planejamento entre meados de julho e agosto, sem datas exatas para cada reunião.",
           "pages": "19-20",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1263,12 +1263,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1276,12 +1276,12 @@
         {
           "id": "CC-FULL-0065",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira bola do Corinthians ficou lembrada como uma compra cara",
           "type": "artefato do clube",
           "summary": "Os fundadores juntaram dinheiro para comprar uma bola nova de couro importada na Casa Fuchs, depois de viajar de bonde do Bom Retiro ao centro comercial. As fontes divergem sobre o preço de seis mil-réis, e uma tradição alternativa aponta a Casa São Caetano.",
           "confidence": "medium",
-          "uncertainty": "The amount and shop are disputed in the sources summarized by the book; the original ball is no longer extant.",
+          "uncertainty": "O valor e a loja são motivo de divergência nas fontes resumidas pelo livro; a bola original não existe mais.",
           "pages": "22, 85-88",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1340,7 +1340,7 @@
           "type": "personagens e relações raciais",
           "summary": "Davi, ferroviário e respeitado meia, jogou pelo Corinthians e era considerado um pioneiro entre os craques negros do futebol paulista. Thomaz Mazzoni afirmava que ele atuou apenas no segundo quadro; o veterano Horacio De Vincenzi apontava Bingo como o primeiro negro a jogar no primeiro quadro.",
           "confidence": "medium",
-          "uncertainty": "Sources disagree about whether Davi played for the first team and identify Bingo differently as the first Black first-team player.",
+          "uncertainty": "As fontes discordam sobre Davi ter jogado no primeiro quadro e apontam Bingo, de formas diferentes, como o primeiro jogador negro da equipe principal.",
           "pages": "59-61",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1365,10 +1365,10 @@
         {
           "text": "A biografia consultada informa que Gilmar chegou ao Corinthians em 1951 e permaneceu no clube por cerca de uma década, somando 396 partidas, antes de sua consagração também pela Seleção Brasileira.",
           "source": {
-            "title": "Gylmar dos Santos Neves",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Gylmar_dos_Santos_Neves",
+            "title": "Gylmar dos Santos Neves",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Gylmar_dos_Santos_Neves",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -1440,10 +1440,10 @@
         {
           "text": "A história institucional do clube situa a fundação em 1º de setembro de 1910, às 20h30, no Bom Retiro, e relaciona Joaquim Ambrósio entre os cinco fundadores.",
           "source": {
-            "title": "História do Corinthians",
             "publisher": "Sport Club Corinthians Paulista",
-            "url": "https://www.corinthians.com.br/clube/historia",
+            "title": "História do Corinthians",
             "license": "Fonte institucional; fatos resumidos e atribuídos",
+            "url": "https://www.corinthians.com.br/clube/historia",
             "licenseUrl": ""
           }
         }
@@ -1498,10 +1498,10 @@
         {
           "text": "A história institucional do clube situa a fundação em 1º de setembro de 1910, às 20h30, no Bom Retiro, e relaciona Jorge Campbell entre os cinco fundadores.",
           "source": {
-            "title": "História do Corinthians",
             "publisher": "Sport Club Corinthians Paulista",
-            "url": "https://www.corinthians.com.br/clube/historia",
+            "title": "História do Corinthians",
             "license": "Fonte institucional; fatos resumidos e atribuídos",
+            "url": "https://www.corinthians.com.br/clube/historia",
             "licenseUrl": ""
           }
         }
@@ -1548,7 +1548,7 @@
           "type": "primeiro gol",
           "summary": "Na segunda partida do Corinthians, contra o Estrela Polar, Luiz Fabi fez o primeiro gol da história do clube; Jorge Campbell marcou o segundo na vitória por 2 a 0. Os torcedores comemoraram com cerveja comprada em conjunto da Cervejaria Germania.",
           "confidence": "high",
-          "uncertainty": "The passage does not give the date of the match.",
+          "uncertainty": "O trecho não informa a data da partida.",
           "pages": "57-58",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1561,7 +1561,7 @@
           "type": "partida",
           "summary": "Mais tarde, o Corinthians goleou por 5 a 0 a Associação Athletica da Lapa, formada por ferroviários, e promoveu outra comemoração com cerveja. O resultado fortaleceu a reputação do time entre seus primeiros adversários.",
           "confidence": "high",
-          "uncertainty": "The exact match date and goal scorers are not specified in this passage.",
+          "uncertainty": "A data exata da partida e os autores dos gols não são informados neste trecho.",
           "pages": "57-58",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1621,12 +1621,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1688,7 +1688,7 @@
           "type": "primeiro gol",
           "summary": "Na segunda partida do Corinthians, contra o Estrela Polar, Luiz Fabi fez o primeiro gol da história do clube; Jorge Campbell marcou o segundo na vitória por 2 a 0. Os torcedores comemoraram com cerveja comprada em conjunto da Cervejaria Germania.",
           "confidence": "high",
-          "uncertainty": "The passage does not give the date of the match.",
+          "uncertainty": "O trecho não informa a data da partida.",
           "pages": "57-58",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1714,7 +1714,7 @@
           "type": "partida",
           "summary": "Depois de eliminar o Minas Gerais, o Corinthians venceu por 4 a 0 o São Paulo Sport Club e completou a campanha classificatória. Luiz Fabi marcou duas vezes; Peres e Campanella fizeram os outros gols.",
           "confidence": "high",
-          "uncertainty": "The account does not state the match's exact date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -1752,10 +1752,10 @@
         {
           "text": "A biografia consultada registra Marlene Matheus na presidência do Corinthians entre 1991 e 1993. Sua gestão também é associada à conquista da Supercopa do Brasil de 1991; esses dados devem ser lidos como complemento biográfico, não como substituição dos registros institucionais do clube.",
           "source": {
-            "title": "Marlene Matheus",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Marlene_Matheus",
+            "title": "Marlene Matheus",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Marlene_Matheus",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -1823,10 +1823,10 @@
         {
           "text": "A página biográfica consultada registra que Neco começou no terceiro quadro em 1911, venceu oito Campeonatos Paulistas pelo Corinthians e contabilizou 247 gols em 281 partidas. A contagem total diverge dos números do catálogo e fica atribuída à Wikipédia, sem substituir os registros originais.",
           "source": {
-            "title": "Neco",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Neco",
+            "title": "Neco",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Neco",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -1978,10 +1978,10 @@
         {
           "text": "A biografia consultada situa a chegada de Neto ao Corinthians em 1989 e lhe atribui nove gols na campanha do primeiro título brasileiro do clube, conquistado em 1990.",
           "source": {
-            "title": "Neto (futebolista)",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Neto_(futebolista)",
+            "title": "Neto (futebolista)",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Neto_(futebolista)",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -2309,10 +2309,10 @@
         {
           "text": "A página biográfica consultada atribui a Osvaldo Brandão 441 partidas como treinador do Corinthians e relaciona sua trajetória às conquistas paulistas de 1954 e 1977, esta última encerrando um jejum estadual de 22 anos.",
           "source": {
-            "title": "Osvaldo Brandão",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Osvaldo_Brand%C3%A3o",
+            "title": "Osvaldo Brandão",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Osvaldo_Brand%C3%A3o",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -2570,7 +2570,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -2617,12 +2617,12 @@
         {
           "id": "CC-FULL-0004",
           "catalogId": "DIAFERIA",
-          "date": "May 1910",
+          "date": "Maio de 1910",
           "title": "Uma antiga tradição ligou a concepção do clube ao cometa Halley",
           "type": "tradição de fundação",
           "summary": "Uma antiga versão situa cinco jovens trabalhadores sob o cometa luminoso no Bom Retiro e diz que imaginaram um time de futebol que brilhasse como Halley. Ela cita Antonio Pereira, Joaquim Ambrosio, Anselmo Correia, Carlos da Silva e Rafael Perrone.",
           "confidence": "medium",
-          "uncertainty": "The book calls this an old version of the birth story; its later account dates the definitive founding decision to September 1, 1910.",
+          "uncertainty": "O livro trata esta como uma versão antiga da história do nascimento; adiante, data a decisão definitiva de fundar o clube de 1º de setembro de 1910.",
           "pages": "13",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -2630,12 +2630,12 @@
         {
           "id": "CC-FULL-0005",
           "catalogId": "DIAFERIA",
-          "date": "Mid-1910",
+          "date": "Meados de 1910",
           "title": "Os cinco operários planejaram o clube sob os lampiões da Rua dos Imigrantes",
           "type": "fundação",
           "summary": "Sem sede, os trabalhadores se reuniam à noite ao ar livre para discutir um clube organizado, um campo perto do Lenheiro, uma bola e o recrutamento de jogadores. O terreno pretendido ficava na região das atuais ruas Prates, Ribeiro de Lima e José Paulino, com aluguel mensal de 30 mil-réis.",
           "confidence": "high",
-          "uncertainty": "The narrative places planning around mid-July and August without exact dates for individual meetings.",
+          "uncertainty": "A narrativa situa o planejamento entre meados de julho e agosto, sem datas exatas para cada reunião.",
           "pages": "19-20",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -2643,12 +2643,12 @@
         {
           "id": "CC-FULL-0065",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira bola do Corinthians ficou lembrada como uma compra cara",
           "type": "artefato do clube",
           "summary": "Os fundadores juntaram dinheiro para comprar uma bola nova de couro importada na Casa Fuchs, depois de viajar de bonde do Bom Retiro ao centro comercial. As fontes divergem sobre o preço de seis mil-réis, e uma tradição alternativa aponta a Casa São Caetano.",
           "confidence": "medium",
-          "uncertainty": "The amount and shop are disputed in the sources summarized by the book; the original ball is no longer extant.",
+          "uncertainty": "O valor e a loja são motivo de divergência nas fontes resumidas pelo livro; a bola original não existe mais.",
           "pages": "22, 85-88",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -2673,10 +2673,10 @@
         {
           "text": "A biografia consultada registra que a carreira profissional de Roberto Rivellino começou no Corinthians e atribui ao jogador 141 gols pelo clube. A mesma página relaciona sua trajetória corinthiana à campanha da Seleção Brasileira campeã mundial em 1970.",
           "source": {
-            "title": "Rivellino",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Rivellino",
+            "title": "Rivellino",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Rivellino",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -2862,10 +2862,10 @@
         {
           "text": "A biografia consultada registra que Sócrates cursou Medicina na Universidade de São Paulo enquanto jogava pelo Botafogo de Ribeirão Preto e concluiu a graduação em 1977.",
           "source": {
-            "title": "Sócrates (futebolista)",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/S%C3%B3crates_(futebolista)",
+            "title": "Sócrates (futebolista)",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/S%C3%B3crates_(futebolista)",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -3090,10 +3090,10 @@
         {
           "text": "A biografia consultada situa a passagem de Teleco pelo Corinthians entre 1934 e 1944 e lista os títulos paulistas de 1937, 1938, 1939 e 1941. Ela registra 257 gols em 250 jogos, números diferentes dos 243 gols em 234 jogos atribuídos ao catálogo; ambas as contagens permanecem identificadas por sua fonte.",
           "source": {
-            "title": "Teleco",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Teleco",
+            "title": "Teleco",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Teleco",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -3187,7 +3187,7 @@
           "type": "partida internacional",
           "summary": "O Corinthians vencia o Boca Juniors por 2 a 0 no Parque São Jorge quando o árbitro marcou um pênalti; os argentinos deixaram o campo em protesto antes da cobrança. O gol com a meta vazia não foi oficializado, embora a bola e a tradição do clube tenham preservado o episódio.",
           "confidence": "high",
-          "uncertainty": "The source distinguishes the 2-0 recorded result from the uncounted penalty goal into an empty net.",
+          "uncertainty": "A fonte distingue o resultado registrado de 2 a 0 do gol de pênalti, não contado, com a meta vazia.",
           "pages": "107-108",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -3330,7 +3330,7 @@
           "type": "clássico e tradição",
           "summary": "O Corinthians venceu o Palestra Italia por 2 a 0 no Parque São Jorge, com dois gols de Teleco, depois que um torcedor rival soltou em campo um galo pintado de verde. A ave morreu durante a confusão, e duas penas foram guardadas como troféus.",
           "confidence": "medium",
-          "uncertainty": "The book notes disputes about the rooster story and authenticity of the many feathers later claimed by supporters; only two feathers were said to be authenticated.",
+          "uncertainty": "O livro registra controvérsias sobre a história do galo e a autenticidade das muitas penas depois exibidas por torcedores; só duas teriam sido autenticadas.",
           "pages": "92-93",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -3434,7 +3434,7 @@
           "type": "tradição contestada",
           "summary": "Uma bola quadrada está exposta entre os troféus do Corinthians. Uma versão diz que um torcedor a atirou em campo num jogo contra a Portuguesa e o árbitro a expulsou; Teleco, antigo responsável pelos troféus, não confirmou a história.",
           "confidence": "low",
-          "uncertainty": "The ball has no surviving date or explanation, and the anecdote is explicitly unconfirmed.",
+          "uncertainty": "Não há data nem explicação preservada para a bola, e a história é expressamente não confirmada.",
           "pages": "89-91",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -3459,10 +3459,10 @@
         {
           "text": "A página biográfica consultada informa que Tupãzinho chegou ao Corinthians no início de 1990, emprestado pelo São Bento, e marcou o gol do título brasileiro corinthiano em 16 de dezembro daquele ano.",
           "source": {
-            "title": "Tupãzinho (futebolista, 1968)",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Tup%C3%A3zinho_(futebolista,_1968)",
+            "title": "Tupãzinho (futebolista, 1968)",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Tup%C3%A3zinho_(futebolista,_1968)",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -3637,10 +3637,10 @@
         {
           "text": "A página biográfica consultada registra oito mandatos de Vicente Matheus na presidência do Corinthians, distribuídos ao longo de dezoito anos entre 1959 e 1991, sem continuidade em todos os períodos.",
           "source": {
-            "title": "Vicente Matheus",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Vicente_Matheus",
+            "title": "Vicente Matheus",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Vicente_Matheus",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -3898,10 +3898,10 @@
         {
           "text": "A biografia consultada informa que Wladimir começou nas categorias de base do Corinthians, tornou-se titular em 1972 e foi um dos líderes da Democracia Corinthiana. A mesma fonte lhe atribui 806 partidas pelo clube e quatro títulos paulistas.",
           "source": {
-            "title": "Wladimir Rodrigues dos Santos",
             "publisher": "Wikipédia",
-            "url": "https://pt.wikipedia.org/wiki/Wladimir_Rodrigues_dos_Santos",
+            "title": "Wladimir Rodrigues dos Santos",
             "license": "CC BY-SA 4.0; resumo factual adaptado com atribuição",
+            "url": "https://pt.wikipedia.org/wiki/Wladimir_Rodrigues_dos_Santos",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         }
@@ -4098,7 +4098,7 @@
           "type": "primeiro troféu",
           "summary": "O primeiro troféu oficialmente reconhecido foi oferecido pela colônia italiana de São Paulo e disputado numa corrida de resistência. Antes dele, o Corinthians pode ter vencido pequenas taças de futebol, depois perdidas ou dispersadas.",
           "confidence": "high",
-          "uncertainty": "The source says the earlier football cups are believed to have existed, but they are not documented or preserved.",
+          "uncertainty": "A fonte diz que se acredita na existência de taças de futebol anteriores, mas elas não estão documentadas nem preservadas.",
           "pages": "52, 64",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -4183,7 +4183,7 @@
           "type": "partida e classificação",
           "summary": "O Corinthians venceu o Minas Gerais por 1 a 0 numa partida decisiva e disputada, com Casimiro do Amaral mantendo o gol inviolado. A vitória garantiu a entrada do clube na divisão principal da Liga Paulista.",
           "confidence": "high",
-          "uncertainty": "The account gives no exact match date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -4196,7 +4196,7 @@
           "type": "partida",
           "summary": "Depois de eliminar o Minas Gerais, o Corinthians venceu por 4 a 0 o São Paulo Sport Club e completou a campanha classificatória. Luiz Fabi marcou duas vezes; Peres e Campanella fizeram os outros gols.",
           "confidence": "high",
-          "uncertainty": "The account does not state the match's exact date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -4298,7 +4298,7 @@
           "type": "clássico e tradição",
           "summary": "O Corinthians venceu o Palestra Italia por 2 a 0 no Parque São Jorge, com dois gols de Teleco, depois que um torcedor rival soltou em campo um galo pintado de verde. A ave morreu durante a confusão, e duas penas foram guardadas como troféus.",
           "confidence": "medium",
-          "uncertainty": "The book notes disputes about the rooster story and authenticity of the many feathers later claimed by supporters; only two feathers were said to be authenticated.",
+          "uncertainty": "O livro registra controvérsias sobre a história do galo e a autenticidade das muitas penas depois exibidas por torcedores; só duas teriam sido autenticadas.",
           "pages": "92-93",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -5167,7 +5167,7 @@
           "type": "virada",
           "summary": "O Palmeiras vencia por 2 a 0 no intervalo; Mirandinha e Adãozinho empataram para o Corinthians, mas Leivinha recolocou o rival à frente, por 3 a 2. Nos minutos finais, Tiao e Mirandinha marcaram e o Corinthians venceu por 4 a 3; a bola foi guardada como símbolo da tradição de viradas.",
           "confidence": "high",
-          "uncertainty": "The month is given as April, but the exact day is not stated.",
+          "uncertainty": "O mês informado é abril, mas o dia exato não é dito.",
           "pages": "95-96",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -5251,7 +5251,7 @@
         {
           "id": "CC-FULL-0018",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A torcida se reuniu antes de o time estar formado",
           "type": "torcida",
           "summary": "A barbearia e a confeitaria de Afonso Desidério serviam de pontos de encontro dos torcedores antes de haver um time definido ou sede formal. Os jogadores eram recrutados no Botafogo, Tiradentes, Domitila e outros times de bairro.",
@@ -5385,7 +5385,7 @@
           "type": "partida e troféu",
           "summary": "Depois da expulsão de Brito no fim do primeiro tempo, o Corinthians atuou com dez homens e derrotou o Palestra Italia por 2 a 0 na etapa final. A bola da partida foi preservada com inscrição que registra o resultado contra o Palestra e o árbitro Afonso Mesquita.",
           "confidence": "high",
-          "uncertainty": "Corinthians chronicles considered the dismissal unjust; the book preserves that interpretation.",
+          "uncertainty": "As crônicas corinthianas consideraram a expulsão injusta; o livro preserva essa interpretação.",
           "pages": "103-104",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -6063,12 +6063,12 @@
         {
           "id": "CC-FULL-0020",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "Corinthians foi escolhido em vez de Santos Dumont e Carlos Gomes",
           "type": "escolha do nome",
           "summary": "Foram propostos Santos Dumont e Carlos Gomes como nomes para o novo clube. Joaquim Ambrosio defendeu Sport Club Corinthians Paulista, inspirado no time inglês que acabara de visitar o Brasil e em seu espírito esportivo; a maioria aprovou a proposta. Antônio Pereira, contrário, ficou de mãos abaixadas na votação, mas acabou aceitando a escolha.",
           "confidence": "high",
-          "uncertainty": "The lamp-lit parallel with the English club appears as part of the founders' argument, not as a verified documentary record.",
+          "uncertainty": "O paralelo com o clube inglês, à luz do lampião, aparece como parte do argumento dos fundadores, não como registro documental verificado.",
           "pages": "39, 42-43",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -6665,7 +6665,7 @@
           "type": "dirigentes",
           "summary": "Os trabalhadores procuraram o alfaiate Miguel Bataglia quando precisaram de um presidente, recursos e apoio organizacional. Ele aceitou ocupar o cargo provisoriamente enquanto o clube era estruturado.",
           "confidence": "medium",
-          "uncertainty": "The book gives conflicting estimates of whether his tenure lasted about fifteen days, one month or longer, but says it was under three months.",
+          "uncertainty": "O livro traz estimativas conflitantes sobre a duração do mandato (cerca de quinze dias, um mês ou mais), mas diz que foi menos de três meses.",
           "pages": "20-21, 64",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -6673,12 +6673,12 @@
         {
           "id": "CC-FULL-0076",
           "catalogId": "DIAFERIA",
-          "date": "1910-08-31 to 1910-09-04",
+          "date": "1910-08-31 a 1910-09-04",
           "title": "A visita do Corinthian inglês a São Paulo mobilizou amplo público",
           "type": "cultura futebolística",
           "summary": "A imprensa da época descreveu grande entusiasmo e arquibancadas cheias no Velódromo para os jogos do time inglês, com participação destacada de mulheres e interesse popular. As partidas também foram filmadas e exibidas no teatro Radium.",
           "confidence": "high",
-          "uncertainty": "The newspaper description is vivid reportage and does not provide a verified attendance figure.",
+          "uncertainty": "A descrição do jornal é uma reportagem vívida e não traz um número verificado de público.",
           "pages": "34-36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -6691,7 +6691,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -6712,7 +6712,7 @@
         {
           "id": "CC-FULL-0080",
           "catalogId": "DIAFERIA",
-          "date": "1910; from 1914",
+          "date": "1910; a partir de 1914",
           "title": "Hugo Magnani atuou mais tarde no segundo quadro corinthiano",
           "type": "trajetória de jogador",
           "summary": "Em 1910, Hugo Magnani era um jogador promissor de várzea de 13 anos. A partir de 1914, atuou como centro-médio no Corinthians e foi um jogador útil do segundo quadro, sem chegar ao primeiro.",
@@ -6803,7 +6803,7 @@
         {
           "id": "CC-FULL-0007",
           "catalogId": "DIAFERIA",
-          "date": "August 1910",
+          "date": "Agosto de 1910",
           "title": "A barbearia de Salvador Bataglia virou ponto de reunião dos fundadores",
           "type": "fundação",
           "summary": "A barbearia de Salvador Bataglia, na esquina das ruas dos Italianos e Júlio Conceição, sediou as reuniões preparatórias. Segundo o livro, foi ali que o modesto projeto começou a tomar forma concreta.",
@@ -6816,12 +6816,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -7004,7 +7004,7 @@
           "type": "partida e classificação",
           "summary": "O Corinthians venceu o Minas Gerais por 1 a 0 numa partida decisiva e disputada, com Casimiro do Amaral mantendo o gol inviolado. A vitória garantiu a entrada do clube na divisão principal da Liga Paulista.",
           "confidence": "high",
-          "uncertainty": "The account gives no exact match date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -7586,7 +7586,7 @@
           "type": "vida social do clube",
           "summary": "Uma festa junina no Parque São Jorge, lembrada por Wladimir de Toledo Piza, teve fogos que o presidente Alfredo Schurig recebera como pagamento de uma dívida. Segundo o relato, 300 novos associados ingressaram no clube em um só dia.",
           "confidence": "medium",
-          "uncertainty": "The book gives no exact year and reports the result through a later recollection.",
+          "uncertainty": "O livro não informa o ano exato e conta o resultado a partir de uma lembrança posterior.",
           "pages": "78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -7903,12 +7903,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -8326,7 +8326,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -9120,7 +9120,7 @@
           "type": "primeiro troféu",
           "summary": "O primeiro troféu oficialmente reconhecido foi oferecido pela colônia italiana de São Paulo e disputado numa corrida de resistência. Antes dele, o Corinthians pode ter vencido pequenas taças de futebol, depois perdidas ou dispersadas.",
           "confidence": "high",
-          "uncertainty": "The source says the earlier football cups are believed to have existed, but they are not documented or preserved.",
+          "uncertainty": "A fonte diz que se acredita na existência de taças de futebol anteriores, mas elas não estão documentadas nem preservadas.",
           "pages": "52, 64",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -9880,7 +9880,7 @@
           "type": "clássico e tradição",
           "summary": "O Corinthians venceu o Palestra Italia por 2 a 0 no Parque São Jorge, com dois gols de Teleco, depois que um torcedor rival soltou em campo um galo pintado de verde. A ave morreu durante a confusão, e duas penas foram guardadas como troféus.",
           "confidence": "medium",
-          "uncertainty": "The book notes disputes about the rooster story and authenticity of the many feathers later claimed by supporters; only two feathers were said to be authenticated.",
+          "uncertainty": "O livro registra controvérsias sobre a história do galo e a autenticidade das muitas penas depois exibidas por torcedores; só duas teriam sido autenticadas.",
           "pages": "92-93",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -9923,7 +9923,7 @@
           "type": "tradição contestada",
           "summary": "Uma briga entre jogadores e dirigentes no Velódromo terminou com o arremesso da Taça Penteado no rio Tietê, onde desapareceu. Outra versão posterior afirma que ela reapareceu como doação durante a campanha Ouro para o Bem de São Paulo, em 1932, mas o livro trata essa história como rumor.",
           "confidence": "medium",
-          "uncertainty": "The book says the trophy disappeared and separately notes an unconfirmed claim that it later reappeared in 1932.",
+          "uncertainty": "O livro diz que o troféu desapareceu e registra, à parte, uma afirmação não confirmada de que ele reapareceu em 1932.",
           "pages": "18, 21, 70-72",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -9936,7 +9936,7 @@
           "type": "governança do futebol",
           "summary": "Disputas em torno da Taça Penteado, da política entre clubes e do custo de uso do Velódromo levaram o Paulistano a romper com a Liga Paulista e fundar a APEA, em 1913. A APEA ficou associada aos clubes de elite, enquanto a Liga era vista como mais aberta a equipes de bairro e de trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The text traces the split to several accumulated causes, not a single date or event.",
+          "uncertainty": "O texto atribui a cisão a várias causas acumuladas, não a uma única data ou acontecimento.",
           "pages": "70-72, 74",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -9970,12 +9970,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10054,7 +10054,7 @@
           "type": "governança do futebol",
           "summary": "Disputas em torno da Taça Penteado, da política entre clubes e do custo de uso do Velódromo levaram o Paulistano a romper com a Liga Paulista e fundar a APEA, em 1913. A APEA ficou associada aos clubes de elite, enquanto a Liga era vista como mais aberta a equipes de bairro e de trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The text traces the split to several accumulated causes, not a single date or event.",
+          "uncertainty": "O texto atribui a cisão a várias causas acumuladas, não a uma única data ou acontecimento.",
           "pages": "70-72, 74",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10130,7 +10130,7 @@
           "type": "cultura popular",
           "summary": "Uma epígrafe do livro atribui a Antonio de Alcantara Machado um grito de guerra mosqueteiro, registrado em Cavaquinho e Saxofone. A referência documenta uma aparição literária do canto da torcida, mas não informa a data.",
           "confidence": "high",
-          "uncertainty": "The book gives no date for the recording or publication of the cited passage.",
+          "uncertainty": "O livro não informa a data do registro nem da publicação do trecho citado.",
           "pages": null,
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10194,7 +10194,7 @@
           "type": "dirigentes",
           "summary": "Os trabalhadores procuraram o alfaiate Miguel Bataglia quando precisaram de um presidente, recursos e apoio organizacional. Ele aceitou ocupar o cargo provisoriamente enquanto o clube era estruturado.",
           "confidence": "medium",
-          "uncertainty": "The book gives conflicting estimates of whether his tenure lasted about fifteen days, one month or longer, but says it was under three months.",
+          "uncertainty": "O livro traz estimativas conflitantes sobre a duração do mandato (cerca de quinze dias, um mês ou mais), mas diz que foi menos de três meses.",
           "pages": "20-21, 64",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10202,12 +10202,12 @@
         {
           "id": "CC-FULL-0076",
           "catalogId": "DIAFERIA",
-          "date": "1910-08-31 to 1910-09-04",
+          "date": "1910-08-31 a 1910-09-04",
           "title": "A visita do Corinthian inglês a São Paulo mobilizou amplo público",
           "type": "cultura futebolística",
           "summary": "A imprensa da época descreveu grande entusiasmo e arquibancadas cheias no Velódromo para os jogos do time inglês, com participação destacada de mulheres e interesse popular. As partidas também foram filmadas e exibidas no teatro Radium.",
           "confidence": "high",
-          "uncertainty": "The newspaper description is vivid reportage and does not provide a verified attendance figure.",
+          "uncertainty": "A descrição do jornal é uma reportagem vívida e não traz um número verificado de público.",
           "pages": "34-36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10220,7 +10220,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10259,7 +10259,7 @@
           "type": "finanças do clube",
           "summary": "Como faltavam os 5 mil-réis exigidos para a inscrição na Liga Paulista, Caparelli pediu o dinheiro emprestado ao cunhado e correu para entregá-lo ao clube. O episódio mostra a limitação financeira da equipe operária na busca por competição oficial.",
           "confidence": "medium",
-          "uncertainty": "The recollection gives no date for the loan and does not provide Caparelli's full name.",
+          "uncertainty": "A lembrança não informa a data do empréstimo nem o nome completo de Caparelli.",
           "pages": "62",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10267,7 +10267,7 @@
         {
           "id": "CC-FULL-0007",
           "catalogId": "DIAFERIA",
-          "date": "August 1910",
+          "date": "Agosto de 1910",
           "title": "A barbearia de Salvador Bataglia virou ponto de reunião dos fundadores",
           "type": "fundação",
           "summary": "A barbearia de Salvador Bataglia, na esquina das ruas dos Italianos e Júlio Conceição, sediou as reuniões preparatórias. Segundo o livro, foi ali que o modesto projeto começou a tomar forma concreta.",
@@ -10280,12 +10280,12 @@
         {
           "id": "CC-FULL-0004",
           "catalogId": "DIAFERIA",
-          "date": "May 1910",
+          "date": "Maio de 1910",
           "title": "Uma antiga tradição ligou a concepção do clube ao cometa Halley",
           "type": "tradição de fundação",
           "summary": "Uma antiga versão situa cinco jovens trabalhadores sob o cometa luminoso no Bom Retiro e diz que imaginaram um time de futebol que brilhasse como Halley. Ela cita Antonio Pereira, Joaquim Ambrosio, Anselmo Correia, Carlos da Silva e Rafael Perrone.",
           "confidence": "medium",
-          "uncertainty": "The book calls this an old version of the birth story; its later account dates the definitive founding decision to September 1, 1910.",
+          "uncertainty": "O livro trata esta como uma versão antiga da história do nascimento; adiante, data a decisão definitiva de fundar o clube de 1º de setembro de 1910.",
           "pages": "13",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10293,12 +10293,12 @@
         {
           "id": "CC-FULL-0005",
           "catalogId": "DIAFERIA",
-          "date": "Mid-1910",
+          "date": "Meados de 1910",
           "title": "Os cinco operários planejaram o clube sob os lampiões da Rua dos Imigrantes",
           "type": "fundação",
           "summary": "Sem sede, os trabalhadores se reuniam à noite ao ar livre para discutir um clube organizado, um campo perto do Lenheiro, uma bola e o recrutamento de jogadores. O terreno pretendido ficava na região das atuais ruas Prates, Ribeiro de Lima e José Paulino, com aluguel mensal de 30 mil-réis.",
           "confidence": "high",
-          "uncertainty": "The narrative places planning around mid-July and August without exact dates for individual meetings.",
+          "uncertainty": "A narrativa situa o planejamento entre meados de julho e agosto, sem datas exatas para cada reunião.",
           "pages": "19-20",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10311,7 +10311,7 @@
           "type": "artefato do clube",
           "summary": "Segundo a lembrança de Antonio Pereira, a segunda bola do clube foi presenteada por Neco, então ainda menino e futuro destaque corinthiano. A primeira bola havia sido comprada com dinheiro reunido entre fundadores e simpatizantes.",
           "confidence": "medium",
-          "uncertainty": "The account is Pereira's retrospective recollection; no date for the gift is provided.",
+          "uncertainty": "O relato é uma lembrança posterior de Pereira; a data do presente não é informada.",
           "pages": "62",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10324,7 +10324,7 @@
           "type": "associação e sócios",
           "summary": "Antonio Pereira trocou sua carteirinha de associado, número 2, com Joao da Silva, que tinha a de número 9, para reconhecer o trabalho de Silva pelo Corinthians. A partir da troca, Joao da Silva ficou com o número 2.",
           "confidence": "medium",
-          "uncertainty": "The book relates the exchange through Pereira's recollection and gives no date.",
+          "uncertainty": "O livro conta a troca a partir da lembrança de Pereira e não informa a data.",
           "pages": "62",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10332,12 +10332,12 @@
         {
           "id": "CC-FULL-0020",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "Corinthians foi escolhido em vez de Santos Dumont e Carlos Gomes",
           "type": "escolha do nome",
           "summary": "Foram propostos Santos Dumont e Carlos Gomes como nomes para o novo clube. Joaquim Ambrosio defendeu Sport Club Corinthians Paulista, inspirado no time inglês que acabara de visitar o Brasil e em seu espírito esportivo; a maioria aprovou a proposta. Antônio Pereira, contrário, ficou de mãos abaixadas na votação, mas acabou aceitando a escolha.",
           "confidence": "high",
-          "uncertainty": "The lamp-lit parallel with the English club appears as part of the founders' argument, not as a verified documentary record.",
+          "uncertainty": "O paralelo com o clube inglês, à luz do lampião, aparece como parte do argumento dos fundadores, não como registro documental verificado.",
           "pages": "39, 42-43",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10345,12 +10345,12 @@
         {
           "id": "CC-FULL-0024",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "O jornalista Mario Cardim foi apontado como autor dos primeiros estatutos",
           "type": "história institucional",
           "summary": "Depois que Antonio Pereira pediu ajuda por intermédio de Jose Rubiao, o jornalista e dirigente esportivo Mario Cardim redigiu os estatutos do novo clube. O livro informa que as páginas se perderam e considera plausível essa autoria com base em lembranças recolhidas por Wladimir de Toledo Piza.",
           "confidence": "medium",
-          "uncertainty": "The first statutes have not survived; authorship rests on oral recollections rather than the document itself.",
+          "uncertainty": "O primeiro estatuto não sobreviveu; a autoria se apoia em lembranças orais, não no próprio documento.",
           "pages": "49-52",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10358,12 +10358,12 @@
         {
           "id": "CC-FULL-0065",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira bola do Corinthians ficou lembrada como uma compra cara",
           "type": "artefato do clube",
           "summary": "Os fundadores juntaram dinheiro para comprar uma bola nova de couro importada na Casa Fuchs, depois de viajar de bonde do Bom Retiro ao centro comercial. As fontes divergem sobre o preço de seis mil-réis, e uma tradição alternativa aponta a Casa São Caetano.",
           "confidence": "medium",
-          "uncertainty": "The amount and shop are disputed in the sources summarized by the book; the original ball is no longer extant.",
+          "uncertainty": "O valor e a loja são motivo de divergência nas fontes resumidas pelo livro; a bola original não existe mais.",
           "pages": "22, 85-88",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -10437,12 +10437,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -11792,12 +11792,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -13243,7 +13243,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -14165,7 +14165,7 @@
           "type": "personagens e partidas",
           "summary": "Bianco Spartaco Gambini ingressou no Corinthians depois da classificação do clube para a Liga, participou dos primeiros jogos internacionais contra o Torino e deixou a equipe rumo ao Mackenzie e depois ao Palestra Italia. O livro diz que ele ajudou a fortalecer o clube da colônia italiana.",
           "confidence": "medium",
-          "uncertainty": "The account does not give the dates of the Torino matches and identifies his departure to Mackenzie in 1915 and move to Palestra by 1916.",
+          "uncertainty": "O relato não informa as datas dos jogos contra o Torino; situa a ida para o Mackenzie em 1915 e a mudança para o Palestra até 1916.",
           "pages": "68",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -14814,7 +14814,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -14854,7 +14854,7 @@
           "type": "partida e troféu",
           "summary": "Depois da expulsão de Brito no fim do primeiro tempo, o Corinthians atuou com dez homens e derrotou o Palestra Italia por 2 a 0 na etapa final. A bola da partida foi preservada com inscrição que registra o resultado contra o Palestra e o árbitro Afonso Mesquita.",
           "confidence": "high",
-          "uncertainty": "Corinthians chronicles considered the dismissal unjust; the book preserves that interpretation.",
+          "uncertainty": "As crônicas corinthianas consideraram a expulsão injusta; o livro preserva essa interpretação.",
           "pages": "103-104",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -14931,7 +14931,7 @@
           "type": "partida e classificação",
           "summary": "O Corinthians venceu o Minas Gerais por 1 a 0 numa partida decisiva e disputada, com Casimiro do Amaral mantendo o gol inviolado. A vitória garantiu a entrada do clube na divisão principal da Liga Paulista.",
           "confidence": "high",
-          "uncertainty": "The account gives no exact match date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -15224,7 +15224,7 @@
           "type": "personagens e relações raciais",
           "summary": "Davi, ferroviário e respeitado meia, jogou pelo Corinthians e era considerado um pioneiro entre os craques negros do futebol paulista. Thomaz Mazzoni afirmava que ele atuou apenas no segundo quadro; o veterano Horacio De Vincenzi apontava Bingo como o primeiro negro a jogar no primeiro quadro.",
           "confidence": "medium",
-          "uncertainty": "Sources disagree about whether Davi played for the first team and identify Bingo differently as the first Black first-team player.",
+          "uncertainty": "As fontes discordam sobre Davi ter jogado no primeiro quadro e apontam Bingo, de formas diferentes, como o primeiro jogador negro da equipe principal.",
           "pages": "59-61",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -15401,7 +15401,7 @@
           "type": "partida",
           "summary": "Depois de eliminar o Minas Gerais, o Corinthians venceu por 4 a 0 o São Paulo Sport Club e completou a campanha classificatória. Luiz Fabi marcou duas vezes; Peres e Campanella fizeram os outros gols.",
           "confidence": "high",
-          "uncertainty": "The account does not state the match's exact date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -15557,7 +15557,7 @@
           "type": "finanças do clube",
           "summary": "Como faltavam os 5 mil-réis exigidos para a inscrição na Liga Paulista, Caparelli pediu o dinheiro emprestado ao cunhado e correu para entregá-lo ao clube. O episódio mostra a limitação financeira da equipe operária na busca por competição oficial.",
           "confidence": "medium",
-          "uncertainty": "The recollection gives no date for the loan and does not provide Caparelli's full name.",
+          "uncertainty": "A lembrança não informa a data do empréstimo nem o nome completo de Caparelli.",
           "pages": "62",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -16239,12 +16239,12 @@
         {
           "id": "CC-FULL-0020",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "Corinthians foi escolhido em vez de Santos Dumont e Carlos Gomes",
           "type": "escolha do nome",
           "summary": "Foram propostos Santos Dumont e Carlos Gomes como nomes para o novo clube. Joaquim Ambrosio defendeu Sport Club Corinthians Paulista, inspirado no time inglês que acabara de visitar o Brasil e em seu espírito esportivo; a maioria aprovou a proposta. Antônio Pereira, contrário, ficou de mãos abaixadas na votação, mas acabou aceitando a escolha.",
           "confidence": "high",
-          "uncertainty": "The lamp-lit parallel with the English club appears as part of the founders' argument, not as a verified documentary record.",
+          "uncertainty": "O paralelo com o clube inglês, à luz do lampião, aparece como parte do argumento dos fundadores, não como registro documental verificado.",
           "pages": "39, 42-43",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -16753,7 +16753,7 @@
           "type": "partida e classificação",
           "summary": "O Corinthians venceu o Minas Gerais por 1 a 0 numa partida decisiva e disputada, com Casimiro do Amaral mantendo o gol inviolado. A vitória garantiu a entrada do clube na divisão principal da Liga Paulista.",
           "confidence": "high",
-          "uncertainty": "The account gives no exact match date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -17496,7 +17496,7 @@
           "type": "virada",
           "summary": "O Palmeiras vencia por 2 a 0 no intervalo; Mirandinha e Adãozinho empataram para o Corinthians, mas Leivinha recolocou o rival à frente, por 3 a 2. Nos minutos finais, Tiao e Mirandinha marcaram e o Corinthians venceu por 4 a 3; a bola foi guardada como símbolo da tradição de viradas.",
           "confidence": "high",
-          "uncertainty": "The month is given as April, but the exact day is not stated.",
+          "uncertainty": "O mês informado é abril, mas o dia exato não é dito.",
           "pages": "95-96",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -17606,7 +17606,7 @@
         {
           "id": "CC-FULL-0018",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A torcida se reuniu antes de o time estar formado",
           "type": "torcida",
           "summary": "A barbearia e a confeitaria de Afonso Desidério serviam de pontos de encontro dos torcedores antes de haver um time definido ou sede formal. Os jogadores eram recrutados no Botafogo, Tiradentes, Domitila e outros times de bairro.",
@@ -17619,12 +17619,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -17667,7 +17667,7 @@
           "type": "governança do futebol",
           "summary": "Disputas em torno da Taça Penteado, da política entre clubes e do custo de uso do Velódromo levaram o Paulistano a romper com a Liga Paulista e fundar a APEA, em 1913. A APEA ficou associada aos clubes de elite, enquanto a Liga era vista como mais aberta a equipes de bairro e de trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The text traces the split to several accumulated causes, not a single date or event.",
+          "uncertainty": "O texto atribui a cisão a várias causas acumuladas, não a uma única data ou acontecimento.",
           "pages": "70-72, 74",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -17860,7 +17860,7 @@
           "type": "partida e classificação",
           "summary": "O Corinthians venceu o Minas Gerais por 1 a 0 numa partida decisiva e disputada, com Casimiro do Amaral mantendo o gol inviolado. A vitória garantiu a entrada do clube na divisão principal da Liga Paulista.",
           "confidence": "high",
-          "uncertainty": "The account gives no exact match date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -18102,7 +18102,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -18142,7 +18142,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -20199,7 +20199,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -20467,7 +20467,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -20506,7 +20506,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -21271,7 +21271,7 @@
           "type": "história social e cultural",
           "summary": "Em declaração atribuída a 1977, o cardeal Dom Paulo Evaristo Arns descreveu as muitas bandeiras corinthianas unindo-se numa só como imagem da participação popular e do povo. O livro não informa a ocasião específica da fala.",
           "confidence": "high",
-          "uncertainty": "The publication quotes the statement and dates it to 1977, but does not identify the occasion or venue.",
+          "uncertainty": "A publicação cita a declaração e a data de 1977, mas não identifica a ocasião nem o local.",
           "pages": null,
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -22515,12 +22515,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -22599,7 +22599,7 @@
           "type": "clássico e tradição",
           "summary": "O Corinthians venceu o Palestra Italia por 2 a 0 no Parque São Jorge, com dois gols de Teleco, depois que um torcedor rival soltou em campo um galo pintado de verde. A ave morreu durante a confusão, e duas penas foram guardadas como troféus.",
           "confidence": "medium",
-          "uncertainty": "The book notes disputes about the rooster story and authenticity of the many feathers later claimed by supporters; only two feathers were said to be authenticated.",
+          "uncertainty": "O livro registra controvérsias sobre a história do galo e a autenticidade das muitas penas depois exibidas por torcedores; só duas teriam sido autenticadas.",
           "pages": "92-93",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -23992,12 +23992,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -24369,7 +24369,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -24835,7 +24835,7 @@
           "type": "contexto histórico",
           "summary": "A bola do campeonato trazia referência à nova Constituição, promulgada por Getulio Vargas no início do Estado Novo. O Corinthians também celebrou a conquista como título da paz, em meio a décadas de divisão sobre a organização do futebol e o profissionalismo.",
           "confidence": "high",
-          "uncertainty": "The book's Champion of Peace framing is a contemporary club interpretation, not a separate official title.",
+          "uncertainty": "A expressão “Campeão da Paz” usada no livro é uma interpretação do clube na época, não um título oficial à parte.",
           "pages": "109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -25303,7 +25303,7 @@
           "type": "história social",
           "summary": "Chegaram a Franklin de Toledo Piza reclamações policiais sobre o violento time de várzea Botafogo e seus torcedores, mas o relato afirma que ele não mandou prender jogadores nem simpatizantes. O grupo lembrava do delegado como autoridade humana e compreensiva com os jovens trabalhadores.",
           "confidence": "medium",
-          "uncertainty": "This is a retrospective, anecdotal portrayal; no specific documented police action is identified as founding Corinthians.",
+          "uncertainty": "É um retrato retrospectivo e anedótico; nenhuma ação policial documentada é apontada como origem do Corinthians.",
           "pages": "23-26",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -25968,7 +25968,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -26090,7 +26090,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -26269,7 +26269,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -26532,7 +26532,7 @@
           "type": "contexto histórico",
           "summary": "A bola do campeonato trazia referência à nova Constituição, promulgada por Getulio Vargas no início do Estado Novo. O Corinthians também celebrou a conquista como título da paz, em meio a décadas de divisão sobre a organização do futebol e o profissionalismo.",
           "confidence": "high",
-          "uncertainty": "The book's Champion of Peace framing is a contemporary club interpretation, not a separate official title.",
+          "uncertainty": "A expressão “Campeão da Paz” usada no livro é uma interpretação do clube na época, não um título oficial à parte.",
           "pages": "109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -26765,7 +26765,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -27275,7 +27275,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -27314,7 +27314,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -27673,7 +27673,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -27974,7 +27974,7 @@
           "type": "história do nome",
           "summary": "O livro sugere que o nome do clube inglês pode ter vindo da antiga Corinto grega e dos ideais clássicos de atletismo; H. A. Swepstone teria proposto a denominação. Jornais brasileiros chamavam a equipe de “os Corinthians”, forma plural depois adotada pelo clube do Bom Retiro.",
           "confidence": "medium",
-          "uncertainty": "The origin is presented as a likely explanation, not a proven account; the book explicitly says the press added the final 's' through its usage.",
+          "uncertainty": "A origem é apresentada como explicação provável, não comprovada; o livro diz expressamente que o uso da imprensa acrescentou o “s” final.",
           "pages": "28, 32-34, 39",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -27987,7 +27987,7 @@
           "type": "história do futebol",
           "summary": "O clube amador inglês, fundado em 1882, chegou ao Rio a bordo do Aragon depois de partir de Southampton em 5 de agosto. Antes da excursão brasileira, havia jogado em diversas regiões do mundo e recebera da Coroa britânica um brasão próprio.",
           "confidence": "medium",
-          "uncertainty": "A note records a dispute over whether the Rio arrival was August 21 or August 22; the author follows the English club representative's date of August 22.",
+          "uncertainty": "Uma nota registra a dúvida entre 21 e 22 de agosto para a chegada ao Rio; o autor segue a data do representante do clube inglês, 22 de agosto.",
           "pages": "28-29",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -28472,7 +28472,7 @@
           "type": "contexto nacional",
           "summary": "O livro registra que Hermes da Fonseca venceu Rui Barbosa na eleição presidencial de março, com pouco mais de 403 mil votos. O resultado aparece como contexto nacional para a fundação do Corinthians, ocorrida naquele ano.",
           "confidence": "high",
-          "uncertainty": "The passage does not give a precise election day.",
+          "uncertainty": "O trecho não informa o dia exato da eleição.",
           "pages": "16",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -28726,7 +28726,7 @@
           "type": "governança do futebol e história social",
           "summary": "O livro descreve pagamentos informais, empregos, prêmios e gratificações a jogadores, mesmo quando os clubes afirmavam ser amadores. A necessidade de sustento dos atletas trabalhadores alimentou o debate sobre profissionalização e ampliou o apoio ao futebol remunerado nos anos 1930.",
           "confidence": "high",
-          "uncertainty": "The book describes varied and sometimes concealed payments, not a single uniform system.",
+          "uncertainty": "O livro descreve pagamentos variados e às vezes ocultos, não um sistema único e uniforme.",
           "pages": "69-70, 109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -28811,7 +28811,7 @@
           "type": "personagens e relações raciais",
           "summary": "Davi, ferroviário e respeitado meia, jogou pelo Corinthians e era considerado um pioneiro entre os craques negros do futebol paulista. Thomaz Mazzoni afirmava que ele atuou apenas no segundo quadro; o veterano Horacio De Vincenzi apontava Bingo como o primeiro negro a jogar no primeiro quadro.",
           "confidence": "medium",
-          "uncertainty": "Sources disagree about whether Davi played for the first team and identify Bingo differently as the first Black first-team player.",
+          "uncertainty": "As fontes discordam sobre Davi ter jogado no primeiro quadro e apontam Bingo, de formas diferentes, como o primeiro jogador negro da equipe principal.",
           "pages": "59-61",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -28885,7 +28885,7 @@
         {
           "id": "CC-FULL-0080",
           "catalogId": "DIAFERIA",
-          "date": "1910; from 1914",
+          "date": "1910; a partir de 1914",
           "title": "Hugo Magnani atuou mais tarde no segundo quadro corinthiano",
           "type": "trajetória de jogador",
           "summary": "Em 1910, Hugo Magnani era um jogador promissor de várzea de 13 anos. A partir de 1914, atuou como centro-médio no Corinthians e foi um jogador útil do segundo quadro, sem chegar ao primeiro.",
@@ -29273,6 +29273,46 @@
           "confidence": "high",
           "uncertainty": "",
           "pages": "231, 232, 233, 234, 274",
+          "sourceTitle": "Coração Corinthiano",
+          "sourceAuthor": "Lourenço Diaféria"
+        }
+      ]
+    },
+    {
+      "id": "DIAFERIA:CC-PFULL-0054",
+      "slug": "irmaos-reichert",
+      "name": "Irmãos Reichert",
+      "category": "",
+      "categories": [],
+      "entityType": "pessoa",
+      "summary": "",
+      "biography": [],
+      "externalContext": [],
+      "aliases": [],
+      "pages": [
+        56,
+        57
+      ],
+      "reviewStatus": "pendente",
+      "source": {
+        "catalogId": "DIAFERIA",
+        "title": "Coração Corinthiano",
+        "author": "Lourenço Diaféria",
+        "entityId": "CC-PFULL-0054"
+      },
+      "portrait": null,
+      "footballStats": null,
+      "relatedEvents": [
+        {
+          "id": "CC-FULL-0029",
+          "catalogId": "DIAFERIA",
+          "date": "1910",
+          "title": "Luiz Fabi marcou o primeiro gol registrado do Corinthians",
+          "type": "primeiro gol",
+          "summary": "Na segunda partida do Corinthians, contra o Estrela Polar, Luiz Fabi fez o primeiro gol da história do clube; Jorge Campbell marcou o segundo na vitória por 2 a 0. Os torcedores comemoraram com cerveja comprada em conjunto da Cervejaria Germania.",
+          "confidence": "high",
+          "uncertainty": "O trecho não informa a data da partida.",
+          "pages": "57-58",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
         }
@@ -30378,7 +30418,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30418,7 +30458,7 @@
           "type": "primeiro troféu",
           "summary": "O primeiro troféu oficialmente reconhecido foi oferecido pela colônia italiana de São Paulo e disputado numa corrida de resistência. Antes dele, o Corinthians pode ter vencido pequenas taças de futebol, depois perdidas ou dispersadas.",
           "confidence": "high",
-          "uncertainty": "The source says the earlier football cups are believed to have existed, but they are not documented or preserved.",
+          "uncertainty": "A fonte diz que se acredita na existência de taças de futebol anteriores, mas elas não estão documentadas nem preservadas.",
           "pages": "52, 64",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30489,7 +30529,7 @@
           "type": "associação e sócios",
           "summary": "Antonio Pereira trocou sua carteirinha de associado, número 2, com Joao da Silva, que tinha a de número 9, para reconhecer o trabalho de Silva pelo Corinthians. A partir da troca, Joao da Silva ficou com o número 2.",
           "confidence": "medium",
-          "uncertainty": "The book relates the exchange through Pereira's recollection and gives no date.",
+          "uncertainty": "O livro conta a troca a partir da lembrança de Pereira e não informa a data.",
           "pages": "62",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30497,12 +30537,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30536,12 +30576,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30594,7 +30634,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30615,12 +30655,12 @@
         {
           "id": "CC-FULL-0004",
           "catalogId": "DIAFERIA",
-          "date": "May 1910",
+          "date": "Maio de 1910",
           "title": "Uma antiga tradição ligou a concepção do clube ao cometa Halley",
           "type": "tradição de fundação",
           "summary": "Uma antiga versão situa cinco jovens trabalhadores sob o cometa luminoso no Bom Retiro e diz que imaginaram um time de futebol que brilhasse como Halley. Ela cita Antonio Pereira, Joaquim Ambrosio, Anselmo Correia, Carlos da Silva e Rafael Perrone.",
           "confidence": "medium",
-          "uncertainty": "The book calls this an old version of the birth story; its later account dates the definitive founding decision to September 1, 1910.",
+          "uncertainty": "O livro trata esta como uma versão antiga da história do nascimento; adiante, data a decisão definitiva de fundar o clube de 1º de setembro de 1910.",
           "pages": "13",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30628,12 +30668,12 @@
         {
           "id": "CC-FULL-0005",
           "catalogId": "DIAFERIA",
-          "date": "Mid-1910",
+          "date": "Meados de 1910",
           "title": "Os cinco operários planejaram o clube sob os lampiões da Rua dos Imigrantes",
           "type": "fundação",
           "summary": "Sem sede, os trabalhadores se reuniam à noite ao ar livre para discutir um clube organizado, um campo perto do Lenheiro, uma bola e o recrutamento de jogadores. O terreno pretendido ficava na região das atuais ruas Prates, Ribeiro de Lima e José Paulino, com aluguel mensal de 30 mil-réis.",
           "confidence": "high",
-          "uncertainty": "The narrative places planning around mid-July and August without exact dates for individual meetings.",
+          "uncertainty": "A narrativa situa o planejamento entre meados de julho e agosto, sem datas exatas para cada reunião.",
           "pages": "19-20",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30641,12 +30681,12 @@
         {
           "id": "CC-FULL-0020",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "Corinthians foi escolhido em vez de Santos Dumont e Carlos Gomes",
           "type": "escolha do nome",
           "summary": "Foram propostos Santos Dumont e Carlos Gomes como nomes para o novo clube. Joaquim Ambrosio defendeu Sport Club Corinthians Paulista, inspirado no time inglês que acabara de visitar o Brasil e em seu espírito esportivo; a maioria aprovou a proposta. Antônio Pereira, contrário, ficou de mãos abaixadas na votação, mas acabou aceitando a escolha.",
           "confidence": "high",
-          "uncertainty": "The lamp-lit parallel with the English club appears as part of the founders' argument, not as a verified documentary record.",
+          "uncertainty": "O paralelo com o clube inglês, à luz do lampião, aparece como parte do argumento dos fundadores, não como registro documental verificado.",
           "pages": "39, 42-43",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -30654,12 +30694,12 @@
         {
           "id": "CC-FULL-0065",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira bola do Corinthians ficou lembrada como uma compra cara",
           "type": "artefato do clube",
           "summary": "Os fundadores juntaram dinheiro para comprar uma bola nova de couro importada na Casa Fuchs, depois de viajar de bonde do Bom Retiro ao centro comercial. As fontes divergem sobre o preço de seis mil-réis, e uma tradição alternativa aponta a Casa São Caetano.",
           "confidence": "medium",
-          "uncertainty": "The amount and shop are disputed in the sources summarized by the book; the original ball is no longer extant.",
+          "uncertainty": "O valor e a loja são motivo de divergência nas fontes resumidas pelo livro; a bola original não existe mais.",
           "pages": "22, 85-88",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -31253,12 +31293,12 @@
         {
           "id": "CC-FULL-0065",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira bola do Corinthians ficou lembrada como uma compra cara",
           "type": "artefato do clube",
           "summary": "Os fundadores juntaram dinheiro para comprar uma bola nova de couro importada na Casa Fuchs, depois de viajar de bonde do Bom Retiro ao centro comercial. As fontes divergem sobre o preço de seis mil-réis, e uma tradição alternativa aponta a Casa São Caetano.",
           "confidence": "medium",
-          "uncertainty": "The amount and shop are disputed in the sources summarized by the book; the original ball is no longer extant.",
+          "uncertainty": "O valor e a loja são motivo de divergência nas fontes resumidas pelo livro; a bola original não existe mais.",
           "pages": "22, 85-88",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -31474,7 +31514,7 @@
           "type": "partida internacional",
           "summary": "O Corinthians vencia o Boca Juniors por 2 a 0 no Parque São Jorge quando o árbitro marcou um pênalti; os argentinos deixaram o campo em protesto antes da cobrança. O gol com a meta vazia não foi oficializado, embora a bola e a tradição do clube tenham preservado o episódio.",
           "confidence": "high",
-          "uncertainty": "The source distinguishes the 2-0 recorded result from the uncounted penalty goal into an empty net.",
+          "uncertainty": "A fonte distingue o resultado registrado de 2 a 0 do gol de pênalti, não contado, com a meta vazia.",
           "pages": "107-108",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -31590,12 +31630,12 @@
         {
           "id": "CC-FULL-0024",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "O jornalista Mario Cardim foi apontado como autor dos primeiros estatutos",
           "type": "história institucional",
           "summary": "Depois que Antonio Pereira pediu ajuda por intermédio de Jose Rubiao, o jornalista e dirigente esportivo Mario Cardim redigiu os estatutos do novo clube. O livro informa que as páginas se perderam e considera plausível essa autoria com base em lembranças recolhidas por Wladimir de Toledo Piza.",
           "confidence": "medium",
-          "uncertainty": "The first statutes have not survived; authorship rests on oral recollections rather than the document itself.",
+          "uncertainty": "O primeiro estatuto não sobreviveu; a autoria se apoia em lembranças orais, não no próprio documento.",
           "pages": "49-52",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -34612,7 +34652,7 @@
           "type": "contexto histórico",
           "summary": "A bola do campeonato trazia referência à nova Constituição, promulgada por Getulio Vargas no início do Estado Novo. O Corinthians também celebrou a conquista como título da paz, em meio a décadas de divisão sobre a organização do futebol e o profissionalismo.",
           "confidence": "high",
-          "uncertainty": "The book's Champion of Peace framing is a contemporary club interpretation, not a separate official title.",
+          "uncertainty": "A expressão “Campeão da Paz” usada no livro é uma interpretação do clube na época, não um título oficial à parte.",
           "pages": "109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -34689,7 +34729,7 @@
           "type": "virada",
           "summary": "O Palmeiras vencia por 2 a 0 no intervalo; Mirandinha e Adãozinho empataram para o Corinthians, mas Leivinha recolocou o rival à frente, por 3 a 2. Nos minutos finais, Tiao e Mirandinha marcaram e o Corinthians venceu por 4 a 3; a bola foi guardada como símbolo da tradição de viradas.",
           "confidence": "high",
-          "uncertainty": "The month is given as April, but the exact day is not stated.",
+          "uncertainty": "O mês informado é abril, mas o dia exato não é dito.",
           "pages": "95-96",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -36708,7 +36748,7 @@
           "type": "governança do futebol e história social",
           "summary": "O livro descreve pagamentos informais, empregos, prêmios e gratificações a jogadores, mesmo quando os clubes afirmavam ser amadores. A necessidade de sustento dos atletas trabalhadores alimentou o debate sobre profissionalização e ampliou o apoio ao futebol remunerado nos anos 1930.",
           "confidence": "high",
-          "uncertainty": "The book describes varied and sometimes concealed payments, not a single uniform system.",
+          "uncertainty": "O livro descreve pagamentos variados e às vezes ocultos, não um sistema único e uniforme.",
           "pages": "69-70, 109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -36868,7 +36908,7 @@
           "type": "partida internacional",
           "summary": "O Corinthians vencia o Boca Juniors por 2 a 0 no Parque São Jorge quando o árbitro marcou um pênalti; os argentinos deixaram o campo em protesto antes da cobrança. O gol com a meta vazia não foi oficializado, embora a bola e a tradição do clube tenham preservado o episódio.",
           "confidence": "high",
-          "uncertainty": "The source distinguishes the 2-0 recorded result from the uncounted penalty goal into an empty net.",
+          "uncertainty": "A fonte distingue o resultado registrado de 2 a 0 do gol de pênalti, não contado, com a meta vazia.",
           "pages": "107-108",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -38565,7 +38605,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -38602,12 +38642,12 @@
         {
           "id": "CC-FULL-0024",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "O jornalista Mario Cardim foi apontado como autor dos primeiros estatutos",
           "type": "história institucional",
           "summary": "Depois que Antonio Pereira pediu ajuda por intermédio de Jose Rubiao, o jornalista e dirigente esportivo Mario Cardim redigiu os estatutos do novo clube. O livro informa que as páginas se perderam e considera plausível essa autoria com base em lembranças recolhidas por Wladimir de Toledo Piza.",
           "confidence": "medium",
-          "uncertainty": "The first statutes have not survived; authorship rests on oral recollections rather than the document itself.",
+          "uncertainty": "O primeiro estatuto não sobreviveu; a autoria se apoia em lembranças orais, não no próprio documento.",
           "pages": "49-52",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -38813,7 +38853,7 @@
           "type": "história do futebol",
           "summary": "O Paulistano reclamou de um pênalti que não foi marcado, e o árbitro encerrou a partida sete minutos antes do tempo regulamentar. A história mostra que as queixas sobre arbitragem e as disputas em campo antecediam a fundação do Corinthians.",
           "confidence": "medium",
-          "uncertainty": "The passage does not identify the referee or give the opponent's name.",
+          "uncertainty": "O trecho não identifica o árbitro nem o nome do adversário.",
           "pages": "17-18",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -38852,7 +38892,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39104,7 +39144,7 @@
           "type": "dirigentes",
           "summary": "Os trabalhadores procuraram o alfaiate Miguel Bataglia quando precisaram de um presidente, recursos e apoio organizacional. Ele aceitou ocupar o cargo provisoriamente enquanto o clube era estruturado.",
           "confidence": "medium",
-          "uncertainty": "The book gives conflicting estimates of whether his tenure lasted about fifteen days, one month or longer, but says it was under three months.",
+          "uncertainty": "O livro traz estimativas conflitantes sobre a duração do mandato (cerca de quinze dias, um mês ou mais), mas diz que foi menos de três meses.",
           "pages": "20-21, 64",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39112,12 +39152,12 @@
         {
           "id": "CC-FULL-0076",
           "catalogId": "DIAFERIA",
-          "date": "1910-08-31 to 1910-09-04",
+          "date": "1910-08-31 a 1910-09-04",
           "title": "A visita do Corinthian inglês a São Paulo mobilizou amplo público",
           "type": "cultura futebolística",
           "summary": "A imprensa da época descreveu grande entusiasmo e arquibancadas cheias no Velódromo para os jogos do time inglês, com participação destacada de mulheres e interesse popular. As partidas também foram filmadas e exibidas no teatro Radium.",
           "confidence": "high",
-          "uncertainty": "The newspaper description is vivid reportage and does not provide a verified attendance figure.",
+          "uncertainty": "A descrição do jornal é uma reportagem vívida e não traz um número verificado de público.",
           "pages": "34-36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39130,7 +39170,7 @@
           "type": "fundação",
           "summary": "Por volta das 20h30, na Rua dos Imigrantes, 34, o grupo decidiu transformar em realidade o projeto do clube operário e aceitou Miguel Bataglia como presidente provisório. O relato aponta 1º de setembro como a data da decisão definitiva dos cinco trabalhadores.",
           "confidence": "high",
-          "uncertainty": "The book notes other dates in circulation, including September 5, 7 and 10; the 1913 statutes specify September 1.",
+          "uncertainty": "O livro cita outras datas em circulação, como 5, 7 e 10 de setembro; o estatuto de 1913 indica 1º de setembro.",
           "pages": "36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39151,7 +39191,7 @@
         {
           "id": "CC-FULL-0007",
           "catalogId": "DIAFERIA",
-          "date": "August 1910",
+          "date": "Agosto de 1910",
           "title": "A barbearia de Salvador Bataglia virou ponto de reunião dos fundadores",
           "type": "fundação",
           "summary": "A barbearia de Salvador Bataglia, na esquina das ruas dos Italianos e Júlio Conceição, sediou as reuniões preparatórias. Segundo o livro, foi ali que o modesto projeto começou a tomar forma concreta.",
@@ -39164,12 +39204,12 @@
         {
           "id": "CC-FULL-0005",
           "catalogId": "DIAFERIA",
-          "date": "Mid-1910",
+          "date": "Meados de 1910",
           "title": "Os cinco operários planejaram o clube sob os lampiões da Rua dos Imigrantes",
           "type": "fundação",
           "summary": "Sem sede, os trabalhadores se reuniam à noite ao ar livre para discutir um clube organizado, um campo perto do Lenheiro, uma bola e o recrutamento de jogadores. O terreno pretendido ficava na região das atuais ruas Prates, Ribeiro de Lima e José Paulino, com aluguel mensal de 30 mil-réis.",
           "confidence": "high",
-          "uncertainty": "The narrative places planning around mid-July and August without exact dates for individual meetings.",
+          "uncertainty": "A narrativa situa o planejamento entre meados de julho e agosto, sem datas exatas para cada reunião.",
           "pages": "19-20",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39177,12 +39217,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39190,12 +39230,12 @@
         {
           "id": "CC-FULL-0065",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira bola do Corinthians ficou lembrada como uma compra cara",
           "type": "artefato do clube",
           "summary": "Os fundadores juntaram dinheiro para comprar uma bola nova de couro importada na Casa Fuchs, depois de viajar de bonde do Bom Retiro ao centro comercial. As fontes divergem sobre o preço de seis mil-réis, e uma tradição alternativa aponta a Casa São Caetano.",
           "confidence": "medium",
-          "uncertainty": "The amount and shop are disputed in the sources summarized by the book; the original ball is no longer extant.",
+          "uncertainty": "O valor e a loja são motivo de divergência nas fontes resumidas pelo livro; a bola original não existe mais.",
           "pages": "22, 85-88",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39498,12 +39538,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39624,7 +39664,7 @@
           "type": "virada",
           "summary": "O Palmeiras vencia por 2 a 0 no intervalo; Mirandinha e Adãozinho empataram para o Corinthians, mas Leivinha recolocou o rival à frente, por 3 a 2. Nos minutos finais, Tiao e Mirandinha marcaram e o Corinthians venceu por 4 a 3; a bola foi guardada como símbolo da tradição de viradas.",
           "confidence": "high",
-          "uncertainty": "The month is given as April, but the exact day is not stated.",
+          "uncertainty": "O mês informado é abril, mas o dia exato não é dito.",
           "pages": "95-96",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39696,7 +39736,7 @@
           "type": "história do futebol",
           "summary": "O clube amador inglês, fundado em 1882, chegou ao Rio a bordo do Aragon depois de partir de Southampton em 5 de agosto. Antes da excursão brasileira, havia jogado em diversas regiões do mundo e recebera da Coroa britânica um brasão próprio.",
           "confidence": "medium",
-          "uncertainty": "A note records a dispute over whether the Rio arrival was August 21 or August 22; the author follows the English club representative's date of August 22.",
+          "uncertainty": "Uma nota registra a dúvida entre 21 e 22 de agosto para a chegada ao Rio; o autor segue a data do representante do clube inglês, 22 de agosto.",
           "pages": "28-29",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39717,12 +39757,12 @@
         {
           "id": "CC-FULL-0076",
           "catalogId": "DIAFERIA",
-          "date": "1910-08-31 to 1910-09-04",
+          "date": "1910-08-31 a 1910-09-04",
           "title": "A visita do Corinthian inglês a São Paulo mobilizou amplo público",
           "type": "cultura futebolística",
           "summary": "A imprensa da época descreveu grande entusiasmo e arquibancadas cheias no Velódromo para os jogos do time inglês, com participação destacada de mulheres e interesse popular. As partidas também foram filmadas e exibidas no teatro Radium.",
           "confidence": "high",
-          "uncertainty": "The newspaper description is vivid reportage and does not provide a verified attendance figure.",
+          "uncertainty": "A descrição do jornal é uma reportagem vívida e não traz um número verificado de público.",
           "pages": "34-36",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39743,12 +39783,12 @@
         {
           "id": "CC-FULL-0011",
           "catalogId": "DIAFERIA",
-          "date": "August 1910",
+          "date": "Agosto de 1910",
           "title": "O Corinthian inglês venceu o Fluminense por 10 a 1",
           "type": "partida",
           "summary": "Na primeira partida brasileira, contra o anfitrião Fluminense, os ingleses sofreram um gol logo no primeiro minuto, mas venceram por 10 a 1. Durante a excursão, os jogadores foram recebidos com homenagens e eventos sociais.",
           "confidence": "high",
-          "uncertainty": "The exact match date is not stated in this passage.",
+          "uncertainty": "A data exata da partida não é informada neste trecho.",
           "pages": "29",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39885,7 +39925,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -39911,7 +39951,7 @@
           "type": "clássico e tradição",
           "summary": "O Corinthians venceu o Palestra Italia por 2 a 0 no Parque São Jorge, com dois gols de Teleco, depois que um torcedor rival soltou em campo um galo pintado de verde. A ave morreu durante a confusão, e duas penas foram guardadas como troféus.",
           "confidence": "medium",
-          "uncertainty": "The book notes disputes about the rooster story and authenticity of the many feathers later claimed by supporters; only two feathers were said to be authenticated.",
+          "uncertainty": "O livro registra controvérsias sobre a história do galo e a autenticidade das muitas penas depois exibidas por torcedores; só duas teriam sido autenticadas.",
           "pages": "92-93",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -40882,7 +40922,7 @@
           "type": "história do clube",
           "summary": "O livro relata que, sem dinheiro para pagar o aluguel de uma pequena sala, os corinthianos temeram que o proprietário retivesse cadeiras, atas e troféus. Durante a noite, os bens foram retirados às escondidas, ideia por vezes atribuída ao jovem Neco; a dívida foi paga alguns meses depois.",
           "confidence": "medium",
-          "uncertainty": "The episode is related as a story from club tradition, not documented by a surviving record.",
+          "uncertainty": "O episódio é contado como tradição do clube, sem registro sobrevivente que o documente.",
           "pages": "80-81",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -41194,7 +41234,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -41285,7 +41325,7 @@
           "type": "artefato do clube",
           "summary": "Segundo a lembrança de Antonio Pereira, a segunda bola do clube foi presenteada por Neco, então ainda menino e futuro destaque corinthiano. A primeira bola havia sido comprada com dinheiro reunido entre fundadores e simpatizantes.",
           "confidence": "medium",
-          "uncertainty": "The account is Pereira's retrospective recollection; no date for the gift is provided.",
+          "uncertainty": "O relato é uma lembrança posterior de Pereira; a data do presente não é informada.",
           "pages": "62",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -41293,7 +41333,7 @@
         {
           "id": "CC-FULL-0018",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A torcida se reuniu antes de o time estar formado",
           "type": "torcida",
           "summary": "A barbearia e a confeitaria de Afonso Desidério serviam de pontos de encontro dos torcedores antes de haver um time definido ou sede formal. Os jogadores eram recrutados no Botafogo, Tiradentes, Domitila e outros times de bairro.",
@@ -42104,7 +42144,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -43469,7 +43509,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -44271,7 +44311,7 @@
           "type": "história do futebol",
           "summary": "O Paulistano reclamou de um pênalti que não foi marcado, e o árbitro encerrou a partida sete minutos antes do tempo regulamentar. A história mostra que as queixas sobre arbitragem e as disputas em campo antecediam a fundação do Corinthians.",
           "confidence": "medium",
-          "uncertainty": "The passage does not identify the referee or give the opponent's name.",
+          "uncertainty": "O trecho não identifica o árbitro nem o nome do adversário.",
           "pages": "17-18",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -44750,7 +44790,7 @@
           "type": "partida e troféu",
           "summary": "Depois da expulsão de Brito no fim do primeiro tempo, o Corinthians atuou com dez homens e derrotou o Palestra Italia por 2 a 0 na etapa final. A bola da partida foi preservada com inscrição que registra o resultado contra o Palestra e o árbitro Afonso Mesquita.",
           "confidence": "high",
-          "uncertainty": "Corinthians chronicles considered the dismissal unjust; the book preserves that interpretation.",
+          "uncertainty": "As crônicas corinthianas consideraram a expulsão injusta; o livro preserva essa interpretação.",
           "pages": "103-104",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -45447,7 +45487,7 @@
           "type": "partida",
           "summary": "Depois de eliminar o Minas Gerais, o Corinthians venceu por 4 a 0 o São Paulo Sport Club e completou a campanha classificatória. Luiz Fabi marcou duas vezes; Peres e Campanella fizeram os outros gols.",
           "confidence": "high",
-          "uncertainty": "The account does not state the match's exact date.",
+          "uncertainty": "O relato não informa a data exata da partida.",
           "pages": "77-78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -45512,7 +45552,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -45525,7 +45565,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -45538,7 +45578,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -45742,7 +45782,7 @@
           "type": "governança do futebol e história social",
           "summary": "O livro descreve pagamentos informais, empregos, prêmios e gratificações a jogadores, mesmo quando os clubes afirmavam ser amadores. A necessidade de sustento dos atletas trabalhadores alimentou o debate sobre profissionalização e ampliou o apoio ao futebol remunerado nos anos 1930.",
           "confidence": "high",
-          "uncertainty": "The book describes varied and sometimes concealed payments, not a single uniform system.",
+          "uncertainty": "O livro descreve pagamentos variados e às vezes ocultos, não um sistema único e uniforme.",
           "pages": "69-70, 109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -46249,7 +46289,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -46262,7 +46302,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -46717,7 +46757,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -47197,7 +47237,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -48310,7 +48350,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -49291,7 +49331,7 @@
           "type": "contexto nacional",
           "summary": "O livro registra que Hermes da Fonseca venceu Rui Barbosa na eleição presidencial de março, com pouco mais de 403 mil votos. O resultado aparece como contexto nacional para a fundação do Corinthians, ocorrida naquele ano.",
           "confidence": "high",
-          "uncertainty": "The passage does not give a precise election day.",
+          "uncertainty": "O trecho não informa o dia exato da eleição.",
           "pages": "16",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -49597,7 +49637,7 @@
           "type": "partida",
           "summary": "Mais tarde, o Corinthians goleou por 5 a 0 a Associação Athletica da Lapa, formada por ferroviários, e promoveu outra comemoração com cerveja. O resultado fortaleceu a reputação do time entre seus primeiros adversários.",
           "confidence": "high",
-          "uncertainty": "The exact match date and goal scorers are not specified in this passage.",
+          "uncertainty": "A data exata da partida e os autores dos gols não são informados neste trecho.",
           "pages": "57-58",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -49610,7 +49650,7 @@
           "type": "tradição",
           "summary": "Depois da primeira goleada por 5 a 0, o barbeiro Salvador Bataglia cuidou da lamparina junto à imagem de Santa Rita de Cássia e agradeceu pela vitória. O relato a chama de primeira protetora do Corinthians, antes de São Jorge ser associado ao clube, muito tempo depois.",
           "confidence": "medium",
-          "uncertainty": "The account is presented as club tradition and does not date the later adoption of Sao Jorge.",
+          "uncertainty": "O relato é apresentado como tradição do clube e não data a adoção posterior de São Jorge.",
           "pages": "58",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -49618,7 +49658,7 @@
         {
           "id": "CC-FULL-0007",
           "catalogId": "DIAFERIA",
-          "date": "August 1910",
+          "date": "Agosto de 1910",
           "title": "A barbearia de Salvador Bataglia virou ponto de reunião dos fundadores",
           "type": "fundação",
           "summary": "A barbearia de Salvador Bataglia, na esquina das ruas dos Italianos e Júlio Conceição, sediou as reuniões preparatórias. Segundo o livro, foi ali que o modesto projeto começou a tomar forma concreta.",
@@ -49631,7 +49671,7 @@
         {
           "id": "CC-FULL-0018",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A torcida se reuniu antes de o time estar formado",
           "type": "torcida",
           "summary": "A barbearia e a confeitaria de Afonso Desidério serviam de pontos de encontro dos torcedores antes de haver um time definido ou sede formal. Os jogadores eram recrutados no Botafogo, Tiradentes, Domitila e outros times de bairro.",
@@ -49644,12 +49684,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -49811,12 +49851,12 @@
         {
           "id": "CC-FULL-0019",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "A primeira diretoria reuniu operários e apoiadores além dos cinco fundadores",
           "type": "dirigentes",
           "summary": "O relato cita entre os primeiros integrantes Joao da Silva, Salvador Lopomo, Miguel e Salvador Bataglia, Alfredo Teixeira, Felipe Aversa Valente, Alexandre Magnani, Cesar Nunes, Miguel Sottile, Joao Morino, Emilio Lotito, Jorge Campbell, Antonio Alves Nunes, Antonio Vizzone e Aristides de Oliveira. Dos cinco operários fundadores, somente Carlos da Silva entrou na diretoria: uma relação o traz como membro sem cargo especificado, e Thomaz Mazzoni o dá como primeiro-secretário.",
           "confidence": "medium",
-          "uncertainty": "The book says early sources disagree about several officers' exact titles and responsibilities.",
+          "uncertainty": "O livro diz que as fontes antigas discordam sobre os cargos e as funções exatas de vários dirigentes.",
           "pages": "41, 42",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -50564,7 +50604,7 @@
           "type": "partida",
           "summary": "Depois de conquistar o título paulista do Centenário, o Corinthians derrotou por 2 a 0 o America, campeão do Rio, no campo da Floresta. O livro apresenta o resultado como demonstração da força do clube no futebol brasileiro naquele ano.",
           "confidence": "high",
-          "uncertainty": "The account gives the year but not the exact match date.",
+          "uncertainty": "O relato informa o ano, mas não a data exata da partida.",
           "pages": "106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -50644,7 +50684,7 @@
           "type": "clássico e tradição",
           "summary": "O Corinthians venceu o Palestra Italia por 2 a 0 no Parque São Jorge, com dois gols de Teleco, depois que um torcedor rival soltou em campo um galo pintado de verde. A ave morreu durante a confusão, e duas penas foram guardadas como troféus.",
           "confidence": "medium",
-          "uncertainty": "The book notes disputes about the rooster story and authenticity of the many feathers later claimed by supporters; only two feathers were said to be authenticated.",
+          "uncertainty": "O livro registra controvérsias sobre a história do galo e a autenticidade das muitas penas depois exibidas por torcedores; só duas teriam sido autenticadas.",
           "pages": "92-93",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -51498,7 +51538,7 @@
           "type": "campeonato",
           "summary": "Na partida decisiva da competição de 1922, o Corinthians venceu o Paulistano por 2 a 0, com gols de Tatu e Gambarotta, e garantiu o título do Centenário. A vitória veio depois de o Paulistano golear o Palestra por 5 a 1, resultado que deixou o Corinthians sem margem para tropeçar.",
           "confidence": "high",
-          "uncertainty": "The title is the 1922 championship, although the decisive match took place in February 1923.",
+          "uncertainty": "O título é o do campeonato de 1922, embora a partida decisiva tenha ocorrido em fevereiro de 1923.",
           "pages": "105-106",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -51659,46 +51699,6 @@
       ]
     },
     {
-      "id": "DIAFERIA:CC-PFULL-0054",
-      "slug": "the-reichert-brothers",
-      "name": "The Reichert brothers",
-      "category": "",
-      "categories": [],
-      "entityType": "pessoa",
-      "summary": "",
-      "biography": [],
-      "externalContext": [],
-      "aliases": [],
-      "pages": [
-        56,
-        57
-      ],
-      "reviewStatus": "pendente",
-      "source": {
-        "catalogId": "DIAFERIA",
-        "title": "Coração Corinthiano",
-        "author": "Lourenço Diaféria",
-        "entityId": "CC-PFULL-0054"
-      },
-      "portrait": null,
-      "footballStats": null,
-      "relatedEvents": [
-        {
-          "id": "CC-FULL-0029",
-          "catalogId": "DIAFERIA",
-          "date": "1910",
-          "title": "Luiz Fabi marcou o primeiro gol registrado do Corinthians",
-          "type": "primeiro gol",
-          "summary": "Na segunda partida do Corinthians, contra o Estrela Polar, Luiz Fabi fez o primeiro gol da história do clube; Jorge Campbell marcou o segundo na vitória por 2 a 0. Os torcedores comemoraram com cerveja comprada em conjunto da Cervejaria Germania.",
-          "confidence": "high",
-          "uncertainty": "The passage does not give the date of the match.",
-          "pages": "57-58",
-          "sourceTitle": "Coração Corinthiano",
-          "sourceAuthor": "Lourenço Diaféria"
-        }
-      ]
-    },
-    {
       "id": "REVISTA_CORINTHIANS:RC-P010",
       "slug": "theodomiro-de-andrade",
       "name": "Theodomiro de Andrade",
@@ -51822,7 +51822,7 @@
           "type": "partida internacional",
           "summary": "O Corinthians derrotou por 3 a 1 o Barracas, da Argentina, no Parque São Jorge, em partida contra um grupo visitante de jogadores argentinos. O jornalista Thomaz Mazzoni elogiou a bravura coletiva do time e o chamou de onze mosqueteiros, apelido que rapidamente se tornou símbolo do clube.",
           "confidence": "high",
-          "uncertainty": "The Barracas side is described as a touring selection of Argentine players rather than a standard club lineup.",
+          "uncertainty": "O Barracas é descrito como uma seleção de jogadores argentinos em excursão, não como o time habitual do clube.",
           "pages": "99-101",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -51835,7 +51835,7 @@
           "type": "história do futebol",
           "summary": "O livro informa que um antigo almanaque esportivo aponta o Alliança, mais tarde chamado Argentino, como o primeiro time de várzea de São Paulo. A afirmação é atribuída ao almanaque de 1931 de Thomaz Mazzoni, não apresentada como fato definitivamente comprovado.",
           "confidence": "medium",
-          "uncertainty": "The source qualifies this as a reported claim, not a settled fact.",
+          "uncertainty": "A fonte apresenta isto como uma afirmação relatada, não como fato estabelecido.",
           "pages": "12-13",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -51848,7 +51848,7 @@
           "type": "personagens e relações raciais",
           "summary": "Davi, ferroviário e respeitado meia, jogou pelo Corinthians e era considerado um pioneiro entre os craques negros do futebol paulista. Thomaz Mazzoni afirmava que ele atuou apenas no segundo quadro; o veterano Horacio De Vincenzi apontava Bingo como o primeiro negro a jogar no primeiro quadro.",
           "confidence": "medium",
-          "uncertainty": "Sources disagree about whether Davi played for the first team and identify Bingo differently as the first Black first-team player.",
+          "uncertainty": "As fontes discordam sobre Davi ter jogado no primeiro quadro e apontam Bingo, de formas diferentes, como o primeiro jogador negro da equipe principal.",
           "pages": "59-61",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -52004,7 +52004,7 @@
           "type": "virada",
           "summary": "O Palmeiras vencia por 2 a 0 no intervalo; Mirandinha e Adãozinho empataram para o Corinthians, mas Leivinha recolocou o rival à frente, por 3 a 2. Nos minutos finais, Tiao e Mirandinha marcaram e o Corinthians venceu por 4 a 3; a bola foi guardada como símbolo da tradição de viradas.",
           "confidence": "high",
-          "uncertainty": "The month is given as April, but the exact day is not stated.",
+          "uncertainty": "O mês informado é abril, mas o dia exato não é dito.",
           "pages": "95-96",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -52771,7 +52771,7 @@
           "type": "título e virada",
           "summary": "Em São Januário, o Corinthians perdia por 2 a 0 para o Vasco quando faltavam 18 minutos; marcou três gols em 15 minutos, venceu e conquistou o título de Campeão dos Campeões. O livro apresenta a vitória como uma das viradas mais marcantes do clube.",
           "confidence": "high",
-          "uncertainty": "The exact calendar date is not supplied in the excerpt.",
+          "uncertainty": "A data exata não é informada no trecho.",
           "pages": "96-98",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -53936,7 +53936,7 @@
           "type": "governança do futebol e história social",
           "summary": "O livro descreve pagamentos informais, empregos, prêmios e gratificações a jogadores, mesmo quando os clubes afirmavam ser amadores. A necessidade de sustento dos atletas trabalhadores alimentou o debate sobre profissionalização e ampliou o apoio ao futebol remunerado nos anos 1930.",
           "confidence": "high",
-          "uncertainty": "The book describes varied and sometimes concealed payments, not a single uniform system.",
+          "uncertainty": "O livro descreve pagamentos variados e às vezes ocultos, não um sistema único e uniforme.",
           "pages": "69-70, 109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -54510,7 +54510,7 @@
           "type": "governança do futebol e história social",
           "summary": "O livro descreve pagamentos informais, empregos, prêmios e gratificações a jogadores, mesmo quando os clubes afirmavam ser amadores. A necessidade de sustento dos atletas trabalhadores alimentou o debate sobre profissionalização e ampliou o apoio ao futebol remunerado nos anos 1930.",
           "confidence": "high",
-          "uncertainty": "The book describes varied and sometimes concealed payments, not a single uniform system.",
+          "uncertainty": "O livro descreve pagamentos variados e às vezes ocultos, não um sistema único e uniforme.",
           "pages": "69-70, 109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -54833,7 +54833,7 @@
           "type": "partida internacional",
           "summary": "O Corinthians vencia o Boca Juniors por 2 a 0 no Parque São Jorge quando o árbitro marcou um pênalti; os argentinos deixaram o campo em protesto antes da cobrança. O gol com a meta vazia não foi oficializado, embora a bola e a tradição do clube tenham preservado o episódio.",
           "confidence": "high",
-          "uncertainty": "The source distinguishes the 2-0 recorded result from the uncounted penalty goal into an empty net.",
+          "uncertainty": "A fonte distingue o resultado registrado de 2 a 0 do gol de pênalti, não contado, com a meta vazia.",
           "pages": "107-108",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -55185,7 +55185,7 @@
           "type": "governança do futebol e história social",
           "summary": "O livro descreve pagamentos informais, empregos, prêmios e gratificações a jogadores, mesmo quando os clubes afirmavam ser amadores. A necessidade de sustento dos atletas trabalhadores alimentou o debate sobre profissionalização e ampliou o apoio ao futebol remunerado nos anos 1930.",
           "confidence": "high",
-          "uncertainty": "The book describes varied and sometimes concealed payments, not a single uniform system.",
+          "uncertainty": "O livro descreve pagamentos variados e às vezes ocultos, não um sistema único e uniforme.",
           "pages": "69-70, 109-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -55198,7 +55198,7 @@
           "type": "história social",
           "summary": "Chegaram a Franklin de Toledo Piza reclamações policiais sobre o violento time de várzea Botafogo e seus torcedores, mas o relato afirma que ele não mandou prender jogadores nem simpatizantes. O grupo lembrava do delegado como autoridade humana e compreensiva com os jovens trabalhadores.",
           "confidence": "medium",
-          "uncertainty": "This is a retrospective, anecdotal portrayal; no specific documented police action is identified as founding Corinthians.",
+          "uncertainty": "É um retrato retrospectivo e anedótico; nenhuma ação policial documentada é apontada como origem do Corinthians.",
           "pages": "23-26",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -55250,7 +55250,7 @@
           "type": "vida social do clube",
           "summary": "Uma festa junina no Parque São Jorge, lembrada por Wladimir de Toledo Piza, teve fogos que o presidente Alfredo Schurig recebera como pagamento de uma dívida. Segundo o relato, 300 novos associados ingressaram no clube em um só dia.",
           "confidence": "medium",
-          "uncertainty": "The book gives no exact year and reports the result through a later recollection.",
+          "uncertainty": "O livro não informa o ano exato e conta o resultado a partir de uma lembrança posterior.",
           "pages": "78",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -55263,7 +55263,7 @@
           "type": "história institucional e social",
           "summary": "Wladimir de Toledo Piza recordou que foi ao Rio em nome do Corinthians para apoiar a profissionalização quando o Fluminense iniciou articulações em favor de jogadores remunerados. A posição refletia a necessidade de atletas trabalhadores obterem sustento, sem depender de famílias ricas ou favores.",
           "confidence": "medium",
-          "uncertainty": "The account attributes the episode to Wladimir de Toledo Piza's recollection and gives only a broad early-1930s period.",
+          "uncertainty": "O relato atribui o episódio à lembrança de Wladimir de Toledo Piza e indica apenas o início da década de 1930.",
           "pages": "110-111",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"
@@ -55271,12 +55271,12 @@
         {
           "id": "CC-FULL-0024",
           "catalogId": "DIAFERIA",
-          "date": "September 1910",
+          "date": "Setembro de 1910",
           "title": "O jornalista Mario Cardim foi apontado como autor dos primeiros estatutos",
           "type": "história institucional",
           "summary": "Depois que Antonio Pereira pediu ajuda por intermédio de Jose Rubiao, o jornalista e dirigente esportivo Mario Cardim redigiu os estatutos do novo clube. O livro informa que as páginas se perderam e considera plausível essa autoria com base em lembranças recolhidas por Wladimir de Toledo Piza.",
           "confidence": "medium",
-          "uncertainty": "The first statutes have not survived; authorship rests on oral recollections rather than the document itself.",
+          "uncertainty": "O primeiro estatuto não sobreviveu; a autoria se apoia em lembranças orais, não no próprio documento.",
           "pages": "49-52",
           "sourceTitle": "Coração Corinthiano",
           "sourceAuthor": "Lourenço Diaféria"

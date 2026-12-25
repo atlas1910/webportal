@@ -1,6 +1,7 @@
 import encyclopedia from "./personagens-data.json";
 import conferenciasData from "./conferencias.json";
 import occurrenceData from "./occurrences-data.json";
+import titulosCurtosData from "./titulos-curtos.json";
 
 type Person = (typeof encyclopedia.people)[number];
 export type RelatedEvent = Person["relatedEvents"][number];
@@ -16,6 +17,13 @@ export type Conferencia = {
   pendente: boolean;
 };
 
+// Mostrados nas páginas e na busca. O endereço segue o título completo, para não mudar.
+const titulosCurtos: Record<string, string | undefined> = titulosCurtosData;
+
+export function tituloCurto(event: { id: string; title: string }) {
+  return titulosCurtos[event.id] ?? event.title;
+}
+
 const conferencias: Record<string, Conferencia | undefined> = conferenciasData;
 
 export type OccurrenceRecord = RelatedEvent &
@@ -24,6 +32,7 @@ export type OccurrenceRecord = RelatedEvent &
   > & {
   people: Pick<Person, "slug" | "name" | "categories">[];
   conferencia?: Conferencia;
+  tituloCompleto?: string;
 };
 
 function eventSignature(event: RelatedEvent) {
@@ -36,8 +45,10 @@ function eventSignature(event: RelatedEvent) {
   ]);
 }
 
-export function occurrenceSlug(event: RelatedEvent) {
-  const titleSlug = event.title
+export function occurrenceSlug(
+  event: RelatedEvent & { tituloCompleto?: string }
+) {
+  const titleSlug = (event.tituloCompleto ?? event.title)
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLocaleLowerCase("pt-BR")
@@ -150,6 +161,8 @@ for (const event of occurrenceData.occurrences) {
 const allOccurrences = [...occurrenceRecords.values()];
 for (const occurrence of allOccurrences) {
   occurrence.conferencia = conferencias[occurrence.id];
+  occurrence.tituloCompleto = occurrence.title;
+  occurrence.title = tituloCurto(occurrence);
 }
 const relatedOccurrences = new Map<
   string,
