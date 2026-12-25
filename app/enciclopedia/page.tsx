@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter } from "../components/SiteFooter";
-import { SiteHeader } from "../components/SiteHeader";
+import { AtlasTopo } from "../components/AtlasTopo";
 import { siteUrl } from "../site-config";
 import encyclopedia from "./personagens-data.json";
+import { LinhaDoTempo } from "./LinhaDoTempo";
+import { getFatos, getRegua } from "./linha-do-tempo";
+import "./linha-do-tempo.css";
 import { PersonSearch } from "./PersonSearch";
 import { serializeJsonLd } from "./seo";
 
 export const metadata: Metadata = {
-  title: "Atlas Histórico do Corinthians: personagens e histórias",
+  title: "Atlas em Linha do Tempo do Corinthians: personagens e histórias",
   description:
     "Conheça jogadores, fundadores, dirigentes e outros personagens da história do Corinthians em perfis documentados por livros e fontes identificadas.",
   alternates: { canonical: "/enciclopedia/" },
@@ -16,14 +19,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "Atlas Histórico do Corinthians: personagens e histórias | ATLAS1910",
+    title: "Atlas em Linha do Tempo do Corinthians: personagens e histórias | ATLAS1910",
     description:
       "Uma enciclopédia corinthiana com perfis de jogadores, fundadores, dirigentes e personagens ligados à história do clube.",
     url: "/enciclopedia/"
   },
   twitter: {
     card: "summary_large_image",
-    title: "Atlas Histórico do Corinthians | ATLAS1910",
+    title: "Atlas em Linha do Tempo do Corinthians | ATLAS1910",
     description:
       "Perfis documentados de jogadores, fundadores, dirigentes e personagens da história corinthiana.",
     images: ["/opengraph-image/"]
@@ -65,7 +68,7 @@ export default function EncyclopediaPage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Atlas Histórico do Corinthians: Enciclopédia corinthiana",
+    name: "Atlas em Linha do Tempo do Corinthians: Enciclopédia corinthiana",
     description: metadata.description,
     url: new URL("/enciclopedia/", siteUrl).toString(),
     inLanguage: "pt-BR",
@@ -84,16 +87,21 @@ export default function EncyclopediaPage() {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Atlas Histórico",
+        name: "Atlas em Linha do Tempo",
         item: new URL("/enciclopedia/", siteUrl).toString()
       }
     ]
   };
 
   return (
-    <div className="site-shell">
-      <SiteHeader />
-      <main className="encyclopedia-main">
+    <div className="site-shell lt-pagina">
+      <AtlasTopo inicio />
+      <h1 className="sr-only">Atlas em Linha do Tempo do Corinthians</h1>
+      <LinhaDoTempo
+        iniciais={getFatos().filter((fato) => fato.grupo === "1910")}
+        regua={getRegua()}
+      />
+      <main className="encyclopedia-main" id="personagens">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
@@ -102,14 +110,8 @@ export default function EncyclopediaPage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbData) }}
         />
-        <nav className="encyclopedia-breadcrumbs" aria-label="Navegação estrutural">
-          <Link href="/">Início</Link>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Atlas Histórico</span>
-        </nav>
         <header className="encyclopedia-hero">
-          <span className="eyebrow">ATLAS1910 · História e memória corinthiana</span>
-          <h1>Atlas Histórico do Corinthians</h1>
+          <h2>Personagens do Corinthians</h2>
           <p className="encyclopedia-lead">
             Uma enciclopédia corinthiana em construção: pesquise jogadores,
             fundadores, dirigentes, torcedores e outros personagens. Os perfis
@@ -133,7 +135,7 @@ export default function EncyclopediaPage() {
         </div>
         <p className="encyclopedia-occurrence-index-link">
           <Link href="/enciclopedia/ocorrencias/">
-            Explorar o catálogo de ocorrências históricas
+            Ver os registros organizados por livro e fonte
             <span aria-hidden="true">↗</span>
           </Link>
         </p>

@@ -3,12 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "../../../components/SiteFooter";
-import { SiteHeader } from "../../../components/SiteHeader";
+import { AtlasTopo } from "../../../components/AtlasTopo";
 import { siteUrl } from "../../../site-config";
 import { FootballStats } from "./FootballStats";
 import encyclopedia from "../../personagens-data.json";
 import { occurrencePath } from "../../events";
 import { isProfileIndexable, serializeJsonLd } from "../../seo";
+import "../../linha-do-tempo.css";
 
 type Person = (typeof encyclopedia.people)[number];
 type PersonEvent = Person["relatedEvents"][number];
@@ -77,8 +78,8 @@ export async function generateMetadata({
     ? ` (${sourceDisambiguator(person)})`
     : "";
   const descriptionSource = person.summary
-    ? `${person.name}${homonymContext} no Corinthians${categories ? ` (${categories})` : ""}: ${person.summary} Consulte trajetória e fontes do Atlas Histórico ATLAS1910.`
-    : `${person.name}${homonymContext}: perfil documental da história do Corinthians${categories ? ` (${categories})` : ""}, com registros e fontes do Atlas Histórico ATLAS1910.`;
+    ? `${person.name}${homonymContext} no Corinthians${categories ? ` (${categories})` : ""}: ${person.summary} Consulte trajetória e fontes do Atlas em Linha do Tempo ATLAS1910.`
+    : `${person.name}${homonymContext}: perfil documental da história do Corinthians${categories ? ` (${categories})` : ""}, com registros e fontes do Atlas em Linha do Tempo ATLAS1910.`;
   const description =
     descriptionSource.length <= 160
       ? descriptionSource
@@ -101,13 +102,13 @@ export async function generateMetadata({
       type: "article",
       locale: "pt_BR",
       siteName: "ATLAS1910",
-      title: `${title} | Atlas Histórico`,
+      title: `${title} | Atlas em Linha do Tempo`,
       description,
       url: canonical,
       images: [
         {
           url: person.portrait?.src ?? "/opengraph-image/",
-          alt: person.portrait?.alt ?? `Atlas Histórico do Corinthians: ${person.name}`
+          alt: person.portrait?.alt ?? `Atlas em Linha do Tempo do Corinthians: ${person.name}`
         }
       ]
     },
@@ -165,7 +166,7 @@ export default async function PersonArticlePage({
     publisher: { "@type": "Organization", name: "ATLAS1910" },
     isPartOf: {
       "@type": "WebSite",
-      name: "Atlas Histórico do Corinthians",
+      name: "Atlas em Linha do Tempo do Corinthians",
       url: new URL("/enciclopedia/", siteUrl).toString()
     },
     about: {
@@ -201,7 +202,7 @@ export default async function PersonArticlePage({
       {
         "@type": "ListItem",
         position: 2,
-        name: "Atlas Histórico",
+        name: "Atlas em Linha do Tempo",
         item: new URL("/enciclopedia/", siteUrl).toString()
       },
       { "@type": "ListItem", position: 3, name: person.name, item: articleUrl }
@@ -240,8 +241,8 @@ export default async function PersonArticlePage({
     : null;
 
   return (
-    <div className="site-shell">
-      <SiteHeader />
+    <div className="site-shell lt-pagina">
+      <AtlasTopo />
       <main className="encyclopedia-main encyclopedia-article">
         <script
           type="application/ld+json"
@@ -254,12 +255,12 @@ export default async function PersonArticlePage({
         <nav className="encyclopedia-breadcrumbs" aria-label="Navegação estrutural">
           <Link href="/">Início</Link>
           <span aria-hidden="true">/</span>
-          <Link href="/enciclopedia/">Atlas Histórico</Link>
+          <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{person.name}</span>
         </nav>
         <header className="encyclopedia-article-header">
-          <span className="eyebrow">Atlas Histórico · Personagem corinthiano</span>
+          <span className="eyebrow">Atlas em Linha do Tempo · Personagem corinthiano</span>
           <h1>{person.name}</h1>
           <p className="encyclopedia-article-source">
             Fonte do registro: {person.source.title}
@@ -517,7 +518,7 @@ export default async function PersonArticlePage({
         )}
 
         <Link className="button encyclopedia-back-link" href="/enciclopedia/">
-          Voltar ao Atlas Histórico <span className="button-arrow" aria-hidden="true">↗</span>
+          Voltar ao Atlas em Linha do Tempo <span className="button-arrow" aria-hidden="true">↗</span>
         </Link>
       </main>
       <SiteFooter />

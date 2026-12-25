@@ -291,7 +291,7 @@ const CATALOGO_TEMAS = [
         escudosHistoricos: true,
         estatisticasIncorporadas: true,
         tamanhoIcone: [24, 24],
-        cor: "#a855f7",
+        cor: ATLAS_JENKS_COLOR,
         ativa: false,
         opacidade: 1.0,
         permitirCamadasSimultaneas: true,
@@ -367,7 +367,7 @@ const CATALOGO_TEMAS = [
         attribution: "&copy; <a href='https://whosonfirst.org/'>Who's On First</a>",
         fronteiraPais: true,
         cor: "#ef4444",
-        ativa: true,
+        ativa: false,
         opacidade: 1,
         permitirCamadasSimultaneas: true
       }

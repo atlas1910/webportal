@@ -1,0 +1,106 @@
+/* Atlas em Linha do Tempo: régua fixa e artigo. Preto, branco e cinza. */
+.lt-pagina { min-height: 100vh; overflow: clip; background: #0a0a0b; }
+.lt-pagina .so-celular { display: none; }
+.lt-pagina :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+.atlas-topo { display: flex; align-items: center; justify-content: space-between; box-sizing: border-box; height: 56px; padding: 0 20px; border-bottom: 1px solid #34343a; background: #0a0a0b; }
+.atlas-topo a { text-decoration: none; }
+.atlas-topo-marca { display: flex; align-items: center; gap: 10px; min-height: 44px; font-family: var(--font-display); font-size: 17px; }
+.atlas-topo-marca img { width: 30px; height: 30px; object-fit: contain; }
+.atlas-topo-nav { display: flex; height: 100%; }
+.atlas-topo-nav a { display: flex; align-items: center; padding: 0 16px; border-bottom: 3px solid transparent; color: #b0b0b8; font-size: 14px; font-weight: 600; }
+.atlas-topo-nav a:hover { color: #f4f4f5; }
+.atlas-topo-nav a[aria-current] { border-color: #fff; color: #f4f4f5; }
+
+.regua { position: sticky; z-index: 4; top: 0; background: #0a0a0b; }
+.regua a { color: #b0b0b8; text-decoration: none; }
+.regua a:focus-visible { outline-offset: -3px; }
+.regua-decadas { display: flex; border-bottom: 1px solid #34343a; }
+.regua-decada { display: flex; flex: 1 1 0; flex-direction: column; justify-content: flex-end; gap: 6px; box-sizing: border-box; min-width: 0; height: 76px; padding: 0 6px 6px; border-right: 1px solid #34343a; font-size: 13px; font-weight: 700; text-align: center; white-space: nowrap; }
+.regua-decada:hover, .regua-ano:not(.vazio):hover { background: #1f1f23; color: #f4f4f5; }
+.regua-decada[aria-current] { background: #1f1f23; color: #f4f4f5; }
+.regua-barras { display: flex; flex: 1; align-items: flex-end; justify-content: center; gap: 2px; min-height: 0; padding-top: 8px; }
+.regua-barras i { flex: 1; max-width: 12px; background: #85858f; }
+.regua-barras i.ativa { background: #fff; }
+.regua-anos { display: flex; height: 44px; border-bottom: 1px solid #34343a; }
+.regua-ano { display: flex; flex: 1; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; }
+.regua a.regua-ano { color: #f4f4f5; }
+.regua a.regua-ano[aria-current] { background: #fff; color: #0a0a0b; }
+.regua-ano.vazio { color: #7c7c86; font-weight: 400; }
+.regua-aviso { display: flex; flex: 1; align-items: center; justify-content: center; color: #b0b0b8; font-size: 13px; }
+.regua-seta { display: none; }
+
+.lt { display: flex; flex-direction: column; height: calc(100vh - 56px); height: calc(100dvh - 56px); min-height: 520px; border-bottom: 1px solid #34343a; color: #f4f4f5; }
+.lt-corpo { display: flex; flex: 1; min-height: 0; }
+.lt-lista { display: flex; flex: none; flex-direction: column; box-sizing: border-box; width: 380px; min-height: 0; border-right: 1px solid #34343a; }
+.lt-lista-topo { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px 14px; border-bottom: 1px solid #34343a; }
+.lt-lista-topo p { margin: 0; color: #b0b0b8; font-size: 13px; }
+.lt-ano { margin: 0; font-family: var(--font-display); font-size: 56px; font-weight: 400; line-height: 1; }
+.lt-ano.menor { font-size: 28px; line-height: 1.15; }
+.lt-filtros { display: flex; flex-wrap: wrap; gap: 6px; }
+.lt-botao { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; padding: 0 13px; border: 1px solid #34343a; border-radius: 6px; background: #151517; color: #f4f4f5; font-family: inherit; font-size: 14px; font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none; cursor: pointer; }
+.lt-botao:hover { background: #1f1f23; }
+.lt-botao[aria-pressed="true"], .lt-botao.principal { border-color: #fff; background: #fff; color: #0a0a0b; }
+.lt-lista ol { flex: 1; min-height: 0; margin: 0; padding: 0; overflow-y: auto; list-style: none; }
+.lt-lista li a { display: block; padding: 11px 14px; border-bottom: 1px solid #26262b; text-decoration: none; }
+.lt-lista li a:hover, .lt-lista li a[aria-current] { background: #1f1f23; }
+.lt-lista li a[aria-current] { box-shadow: inset 4px 0 0 #fff; }
+.lt-lista li a:focus-visible { outline-offset: -3px; }
+.lt-lista small { display: block; margin-bottom: 3px; color: #b0b0b8; font-size: 12px; font-weight: 700; }
+.lt-lista strong { display: block; font-size: 15px; font-weight: 600; line-height: 1.35; }
+.lt-vazio { padding: 14px; color: #b0b0b8; font-size: 14px; }
+.lt-artigo { flex: 1; min-width: 0; overflow-y: auto; outline: none; }
+.lt-voltar { display: none; }
+.lt-texto { display: flex; flex-direction: column; gap: 18px; max-width: 720px; padding: 36px 44px; }
+.lt-texto p { margin: 0; }
+.lt-texto h2 { margin: 0; font-family: var(--font-display); font-size: 32px; font-weight: 400; line-height: 1.18; overflow-wrap: anywhere; }
+.lt-rotulo { font-size: 13px; font-weight: 700; }
+.lt-resumo { font-size: 17px; line-height: 1.6; }
+.lt-nota { padding-left: 12px; border-left: 3px solid #85858f; color: #d4d4d9; font-size: 14px; line-height: 1.5; }
+.lt-acoes, .lt-vizinhos { display: flex; flex-wrap: wrap; gap: 8px; }
+.lt-pessoas { color: #b0b0b8; font-size: 14px; line-height: 2; }
+.lt-pessoas a { margin-right: 14px; color: #f4f4f5; text-underline-offset: 3px; }
+.lt-fonte { padding-top: 12px; border-top: 1px solid #34343a; color: #b0b0b8; font-size: 13px; line-height: 1.5; }
+.lt-artigo-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 24px; }
+
+@media (max-width: 820px) {
+  .lt-pagina .so-computador { display: none; }
+  .lt-pagina .so-celular { display: inline; }
+  .atlas-topo { height: 48px; padding: 0 12px; }
+  .atlas-topo-marca { gap: 7px; font-size: 14px; }
+  .atlas-topo-marca img { width: 24px; height: 24px; }
+  .atlas-topo-nav a { padding: 0 9px; font-size: 13px; }
+  .regua-seta { display: flex; align-items: center; justify-content: center; font-size: 17px; }
+  span.regua-seta { opacity: .3; }
+
+  /* Régua ao lado, na linha do tempo */
+  .lt { flex-direction: row; height: calc(100vh - 48px); height: calc(100dvh - 48px); min-height: 0; }
+  .lt .regua { position: static; flex: none; width: 56px; border-right: 1px solid #34343a; }
+  .lt .regua-decadas { display: none; }
+  .lt .regua-anos { flex-direction: column; height: 100%; border: 0; }
+  .lt .regua-seta { flex: none; height: 48px; background: #151517; }
+  .lt .regua-ano { min-height: 0; }
+  .lt .regua-aviso { padding: 4px; text-align: center; }
+  .lt-corpo { flex: 1; min-width: 0; }
+  .lt-lista { width: 100%; border: 0; }
+  .lt-lista-topo { padding: 14px; }
+  .lt-ano { font-size: 44px; }
+  .lt-ano.menor { font-size: 22px; }
+  .lt-filtros { gap: 5px; }
+  .lt-filtros .lt-botao { padding: 0 8px; font-size: 13px; }
+  .lt:not(.lt-lendo) .lt-lista li a[aria-current] { background: none; box-shadow: none; }
+  .lt-artigo { display: none; }
+  .lt-lendo .regua, .lt-lendo .lt-lista { display: none; }
+  .lt-lendo .lt-artigo { display: block; }
+  .lt-voltar { position: sticky; top: 0; display: block; padding: 8px 12px; border-bottom: 1px solid #34343a; background: #0a0a0b; }
+  .lt-texto { gap: 16px; padding: 20px 18px 32px; }
+  .lt-texto h2 { font-size: 23px; }
+  .lt-resumo { font-size: 16px; }
+
+  /* No artigo completo a régua fica em cima, só com a década */
+  .lt-pagina > .regua { position: static; }
+  .lt-pagina > .regua .regua-decadas { display: none; }
+  .lt-pagina > .regua .regua-anos { overflow-x: auto; }
+  .lt-pagina > .regua :is(.regua-ano, .regua-seta) { flex: 1 0 50px; }
+  .lt-pagina > .regua .regua-seta { transform: rotate(-90deg); }
+}

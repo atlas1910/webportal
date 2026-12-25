@@ -6,15 +6,15 @@ import { SiteHeader } from "./components/SiteHeader";
 import { siteUrl } from "./site-config";
 
 export const metadata: Metadata = {
-  title: "Atlas Geográfico e Histórico do Corinthians | ATLAS1910",
+  title: "Atlas em Mapa e em Linha do Tempo do Corinthians | ATLAS1910",
   description:
-    "Explore o Corinthians em mapas no Atlas Geográfico e conheça personagens, acontecimentos e fontes no Atlas Histórico do ATLAS1910.",
+    "Explore o Corinthians em mapas no Atlas em Mapa e conheça personagens, acontecimentos e fontes no Atlas em Linha do Tempo do ATLAS1910.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "ATLAS1910: Atlas Geográfico e Atlas Histórico do Corinthians",
+    title: "ATLAS1910: Atlas em Mapa e Atlas em Linha do Tempo do Corinthians",
     description:
       "Do mapa de estádios, partidas e competições às histórias de personagens corinthianos documentadas no acervo.",
     url: "/",
@@ -68,7 +68,7 @@ export default function Home() {
     name: "ATLAS1910",
     url: siteUrl,
     description:
-      "Projeto dividido entre o Atlas Geográfico, com mapas e dados espaciais do Corinthians, e o Atlas Histórico, com personagens, acontecimentos e fontes documentais.",
+      "Projeto dividido entre o Atlas em Mapa, com mapas e dados espaciais do Corinthians, e o Atlas em Linha do Tempo, com personagens, acontecimentos e fontes documentais.",
     inLanguage: "pt-BR",
     publisher: {
       "@type": "Organization",
@@ -102,7 +102,7 @@ export default function Home() {
             />
           </div>
           <div className="hero-content">
-            <span className="eyebrow">Atlas Geográfico · Atlas Histórico · Desde 1910</span>
+            <span className="eyebrow">Atlas em Mapa · Atlas em Linha do Tempo · Desde 1910</span>
             <h1 id="hero-title">
               O Corinthians visto em mapa
               <br />
@@ -110,23 +110,23 @@ export default function Home() {
             </h1>
             <p className="hero-copy">
               O ATLAS1910 reúne duas formas de conhecer a história do Corinthians:
-              o Atlas Geográfico organiza mapas e dados espaciais; o Atlas
-              Histórico apresenta personagens, acontecimentos e referências do
+              o Atlas em Mapa organiza mapas e dados espaciais; o Atlas
+              em Linha do Tempo apresenta personagens, acontecimentos e referências do
               acervo.
             </p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/sccp-principal/" prefetch={false}>
-                Abrir o Atlas Geográfico <span className="button-arrow" aria-hidden="true">↗</span>
+                Abrir o Atlas em Mapa <span className="button-arrow" aria-hidden="true">↗</span>
               </Link>
               <a className="button button-brabas" href="/as-brabas/">
                 As Brabas
               </a>
               <Link className="button" href="/enciclopedia/">
-                Explorar o Atlas Histórico
+                Explorar o Atlas em Linha do Tempo
               </Link>
             </div>
             <p className="hero-note">
-              O Atlas Geográfico é o mapa interativo; o Atlas Histórico é a
+              O Atlas em Mapa é o mapa interativo; o Atlas em Linha do Tempo é a
               enciclopédia documental e editorial do Corinthians.
             </p>
           </div>
@@ -173,7 +173,7 @@ export default function Home() {
         <section className="content-section" aria-labelledby="encyclopedia-title">
           <div className="encyclopedia-home-feature">
             <div>
-              <span className="eyebrow">Atlas Histórico · Memória corinthiana</span>
+              <span className="eyebrow">Atlas em Linha do Tempo · Memória corinthiana</span>
               <h2 id="encyclopedia-title">Histórias e personagens do Corinthians</h2>
               <p>
                 Consulte perfis de jogadores, fundadores, dirigentes, torcedores
@@ -182,7 +182,7 @@ export default function Home() {
               </p>
             </div>
             <Link className="button button-primary" href="/enciclopedia/">
-              Entrar no Atlas Histórico <span className="button-arrow" aria-hidden="true">↗</span>
+              Entrar no Atlas em Linha do Tempo <span className="button-arrow" aria-hidden="true">↗</span>
             </Link>
           </div>
         </section>

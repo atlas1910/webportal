@@ -4,11 +4,11 @@ import Image from "next/image";
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <span>ATLAS1910 · Atlas Geográfico e Atlas Histórico do Corinthians</span>
+      <span>ATLAS1910 · Atlas em Mapa e Atlas em Linha do Tempo do Corinthians</span>
       <span>
-        <Link href="/sccp-principal/" prefetch={false}>Atlas Geográfico</Link>
+        <Link href="/sccp-principal/" prefetch={false}>Atlas em Mapa</Link>
         {" · "}
-        <Link href="/enciclopedia/">Atlas Histórico</Link>
+        <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
         {" · "}
         <Link href="/acervo/">Sobre o acervo</Link>
       </span>

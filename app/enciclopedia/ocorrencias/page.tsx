@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter } from "../../components/SiteFooter";
-import { SiteHeader } from "../../components/SiteHeader";
+import { AtlasTopo } from "../../components/AtlasTopo";
 import { siteUrl } from "../../site-config";
 import { getOccurrences, occurrencePath } from "../events";
 import { serializeJsonLd } from "../seo";
-import { TimelineExplorer, type TimelineYear } from "./TimelineExplorer";
+import "../linha-do-tempo.css";
 
 export const metadata: Metadata = {
   title: "Ocorrências documentadas da história do Corinthians",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "Ocorrências documentadas | Atlas Histórico ATLAS1910",
+    title: "Ocorrências documentadas | Atlas em Linha do Tempo ATLAS1910",
     description:
       "Índice de ocorrências históricas do Corinthians, com links para artigos, personagens e fontes do acervo.",
     url: "/enciclopedia/ocorrencias/"
@@ -49,33 +49,6 @@ export default function OccurrencesIndexPage() {
     ] as const)
     .sort(([sourceA], [sourceB]) => sourceA.localeCompare(sourceB, "pt-BR"));
 
-  const timeline = new Map<string, TimelineYear["entries"]>();
-  for (const occurrence of occurrences) {
-    const year = occurrence.date?.match(/(?:^|\D)((?:18|19|20)\d{2})(?=\D|$)/)?.[1];
-    if (!year) continue;
-
-    const entries = timeline.get(year) ?? [];
-    entries.push({
-      id: occurrence.id,
-      title: occurrence.title,
-      href: occurrencePath(occurrence),
-      date: occurrence.date || year,
-      type: occurrence.type,
-      pages: occurrence.pages
-    });
-    timeline.set(year, entries);
-  }
-  const timelineYears: TimelineYear[] = [...timeline.entries()]
-    .map(([year, entries]) => ({
-      year,
-      entries: entries.sort(
-        (a, b) =>
-          a.date.localeCompare(b.date, "pt-BR") ||
-          a.title.localeCompare(b.title, "pt-BR")
-      )
-    }))
-    .sort((a, b) => a.year.localeCompare(b.year));
-
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -86,7 +59,7 @@ export default function OccurrencesIndexPage() {
     numberOfItems: occurrences.length,
     isPartOf: {
       "@type": "WebSite",
-      name: "Atlas Histórico do Corinthians",
+      name: "Atlas em Linha do Tempo do Corinthians",
       url: new URL("/enciclopedia/", siteUrl).toString()
     }
   };
@@ -98,7 +71,7 @@ export default function OccurrencesIndexPage() {
       {
         "@type": "ListItem",
         position: 2,
-        name: "Atlas Histórico",
+        name: "Atlas em Linha do Tempo",
         item: new URL("/enciclopedia/", siteUrl).toString()
       },
       {
@@ -111,8 +84,8 @@ export default function OccurrencesIndexPage() {
   };
 
   return (
-    <div className="site-shell">
-      <SiteHeader />
+    <div className="site-shell lt-pagina">
+      <AtlasTopo />
       <main className="encyclopedia-main">
         <script
           type="application/ld+json"
@@ -125,25 +98,21 @@ export default function OccurrencesIndexPage() {
         <nav className="encyclopedia-breadcrumbs" aria-label="Navegação estrutural">
           <Link href="/">Início</Link>
           <span aria-hidden="true">/</span>
-          <Link href="/enciclopedia/">Atlas Histórico</Link>
+          <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Ocorrências</span>
         </nav>
-        <header className="encyclopedia-occurrence-hero">
-          <div className="encyclopedia-occurrence-hero-copy">
-            <span className="eyebrow">ATLAS1910 · Memória corinthiana</span>
-            <h1>Histórias que formam o Corinthians</h1>
-            <p className="encyclopedia-lead">
-              Explore acontecimentos, personagens e momentos registrados nos
-              livros e periódicos do acervo. Cada história tem sua própria
-              página e conecta você às pessoas e fontes relacionadas.
-            </p>
-          </div>
-          <div className="encyclopedia-occurrence-hero-mark" aria-hidden="true">
-            <span>1910</span>
-            <i />
-            <small>Atlas Histórico</small>
-          </div>
+        <header className="encyclopedia-article-header">
+          <h1>Registros por livro e fonte</h1>
+          <p className="encyclopedia-lead">
+            Todos os acontecimentos catalogados, separados pelo livro ou
+            periódico de onde vieram. Para navegar por data, use a linha do tempo.
+          </p>
+          <p className="lt-acoes">
+            <Link className="lt-botao principal" href="/enciclopedia/">
+              Abrir a linha do tempo
+            </Link>
+          </p>
         </header>
         <div className="encyclopedia-occurrence-overview" aria-label="Resumo do catálogo">
           <div>
@@ -155,12 +124,11 @@ export default function OccurrencesIndexPage() {
             <span>livros e fontes</span>
           </div>
           <p>
-            Navegue pelos anos ou escolha uma fonte para ver seus registros. As
+            Escolha uma fonte para ver seus registros. As
             ocorrências permanecem ligadas aos personagens e às referências do
             acervo.
           </p>
         </div>
-        <TimelineExplorer years={timelineYears} />
         <div className="encyclopedia-occurrence-index-heading">
           <div>
             <span className="eyebrow">Explore o acervo documental</span>

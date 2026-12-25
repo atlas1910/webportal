@@ -15,12 +15,12 @@ export function SiteHeader() {
         />
         <span className="brand-word">
           <strong>ATLAS1910</strong>
-          <span>Atlas Geográfico · Atlas Histórico</span>
+          <span>Atlas em Mapa · Atlas em Linha do Tempo</span>
         </span>
       </Link>
       <nav className="header-nav" aria-label="Navegação principal">
-        <Link href="/sccp-principal/" prefetch={false}>Atlas Geográfico</Link>
-        <Link href="/enciclopedia/">Atlas Histórico</Link>
+        <Link href="/sccp-principal/" prefetch={false}>Atlas em Mapa</Link>
+        <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
         <Link href="/acervo/">O acervo</Link>
         <a href="/as-brabas/">As Brabas</a>
       </nav>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "../../../components/SiteFooter";
-import { SiteHeader } from "../../../components/SiteHeader";
+import { AtlasTopo } from "../../../components/AtlasTopo";
 import { siteUrl } from "../../../site-config";
 import {
   getOccurrenceBySlug,
@@ -11,6 +11,10 @@ import {
   occurrencePath,
   occurrenceSlug
 } from "../../events";
+import { formatarData, getFato, getRegua, getVizinhos } from "../../linha-do-tempo";
+import { LUGARES, linkDoPeriodo, nomeDoPeriodo } from "../../linha-do-tempo-tipos";
+import "../../linha-do-tempo.css";
+import { Regua } from "../../Regua";
 import { isOccurrenceIndexable, serializeJsonLd } from "../../seo";
 
 function formatConfidence(value: string) {
@@ -68,7 +72,7 @@ export async function generateMetadata({
       type: "article",
       locale: "pt_BR",
       siteName: "ATLAS1910",
-      title: `${title} | Atlas Histórico`,
+      title: `${title} | Atlas em Linha do Tempo`,
       description,
       url: canonical,
       images: ["/opengraph-image/"]
@@ -94,6 +98,8 @@ export default async function OccurrenceArticlePage({
   const articleUrl = new URL(occurrencePath(occurrence), siteUrl).toString();
   const articleTitle = `${occurrence.title} | História do Corinthians`;
   const relatedOccurrences = getRelatedOccurrences(occurrence.id);
+  const fato = getFato(occurrence.id);
+  const { anterior, proximo } = getVizinhos(occurrence.id);
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -107,7 +113,7 @@ export default async function OccurrenceArticlePage({
     publisher: { "@type": "Organization", name: "ATLAS1910" },
     isPartOf: {
       "@type": "WebSite",
-      name: "Atlas Histórico do Corinthians",
+      name: "Atlas em Linha do Tempo do Corinthians",
       url: new URL("/enciclopedia/", siteUrl).toString()
     },
     citation: [
@@ -144,7 +150,7 @@ export default async function OccurrenceArticlePage({
       {
         "@type": "ListItem",
         position: 2,
-        name: "Atlas Histórico",
+        name: "Atlas em Linha do Tempo",
         item: new URL("/enciclopedia/", siteUrl).toString()
       },
       {
@@ -157,8 +163,9 @@ export default async function OccurrenceArticlePage({
   };
 
   return (
-    <div className="site-shell">
-      <SiteHeader />
+    <div className="site-shell lt-pagina">
+      <AtlasTopo />
+      <Regua {...getRegua()} periodo={fato.grupo} />
       <main className="encyclopedia-main encyclopedia-article">
         <script
           type="application/ld+json"
@@ -171,19 +178,32 @@ export default async function OccurrenceArticlePage({
         <nav className="encyclopedia-breadcrumbs" aria-label="Navegação estrutural">
           <Link href="/">Início</Link>
           <span aria-hidden="true">/</span>
-          <Link href="/enciclopedia/">Atlas Histórico</Link>
+          <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{occurrence.title}</span>
         </nav>
+        <div className="lt-artigo-topo">
+          <Link
+            className="lt-botao"
+            href={`${linkDoPeriodo(fato.grupo)}&fato=${encodeURIComponent(fato.id)}`}
+          >
+            ‹ {nomeDoPeriodo(fato.grupo)} na linha do tempo
+          </Link>
+          {fato.lugar && (
+            <a className="lt-botao principal" href={`/sccp-principal/?local=${fato.lugar}`}>
+              Ver no mapa: {LUGARES[fato.lugar]}
+            </a>
+          )}
+        </div>
         <article className="encyclopedia-occurrence-article">
           <header className="encyclopedia-article-header">
-            <span className="eyebrow">Uma história do Atlas Histórico</span>
+            <span className="eyebrow">Uma história do Atlas em Linha do Tempo</span>
             <h1>{occurrence.title}</h1>
             <div className="encyclopedia-occurrence-meta">
               {occurrence.date && (
                 <span className="encyclopedia-occurrence-date">
                   <span aria-hidden="true">◷</span>
-                  {occurrence.date}
+                  {formatarData(occurrence.date)}
                 </span>
               )}
               {occurrence.type && (
@@ -361,8 +381,15 @@ export default async function OccurrenceArticlePage({
               )}
             </aside>
           </div>
-
         </article>
+        <nav className="lt-vizinhos" aria-label="Outros fatos da linha do tempo">
+          {anterior && (
+            <Link className="lt-botao" href={anterior.href} prefetch={false}>‹ Anterior</Link>
+          )}
+          {proximo && (
+            <Link className="lt-botao" href={proximo.href} prefetch={false}>Próximo fato ›</Link>
+          )}
+        </nav>
       </main>
       <SiteFooter />
     </div>

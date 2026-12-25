@@ -38,7 +38,7 @@ Eventos por obra: Diaféria 422, Negreiros 164, Goulart 119, Salun 105, Domingos
 
 ## Onde pesquisar fora
 
-Hemeroteca Digital Brasileira (Biblioteca Nacional), Arquivo Público do Estado de São Paulo, Arquivo Histórico Municipal de São Paulo, acervos de O Estado de S. Paulo e da Folha, bibliotecas de teses da USP, PUC-SP e Unifesp, Museu do Futebol e o memorial do clube. Verifique acesso e termos de uso de cada um antes de coletar.
+Meu Timão, Todo Poderoso Timão e Timãopédia (endereços em `atlas-fontes`), Hemeroteca Digital Brasileira (Biblioteca Nacional), Arquivo Público do Estado de São Paulo, Arquivo Histórico Municipal de São Paulo, acervos de O Estado de S. Paulo e da Folha, bibliotecas de teses da USP, PUC-SP e Unifesp, Museu do Futebol e o memorial do clube. Verifique acesso e termos de uso de cada um antes de coletar.
 
 ## Regras
 
@@ -48,4 +48,4 @@ Hemeroteca Digital Brasileira (Biblioteca Nacional), Arquivo Público do Estado 
 
 ## Fluxo
 
-documento → `atlas-arquivista` (inventário e OCR) → `atlas-bibliotecario` (registro e nomes) → `atlas-historiador` (verificação e verbete) → `atlas-conteudo` (enciclopédia e quiz) → `atlas-revisor`
+documento → `atlas-arquivista` (inventário e OCR) → `atlas-bibliotecario` (registro e nomes) → `atlas-fontes` e `atlas-biblioteca-nacional` (confirmação externa) → `atlas-historiador` (interpretação e verbete) → `atlas-conteudo` (enciclopédia e quiz) → `atlas-revisor`

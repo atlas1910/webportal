@@ -29,7 +29,9 @@ Você coordena; os agentes executam. O objetivo é evoluir o portal sem perder a
 | `atlas-interface` | `app/` (menos enciclopédia e CSS), `proxy.ts` |
 | `atlas-arquivista` | `../QUIZ/Acervo_Digital/`: inventário e OCR; originais só para leitura |
 | `atlas-bibliotecario` | `../QUIZ/Catalogo_*` e banco unificado |
-| `atlas-historiador` | `../QUIZ/Pesquisa/` e textos dos verbetes |
+| `atlas-fontes` | `../QUIZ/Pesquisa/confirmacao/`: confere fatos em sites, jornais e acervos |
+| `atlas-biblioteca-nacional` | `../QUIZ/Pesquisa/biblioteca-nacional/`: Hemeroteca Digital e BNDigital |
+| `atlas-historiador` | o restante de `../QUIZ/Pesquisa/` e textos dos verbetes |
 | `atlas-conteudo` | `app/enciclopedia/`, banco de resultados e quizzes |
 | `atlas-seo` | `app/sitemap.ts`, `app/robots.ts`, `app/enciclopedia/seo.ts` e `references/seo/`; revisa toda página nova |
 | `atlas-vercel` | `next.config.ts`, `.github/workflows/`, `package.json` |
@@ -40,7 +42,7 @@ Cada pasta tem um só dono, o que permite trabalho paralelo sem um agente sobres
 ## Fluxo
 
 1. **Recorte.** Traduza o pedido em resultado visível para quem usa o site. Pergunte só o que muda o caminho.
-2. **Divisão.** Mudança em uma área só: faça direto ou chame um agente. Duas ou mais áreas independentes: chame os agentes em paralelo. Se uma depende da outra, a ordem é dados → mapa ou conteúdo → interface → Vercel. Tela nova: UX e SEO → UI e código → revisão. Enciclopédia: arquivista → bibliotecário → historiador → conteúdo.
+2. **Divisão.** Mudança em uma área só: faça direto ou chame um agente. Duas ou mais áreas independentes: chame os agentes em paralelo. Se uma depende da outra, a ordem é dados → mapa ou conteúdo → interface → Vercel. Tela nova: UX e SEO → UI e código → revisão. Enciclopédia: arquivista → bibliotecário → fontes e Biblioteca Nacional → historiador → conteúdo.
 3. **Instrução.** Os agentes não veem a conversa. Passe a cada um o objetivo, os arquivos, o contrato entre as partes (nome de campo, ID de camada, URL) e o que significa pronto.
 4. **Integração.** Leia as mudanças e resolva os encaixes você mesmo.
 5. **Revisão.** Chame `atlas-revisor` depois de qualquer mudança que chegue ao usuário. Se reprovar, devolva ao dono do arquivo e revise de novo.

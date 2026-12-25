@@ -44,13 +44,26 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Host+Grotesk:wght@300;400;500;700;800&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="css/style.css?v=20261224-fast-start-v1">
+  <link rel="stylesheet" href="css/perguntas.css?v=20261224-perguntas-v1">
 </head>
 <body data-theme="dark">
   <a class="skip-link" href="#map-container">Pular para o mapa interativo</a>
+  <header class="atlas-topo">
+    <a class="atlas-topo-marca" href="/" target="_top" aria-label="ATLAS1910, página inicial">
+      <img id="site-logo" src="assets/PRETO-TRANSPARENTE.png" alt="" width="30" height="30">
+      <span>ATLAS1910</span>
+    </a>
+    <nav class="atlas-topo-nav" aria-label="Navegação do portal">
+      <a href="/sccp-principal/" target="_top" aria-current="page">Mapa</a>
+      <a href="/enciclopedia/" target="_top"><span class="so-computador">Linha do Tempo</span><span class="so-celular">Tempo</span></a>
+      <a class="so-computador" href="/acervo/" target="_top">O acervo</a>
+      <a href="/as-brabas/" target="_top">As Brabas</a>
+    </nav>
+  </header>
   <div id="app">
 
     <!-- ═══ BARRA LATERAL DO ACERVO ═══ -->
-    <aside id="sidebar" class="mobile-hidden">
+    <aside id="sidebar" class="mobile-hidden collapsed" aria-label="Opções avançadas">
 
       <!-- Alça de arrastar para visual mobile -->
       <div class="drawer-handle-bar">
@@ -59,14 +72,7 @@
 
       <header class="app-header">
         <div class="logo-row">
-          <div class="brand">
-            <!-- Logotipo adaptado ao tema (dark / light) -->
-            <img id="site-logo" class="site-logo" src="assets/PRETO-TRANSPARENTE.png" alt="ATLAS1910">
-            <div class="brand-text">
-              <h1 class="portal-title">ATLAS1910</h1>
-              <p class="portal-sub">Acervo Cartográfico do Corinthians</p>
-            </div>
-          </div>
+          <h2 class="avancado-titulo">Avançado</h2>
           <div class="header-tools">
             <!-- Botão para fechar o painel gaveta no mobile -->
             <button id="btn-mobile-close" class="icon-btn btn-close-mobile" title="Fechar painel">
@@ -74,42 +80,38 @@
             </button>
           </div>
         </div>
-        <p class="portal-intro">
-          Explore a cartografia sob a perspectiva corinthiana: estádios, campos históricos e a memória do Time do Povo desde 1910.
-        </p>
-
-        <nav class="portal-nav" aria-label="Navegação do portal">
-          <a href="/" target="_top">Início</a>
-          <a href="/enciclopedia/" target="_top">Atlas Histórico</a>
-          <a href="/acervo/" target="_top">O acervo</a>
-        </nav>
-
-        <!-- Botão Seção Especial As Brabas -->
-        <div class="section-switch-container">
-          <a href="/as-brabas/" target="_top" id="btn-section-nav" class="btn-section-nav brabas-mode" title="Ir para a seção exclusiva do Futebol Feminino">
-            <img id="brabas-icon-img" class="brabas-nav-img" src="assets/brabas-dark.png" alt="As Brabas">
-            <span class="nav-text-group">
-              <span class="nav-title">AS BRABAS</span>
-              <span class="nav-subtitle">Futebol Feminino Histórico &rarr;</span>
-            </span>
-          </a>
-        </div>
       </header>
 
       <!-- BARRA DE DESTAQUE: OCULTAR PAINEL (Contraste Invertido) -->
       <div class="sidebar-collapse-container">
-        <button id="btn-sidebar-collapse" class="btn-prominent-collapse" title="Ocultar painel do acervo para expandir o mapa">
-          <span class="collapse-icon">◀</span>
-          <span class="collapse-text">OCULTAR PAINEL DO ACERVO</span>
+        <button id="btn-sidebar-collapse" class="btn-prominent-collapse" title="Fechar opções avançadas">
+          <span class="collapse-icon">×</span>
+          <span class="collapse-text">Fechar</span>
         </button>
       </div>
 
       <!-- Conteúdo rolável da barra lateral -->
       <div class="sidebar-scrollable">
+        <section class="section avancado-fundo">
+          <div class="section-header"><span class="section-title">Fundo do mapa</span></div>
+        <nav id="basemap-bar" class="basemap-floating-bar" role="toolbar" aria-label="Alternar Mapa de Fundo">
+          <!-- Botões dos Basemaps gerados via js/basemaps.js -->
+        </nav>
+      <div class="map-left-controls">
+        <button id="btn-equal-earth" class="projection-toggle" type="button" aria-pressed="false" title="Reprojetar o mapa para WGS 84 / Equal Earth (EPSG:8857)">
+          <span class="projection-toggle-label">Equal Earth</span>
+          <span class="projection-toggle-badge">NOVO!</span>
+        </button>
+        <button id="map-theme-toggle" class="map-theme-toggle" type="button" aria-label="Alternar tema claro e escuro" title="Alternar tema claro e escuro">
+          <span class="map-theme-toggle-half map-theme-toggle-foreground" aria-hidden="true"></span>
+          <span class="map-theme-toggle-half map-theme-toggle-background" aria-hidden="true"></span>
+        </button>
+      </div>
+        </section>
         <!-- Seção: Camadas e Temáticas -->
         <section class="section">
           <div class="section-header">
-            <span class="section-title">GRUPOS E CAMADAS</span>
+            <span class="section-title">Camadas</span>
             <span class="badge-count" id="active-layer-count">1 ativa</span>
           </div>
           <div id="theme-list" class="theme-list">
@@ -162,6 +164,42 @@
       </div>
     </aside>
 
+    <!-- ═══ PAINEL DE PERGUNTAS ═══ -->
+    <section id="painel" class="painel" aria-label="Explorar o mapa">
+      <h1 class="painel-titulo">Atlas em Mapa</h1>
+      <div class="painel-busca">
+        <input id="painel-busca" type="search" placeholder="Buscar nesta pergunta" aria-label="Buscar local nesta pergunta" autocomplete="off">
+      </div>
+      <p class="painel-rotulo">Comece por uma pergunta</p>
+      <div class="painel-perguntas">
+        <div id="perguntas" class="painel-perguntas-lista" role="group" aria-label="Perguntas"></div>
+        <button id="btn-layer-panel" class="painel-botao painel-avancado" type="button">Avançado<span class="so-computador">: camadas e fundo</span></button>
+      </div>
+      <div class="painel-lista">
+        <div class="painel-lista-topo">
+          <button id="painel-voltar" class="painel-botao so-celular" type="button">‹ Voltar ao mapa</button>
+          <div id="painel-filtro" class="painel-filtro">
+            <label for="filter-comp">Competição</label>
+            <select id="filter-comp" class="filter-select">
+                <option value="todas">Todas as Competições</option>
+                <option value="AMISTOSO">Amistoso</option>
+                <option value="BRASILEIRO">Campeonato Brasileiro</option>
+                <option value="PAULISTA">Campeonato Paulista</option>
+                <option value="COPA DO BRASIL">Copa do Brasil</option>
+                <option value="LIBERTADORES">Copa Libertadores</option>
+                <option value="SUL-AMERICANA">Copa Sul-Americana</option>
+                <option value="MUNDIAL">Mundial de Clubes FIFA</option>
+                <option value="RIO-SAO PAULO">Torneio Rio-São Paulo</option>
+                <option value="INTERNACIONAL">Torneios Internacionais</option>
+              </select>
+          </div>
+          <p id="painel-total" class="painel-total" aria-live="polite">Carregando locais...</p>
+          <span id="filtered-stadium-count" hidden></span>
+        </div>
+        <ul id="painel-itens" class="painel-itens"></ul>
+      </div>
+    </section>
+
     <!-- Fundo escurecido para fechamento no mobile ao tocar fora -->
     <div id="drawer-backdrop" class="drawer-backdrop"></div>
 
@@ -177,45 +215,14 @@
           <div id="jenks-legend-content" class="map-legend-content">
             <p class="jenks-legend-empty">Ative uma camada estatística para ver a legenda.</p>
           </div>
+          <p id="legenda-tamanho" class="legenda-tamanho">Círculo maior = mais jogos</p>
         </aside>
-        <section id="map-filter-panel" class="map-filter-panel map-auto-collapse" aria-label="Filtros">
-          <button id="btn-map-filter-toggle" class="map-filter-header map-panel-toggle map-action-button" type="button" aria-expanded="true" aria-controls="map-filter-fields" title="Recolher filtros">
-            <strong>Filtros</strong>
-            <span class="badge-count" id="filtered-stadium-count">Carregando...</span>
-            <svg class="hierarchy-disclosure-icon filter-disclosure-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"></path></svg>
-          </button>
-          <div id="map-filter-fields" class="map-filter-fields">
-            <div class="filter-group">
-              <label class="filter-label" for="filter-comp">Competição:</label>
-              <select id="filter-comp" class="filter-select">
-                <option value="todas">Todas as Competições</option>
-                <option value="AMISTOSO">Amistoso</option>
-                <option value="BRASILEIRO">Campeonato Brasileiro</option>
-                <option value="PAULISTA">Campeonato Paulista</option>
-                <option value="COPA DO BRASIL">Copa do Brasil</option>
-                <option value="LIBERTADORES">Copa Libertadores</option>
-                <option value="SUL-AMERICANA">Copa Sul-Americana</option>
-                <option value="MUNDIAL">Mundial de Clubes FIFA</option>
-                <option value="RIO-SAO PAULO">Torneio Rio-São Paulo</option>
-                <option value="INTERNACIONAL">Torneios Internacionais</option>
-              </select>
-            </div>
-          </div>
-        </section>
         <div id="map-scale-slot" class="map-scale-slot" aria-label="Escala do mapa"></div>
       </div>
 
-      <!-- Botão para expandir a sidebar quando recolhida (desktop) com Contraste Invertido -->
-      <button id="btn-sidebar-expand" class="btn-sidebar-expand" title="Mostrar painel de camadas">
-        <span class="expand-icon">▶</span>
-        <span class="expand-label">MOSTRAR PAINEL DO ACERVO</span>
-      </button>
 
       <!-- ═══ MAPAS BASE FLUTUANTES (Canto Superior Direito - Horizontal) ═══ -->
       <div class="map-top-controls">
-        <nav id="basemap-bar" class="basemap-floating-bar" role="toolbar" aria-label="Alternar Mapa de Fundo">
-          <!-- Botões dos Basemaps gerados via js/basemaps.js -->
-        </nav>
         <div class="map-navigation-row">
           <div class="map-zoom-control" role="group" aria-label="Controles de zoom do mapa">
             <div class="map-zoom-buttons">
@@ -233,28 +240,11 @@
         </div>
       </div>
 
-      <div class="map-left-controls">
-        <button id="btn-equal-earth" class="projection-toggle" type="button" aria-pressed="false" title="Reprojetar o mapa para WGS 84 / Equal Earth (EPSG:8857)">
-          <span class="projection-toggle-label">Equal Earth</span>
-          <span class="projection-toggle-badge">NOVO!</span>
-        </button>
-        <button id="map-theme-toggle" class="map-theme-toggle" type="button" aria-label="Alternar tema claro e escuro" title="Alternar tema claro e escuro">
-          <span class="map-theme-toggle-half map-theme-toggle-foreground" aria-hidden="true"></span>
-          <span class="map-theme-toggle-half map-theme-toggle-background" aria-hidden="true"></span>
-        </button>
-      </div>
 
       <noscript><p class="map-noscript">Este mapa interativo requer JavaScript. A navegação pelo acervo e pelas camadas está disponível com JavaScript ativado.</p></noscript>
 
-      <div class="map-layer-controls">
-        <button id="btn-layer-panel" class="btn-floating-action btn-layer-panel map-action-button" type="button" title="Camadas" aria-label="Camadas">
-          <svg class="layer-panel-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="m12 3 9 5-9 5-9-5 9-5Z"></path>
-            <path d="m3 12 9 5 9-5"></path>
-            <path d="m3 16 9 5 9-5"></path>
-          </svg>
-        </button>
-      </div>
+
+      <button id="painel-ver-lista" class="painel-botao painel-ver-lista" type="button">Ver lista</button>
 
       <!-- Painel informativo do estádio -->
       <div id="attr-panel" class="attr-panel" style="display: none;">
@@ -272,6 +262,10 @@
         </div>
         <div class="attr-content" id="attr-body">
           <div class="attr-hint">Clique em uma feição do mapa para ler as informações ou estatísticas disponíveis.</div>
+        </div>
+        <div id="ficha-acoes" class="ficha-acoes" hidden>
+          <button id="ficha-partidas" class="painel-botao principal" type="button" aria-expanded="false">Ver partidas</button>
+          <a id="ficha-historias" class="painel-botao" target="_top" hidden></a>
         </div>
       </div>
 
@@ -306,7 +300,8 @@
 
   <!-- Módulos da Aplicação -->
   <script src="js/basemaps.js?v=20260929-map-legend-disclosure-v1"></script>
-  <script src="js/camadas.js?v=20261224-fast-start-v1"></script>
-  <script src="js/app.js?v=20261224-fast-start-v1"></script>
+  <script src="js/camadas.js?v=20261224-perguntas-v1"></script>
+  <script src="js/perguntas.js?v=20261224-perguntas-v1"></script>
+  <script src="js/app.js?v=20261224-perguntas-v1"></script>
 </body>
 </html>

@@ -64,7 +64,7 @@
       zoomDelta: 1,
       wheelPxPerZoomLevel: 100,
       wheelDebounceTime: 40
-    }).setView([-23.5505, -46.6333], 9);
+    }).setView([-20.5, -47.5], 5);
     routeOriginMarker = L.marker([-23.53096, -46.56809], {
       icon: L.icon({
         iconUrl: 'assets/icones/escudos-historicos/2012.png',
@@ -104,6 +104,8 @@
       const mapFilterPanel = document.getElementById('map-filter-panel');
       if (mapFilterPanel) mapFilterPanel.hidden = true;
     }
+
+    expandirPainelDePerguntas();
 
     // 6. Montar a lista de temáticas e carregar as camadas iniciais do CATALOGO_TEMAS
     await loadAllCatalogLayers(requestedShareId, sharedSubgroup);
@@ -275,6 +277,43 @@
       });
       if (bounds.isValid()) map.fitBounds(bounds, { padding: [50, 50], maxZoom: 10 });
     }
+  }
+
+  // Deixa no mapa somente as camadas pedidas pela pergunta escolhida.
+  let layerSelectionToken = 0;
+  async function definirCamadas(layerIds) {
+    const token = ++layerSelectionToken;
+    const wanted = new Set(layerIds);
+    document.querySelectorAll('#theme-list input.layer-switch[data-layer-id]').forEach(input => {
+      input.checked = wanted.has(input.dataset.layerId);
+    });
+    Object.entries(loadedLayers).forEach(([id, layer]) => {
+      if (!wanted.has(id)) map.removeLayer(layer.leafletLayer);
+    });
+    await Promise.all(layerIds.map(ensureCatalogLayerLoaded));
+    if (token !== layerSelectionToken) return false;
+    layerIds.forEach(enableLayerExclusive);
+    syncLayerSwitches();
+    await applyStadiumFilters();
+    return true;
+  }
+
+  function avisarFicha(tipo, props) {
+    document.dispatchEvent(new CustomEvent('atlas:ficha', { detail: { tipo, props } }));
+  }
+
+  // Funções usadas pelo painel de perguntas (js/perguntas.js).
+  function expandirPainelDePerguntas() {
+    window.AtlasMapa = {
+      map,
+      definirCamadas,
+      camada: id => loadedLayers[id] || null,
+      abrirEstadio: showStadiumStatistics,
+      abrirHistoria: showStadiumHistory,
+      carregarPartidas: loadMaleMatchArchive,
+      competicaoAtiva: () => activeComp
+    };
+    document.dispatchEvent(new CustomEvent('atlas:mapa-criado'));
   }
 
   async function ensureCatalogLayerLoaded(layerId) {
@@ -487,10 +526,6 @@
           L.DomEvent.stopPropagation(e);
           if (layerConfig.classificacao === 'jenks') {
             const properties = feature.properties || {};
-            if (window.matchMedia('(pointer: coarse)').matches) {
-              mostrarPreviaEstatisticasMapa(map, layer, properties, 'Corinthians', () => showStadiumStatistics(properties));
-              return;
-            }
             ocultarPreviaEstatisticasMapa(map);
             showStadiumStatistics(properties);
           } else if (layerConfig.historico) {
@@ -681,6 +716,7 @@
     `;
     destacarCorinthiansEmTexto(panel);
     panel.style.display = 'flex';
+    avisarFicha('historia', stadiumProps);
     renderStadiumMatchHistory(bodyEl.querySelector('#stadium-match-history'), stadiumProps);
   }
 
@@ -732,10 +768,11 @@
     currentSelectedFeatureProps = stadiumProps || {};
     const stadiumName = stadiumProps['ESTÁDIO'] || stadiumProps.ESTADIO || stadiumProps.Name || 'Estádio';
     titleEl.textContent = stadiumName;
-    if (tagEl) tagEl.textContent = 'ESTATÍSTICA DE JOGOS';
+    if (tagEl) tagEl.textContent = 'Estatística de jogos';
     if (searchBox) searchBox.style.display = 'none';
     bodyEl.innerHTML = '<div class="attr-hint">Carregando acervo de partidas...</div>';
     panel.style.display = 'flex';
+    avisarFicha('estatisticas', stadiumProps);
 
     try {
       const features = await loadMaleMatchArchive();
@@ -1209,7 +1246,7 @@
     panel.classList.remove('history-view');
     currentSelectedFeatureProps = props || {};
     titleEl.textContent = layerName || 'Informações da feição';
-    if (tagEl) tagEl.textContent = 'INFORMAÇÕES DO ACERVO';
+    if (tagEl) tagEl.textContent = 'Informações do acervo';
     if (searchBox) searchBox.style.display = '';
     if (searchInput) searchInput.value = '';
 
@@ -1217,6 +1254,7 @@
     
     // Abre a ficha e oculta o botão flutuante de reabertura
     panel.style.display = 'flex';
+    avisarFicha('atributos', props);
   }
 
   function renderAttributesList(props, filterText) {
@@ -1435,6 +1473,7 @@
         countBadge.textContent = `${displayedStadiums.size} estádios (${filteredGames.length} jogos)`;
       }
     }
+    document.dispatchEvent(new CustomEvent('atlas:filtro'));
   }
 
   function updateStats() {
@@ -1663,7 +1702,8 @@
     window.addEventListener('resize', function() {
       const isMobile = window.innerWidth <= 820;
       if (!isMobile) {
-        sidebar.classList.remove('mobile-hidden');
+        // Só vale no celular: a gaveta volta fechada ao girar a tela.
+        sidebar.classList.add('mobile-hidden');
         if (backdrop) backdrop.classList.remove('active');
       } else {
         if (sidebar.classList.contains('mobile-hidden') && backdrop) backdrop.classList.remove('active');
@@ -1818,6 +1858,7 @@
     if (attrCloseBtn) {
       attrCloseBtn.onclick = () => {
         attrPanel.style.display = 'none';
+        avisarFicha('fechada', null);
       };
     }
 
