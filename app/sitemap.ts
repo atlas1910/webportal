@@ -5,6 +5,7 @@ import {
   isOccurrenceIndexable,
   isProfileIndexable
 } from "./enciclopedia/seo";
+import { estadioPath, getEstadios } from "./estadios/dados";
 import { siteUrl } from "./site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -39,6 +40,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8
     },
+    {
+      url: new URL("/estadios/", siteUrl).toString(),
+      changeFrequency: "weekly",
+      priority: 0.9
+    },
+    ...getEstadios().map((estadio) => ({
+      url: new URL(estadioPath(estadio), siteUrl).toString(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8
+    })),
     ...encyclopedia.people.filter(isProfileIndexable).map((person) => ({
       url: new URL(
         `/enciclopedia/personagens/${person.slug}/`,

@@ -60,6 +60,15 @@ export function isOccurrenceIndexable(occurrence: {
   return editorialWords >= MINIMUM_INDEXABLE_OCCURRENCE_WORDS;
 }
 
+// O Google costuma cortar títulos com mais de 60 caracteres: só acrescenta o que couber.
+export function occurrencePageTitle(title: string) {
+  const suffixes = /Corinthians/i.test(title)
+    ? ["ATLAS1910"]
+    : ["História do Corinthians", "Corinthians"];
+  const suffix = suffixes.find((option) => title.length + option.length + 3 <= 60);
+  return suffix ? `${title} | ${suffix}` : title;
+}
+
 export function serializeJsonLd(value: object) {
   return JSON.stringify(value).replace(/</g, "\\u003c");
 }

@@ -394,6 +394,16 @@
     return true;
   }
 
+  // Endereço usado pelas páginas de /estadios/: nome do estádio como aparece no mapa.
+  async function abrirEstadioPorNome(nome) {
+    await escolher(PERGUNTAS[0], { manterVista: true });
+    const procurado = normalizarNomeEstadio(nome);
+    const item = itens.find(i => normalizarNomeEstadio(i.nome) === procurado)
+      || itens.find(i => String(i.chave.NOMES_ALTERNATIVOS || '').split('|').some(n => normalizarNomeEstadio(n) === procurado));
+    if (item) abrirItem(item);
+    return Boolean(item);
+  }
+
   function montar() {
     el('perguntas').replaceChildren(...PERGUNTAS.map(p => {
       const botao = no('button', 'painel-botao');
@@ -445,7 +455,11 @@
     }
     // O catálogo ainda está sendo montado: espera a lista de camadas existir.
     await Promise.resolve();
-    const lugar = new URLSearchParams(window.location.search).get('local');
-    if (!lugar || !(await abrirLugar(lugar))) escolher(PERGUNTAS[0]);
+    const parametros = new URLSearchParams(window.location.search);
+    const lugar = parametros.get('local');
+    const estadio = parametros.get('estadio');
+    if (lugar && await abrirLugar(lugar)) return;
+    if (estadio && await abrirEstadioPorNome(estadio)) return;
+    escolher(PERGUNTAS[0]);
   });
 })();

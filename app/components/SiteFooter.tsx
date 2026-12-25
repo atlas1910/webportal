@@ -10,6 +10,8 @@ export function SiteFooter() {
         {" · "}
         <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
         {" · "}
+        <Link href="/estadios/">Estádios</Link>
+        {" · "}
         <Link href="/acervo/">Sobre o acervo</Link>
       </span>
       <nav className="atlas-social-links" aria-label="Redes sociais do ATLAS1910">

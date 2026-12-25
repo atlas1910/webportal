@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "../../../components/SiteFooter";
 import { AtlasTopo } from "../../../components/AtlasTopo";
+import { estadioPath, getEstadioDoLugar } from "../../../estadios/dados";
 import { siteUrl } from "../../../site-config";
 import {
   getOccurrenceBySlug,
@@ -15,7 +16,7 @@ import { formatarData, getFato, getRegua, getVizinhos } from "../../linha-do-tem
 import { LUGARES, linkDoPeriodo, nomeDoPeriodo } from "../../linha-do-tempo-tipos";
 import "../../linha-do-tempo.css";
 import { Regua } from "../../Regua";
-import { isOccurrenceIndexable, serializeJsonLd } from "../../seo";
+import { isOccurrenceIndexable, occurrencePageTitle, serializeJsonLd } from "../../seo";
 
 function formatConfidence(value: string) {
   switch (value.toLocaleLowerCase("pt-BR")) {
@@ -45,7 +46,7 @@ export async function generateMetadata({
   const occurrence = getOccurrenceBySlug(slug);
   if (!occurrence) return {};
 
-  const title = `${occurrence.title} | História do Corinthians`;
+  const title = occurrencePageTitle(occurrence.title);
   const descriptionSource = [
     occurrence.summary,
     occurrence.date ? `Período: ${occurrence.date}.` : "",
@@ -60,7 +61,7 @@ export async function generateMetadata({
   const canonical = occurrencePath(occurrence);
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical },
     robots: {
@@ -72,14 +73,14 @@ export async function generateMetadata({
       type: "article",
       locale: "pt_BR",
       siteName: "ATLAS1910",
-      title: `${title} | Atlas em Linha do Tempo`,
+      title,
       description,
       url: canonical,
       images: ["/opengraph-image/"]
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | ATLAS1910`,
+      title,
       description,
       images: ["/opengraph-image/"]
     }
@@ -96,15 +97,15 @@ export default async function OccurrenceArticlePage({
   if (!occurrence) notFound();
 
   const articleUrl = new URL(occurrencePath(occurrence), siteUrl).toString();
-  const articleTitle = `${occurrence.title} | História do Corinthians`;
   const relatedOccurrences = getRelatedOccurrences(occurrence.id);
   const fato = getFato(occurrence.id);
+  const estadio = fato.lugar ? getEstadioDoLugar(fato.lugar) : undefined;
   const { anterior, proximo } = getVizinhos(occurrence.id);
 
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: articleTitle,
+    headline: occurrence.title,
     description: occurrence.summary,
     mainEntityOfPage: articleUrl,
     articleSection: occurrence.type || "História do Corinthians",
@@ -193,6 +194,11 @@ export default async function OccurrenceArticlePage({
             <a className="lt-botao principal" href={`/sccp-principal/?local=${fato.lugar}`}>
               Ver no mapa: {LUGARES[fato.lugar]}
             </a>
+          )}
+          {estadio && (
+            <Link className="lt-botao" href={estadioPath(estadio)}>
+              Jogos neste estádio
+            </Link>
           )}
         </div>
         <article className="encyclopedia-occurrence-article">
