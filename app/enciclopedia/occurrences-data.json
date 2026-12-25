@@ -372,9 +372,9 @@
       "id": "RC-E012",
       "catalogId": "REVISTA_CORINTHIANS",
       "date": "Fevereiro de 1950",
-      "title": "Revista oficial afirma que o Corinthians tinha 25 mil associados",
+      "title": "Revista oficial afirma que o Corinthians tinha mais de 25 mil associados",
       "type": "quadro associativo",
-      "summary": "No artigo “Honra em ser Corinthiano!”, a edição nº 4 declara que o quadro associativo do clube chegava a 25 mil pessoas. A revista não apresenta método ou documentação da contagem; o catálogo preserva a afirmação editorial, sem tratá-la como número verificado independentemente.",
+      "summary": "No artigo “Honra em ser Corinthiano!”, a edição nº 4 declara que o quadro associativo do clube passava de 25 mil pessoas. A revista não apresenta método ou documentação da contagem; o catálogo preserva a afirmação editorial, sem tratá-la como número verificado independentemente.",
       "confidence": "high",
       "uncertainty": "Número atribuído ao periódico; sem contagem ou método independente apresentado.",
       "pages": "PDF p. 2",
@@ -448,7 +448,7 @@
           "evidence": "Gráfico intitulado como demonstrativo do quadro de sócios de 1928 a 1933; a barra de 1933 está anotada com 3.615 e a nota indica dados até 31 de agosto.",
           "uncertainty": "Contagem divulgada pelo periódico, sem método de apuração ou confirmação independente apresentados.",
           "pdfPages": [
-            "13"
+            "12"
           ],
           "printedPages": [
             "20"
@@ -466,10 +466,10 @@
       "date": "9 de abril de 1933",
       "title": "Seção de atletismo filiou-se à federação e competiu pela primeira vez em abril de 1933",
       "type": "marco / atletismo",
-      "summary": "A revista relata que a seção de atletismo começou no início de fevereiro de 1933, filiou-se à Federação Paulista de Atletismo em março e competiu pela primeira vez no atletismo paulista em 9 de abril, com uma equipe de vinte atletas. O relato não apresenta ata ou documento formal de fundação.",
+      "summary": "A revista relata que a seção de atletismo começou no início de fevereiro de 1933, filiou-se à Federação Paulista de Atletismo em março e competiu pela primeira vez no atletismo paulista em 9 de abril, com uma equipe de vinte atletas que ficou em terceiro lugar, com 43 pontos. O relato não apresenta ata ou documento formal de fundação.",
       "confidence": "high",
       "uncertainty": "Relato publicado no periódico; a página citada não fornece número impresso legível nem documento administrativo de fundação.",
-      "pages": "PDF p. 12",
+      "pages": "PDF p. 13",
       "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
       "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
       "sourceEvidence": [
@@ -479,7 +479,7 @@
           "evidence": "A matéria sobre o progresso do atletismo afirma que a seção começou em fevereiro, filiou-se à federação em março e estreou na competição paulista em 9 de abril com vinte atletas.",
           "uncertainty": "Relato publicado no periódico; a página citada não fornece número impresso legível nem documento administrativo de fundação.",
           "pdfPages": [
-            "12"
+            "13"
           ],
           "printedPages": []
         }
@@ -492,10 +492,10 @@
     {
       "id": "RC-E016",
       "catalogId": "REVISTA_CORINTHIANS",
-      "date": "2 de abril de 1933",
+      "date": "9 de abril de 1933",
       "title": "Revista lista Theodomiro de Andrade como recordista interno do arremesso do dardo",
       "type": "recorde / atletismo",
-      "summary": "A tabela de recordes internos do Corinthians lista Theodomiro de Andrade no arremesso do dardo, com data de 2 de abril de 1933 e resultado grafado como “51 mt. 540”. O catálogo preserva a notação do periódico sem convertê-la para evitar interpretação indevida.",
+      "summary": "A tabela de recordes internos do Corinthians lista Theodomiro de Andrade no arremesso do dardo, com data de 9 de abril de 1933 e resultado grafado como “51 mt. 540”. O catálogo preserva a notação do periódico sem convertê-la para evitar interpretação indevida.",
       "confidence": "high",
       "uncertainty": "A unidade e a grafia numérica são mantidas como impressas; a revista também o chama de recordista da classe de estreantes, mas esta entrada se limita ao registro da tabela interna.",
       "pages": "p. 26",
@@ -508,7 +508,7 @@
           "evidence": "A tabela “Recordes Internos do Corinthians Paulista” relaciona a prova de arremesso do dardo a Theodomiro de Andrade, com data 2/4/1933 e resultado impresso “51 mt. 540”.",
           "uncertainty": "A unidade e a grafia numérica são mantidas como impressas; a revista também o chama de recordista da classe de estreantes, mas esta entrada se limita ao registro da tabela interna.",
           "pdfPages": [
-            "14"
+            "15"
           ],
           "printedPages": [
             "26"
@@ -577,7 +577,7 @@
       "date": "Até setembro de 1940; ano da competição não indicado",
       "title": "Hilda Coltro foi vice-campeã brasileira adulta dos 200 metros peito",
       "type": "título / natação",
-      "summary": "A seção de natação da edição especial identifica Hilda Coltro como vice-campeã brasileira adulta nos 200 metros peito. A matéria afirma que ela ficou sete segundos atrás de Maria Lenk, mas não informa o ano da prova.",
+      "summary": "A seção de natação da edição especial identifica Hilda Coltro como vice-campeã brasileira adulta nos 200 metros peito, com 3 minutos e 15 segundos. A matéria afirma que ela ficou sete segundos atrás de Maria Lenk, mas não informa o ano da prova.",
       "confidence": "high",
       "uncertainty": "O exemplar não informa a data ou o ano da competição; o fato é atribuído à revista.",
       "pages": "p. 32",
@@ -655,9 +655,9 @@
       "id": "RC-E020",
       "catalogId": "REVISTA_CORINTHIANS",
       "date": "Até setembro de 1940; ano da competição não indicado",
-      "title": "Zella Coltro foi vice-campeã brasileira juvenil de natação",
+      "title": "Zelia Coltro foi vice-campeã brasileira juvenil de natação",
       "type": "título / natação",
-      "summary": "A edição especial lista Zella Coltro como vice-campeã brasileira na classe juvenil. A matéria não especifica a prova nem o ano da competição.",
+      "summary": "A edição especial lista Zelia Coltro como vice-campeã brasileira na classe juvenil. A matéria não especifica a prova nem o ano da competição.",
       "confidence": "high",
       "uncertainty": "A prova e o ano do campeonato não são indicados; atribuição preservada como declaração da revista.",
       "pages": "p. 32",
@@ -667,7 +667,7 @@
         {
           "type": "official_club_periodical",
           "citation": null,
-          "evidence": "Na sequência dos resultados brasileiros de natação, a revista identifica Zella Coltro como vice-campeã brasileira da classe juvenil.",
+          "evidence": "Na sequência dos resultados brasileiros de natação, a revista identifica Zelia Coltro como vice-campeã brasileira da classe juvenil.",
           "uncertainty": "A prova e o ano do campeonato não são indicados; atribuição preservada como declaração da revista.",
           "pdfPages": [
             "15"
@@ -679,12 +679,12 @@
       ],
       "mentionedEntities": [
         "Sport Club Corinthians Paulista",
-        "Zella Coltro"
+        "Zelia Coltro"
       ],
       "people": [
         {
-          "slug": "zella-coltro",
-          "name": "Zella Coltro",
+          "slug": "zelia-coltro",
+          "name": "Zelia Coltro",
           "categories": [
             "nadadora"
           ]
@@ -759,7 +759,7 @@
       "date": "1936",
       "title": "Remadores do Corinthians venceram prova estadual de aut-rigger a dois em 1936",
       "type": "campeonato estadual / remo",
-      "summary": "Segundo o artigo, o Corinthians venceu o Campeonato do Estado na categoria aut-rigger a dois remos, sem patrão, com casco liso. A matéria atribui o resultado a João Mani e Carlos de Lion, conhecido como Bimbó.",
+      "summary": "Segundo o artigo, o Corinthians venceu o Campeonato do Estado na categoria aut-rigger a dois remos, sem patrão, com casco liso. A matéria atribui o resultado a João Mani e Carlos de Lion, conhecido como Bimbo.",
       "confidence": "high",
       "uncertainty": "Grafia dos nomes e denominação da categoria preservadas conforme o periódico; não foi acrescentada a expansão moderna do termo técnico.",
       "pages": "p. 40",
@@ -769,7 +769,7 @@
         {
           "type": "official_club_periodical",
           "citation": null,
-          "evidence": "O texto informa que, em 1936, o clube venceu o Campeonato do Estado de aut-rigger a dois remos, sem patrão, casco liso, por intermédio de João Mani e Carlos de Lion (Bimbó).",
+          "evidence": "O texto informa que, em 1936, o clube venceu o Campeonato do Estado de aut-rigger a dois remos, sem patrão, casco liso, por intermédio de João Mani e Carlos de Lion (Bimbo).",
           "uncertainty": "Grafia dos nomes e denominação da categoria preservadas conforme o periódico; não foi acrescentada a expansão moderna do termo técnico.",
           "pdfPages": [
             "18"
@@ -847,9 +847,9 @@
       "date": "1936",
       "title": "Remadores paulistas com representantes corinthianos ficaram em segundo no Brasileiro de 1936",
       "type": "campeonato brasileiro / remo",
-      "summary": "A revista relata que uma guarnição paulista de aut-rigger a dois, sem patrão, formada por Bimbó e Napoli, obteve o segundo lugar no campeonato brasileiro realizado na Bahia. O trecho associa a participação ao mesmo ano de 1936.",
+      "summary": "A revista relata que uma guarnição paulista de aut-rigger a dois, sem patrão, formada por Bimbo e Napole, obteve o segundo lugar no campeonato brasileiro realizado na Bahia. O trecho associa a participação ao mesmo ano de 1936.",
       "confidence": "high",
-      "uncertainty": "A revista identifica os atletas apenas como Bimbó e Napoli neste trecho; o nome completo de Napoli não é informado.",
+      "uncertainty": "A revista identifica os atletas apenas como Bimbo e Napole neste trecho; o nome completo de Napole não é informado.",
       "pages": "p. 40",
       "sourceTitle": "Revista Corinthians — órgão oficial do Sport Club Corinthians Paulista",
       "sourceAuthor": "Sport Club Corinthians Paulista; autoria varia conforme a matéria",
@@ -857,8 +857,8 @@
         {
           "type": "official_club_periodical",
           "citation": null,
-          "evidence": "A matéria diz que, no mesmo ano, a dupla Bimbó e Napoli representou São Paulo no campeonato brasileiro de aut-rigger a dois, sem patrão, em águas baianas e obteve o segundo lugar para o Estado.",
-          "uncertainty": "A revista identifica os atletas apenas como Bimbó e Napoli neste trecho; o nome completo de Napoli não é informado.",
+          "evidence": "A matéria diz que, no mesmo ano, a dupla Bimbo e Napole representou São Paulo no campeonato brasileiro de aut-rigger a dois, sem patrão, em águas baianas e obteve o segundo lugar para o Estado.",
+          "uncertainty": "A revista identifica os atletas apenas como Bimbo e Napole neste trecho; o nome completo de Napole não é informado.",
           "pdfPages": [
             "18"
           ],
@@ -869,7 +869,7 @@
       ],
       "mentionedEntities": [
         "Carlos de Lion",
-        "Napoli",
+        "Napole",
         "Sport Club Corinthians Paulista"
       ],
       "people": [
@@ -881,8 +881,8 @@
           ]
         },
         {
-          "slug": "napoli-rc-p018",
-          "name": "Napoli",
+          "slug": "napole",
+          "name": "Napole",
           "categories": [
             "remador"
           ]
@@ -895,7 +895,7 @@
       "date": "Antes de setembro de 1940; ano da estreia não informado",
       "title": "Corinthians estreou em regatas oficiais com barcos emprestados",
       "type": "estreia esportiva / remo",
-      "summary": "A história do remo relata que a estreia corinthiana em regatas oficiais ocorreu com barcos emprestados pelo Clube Tietê e pela Escola de Educação Física da Força Pública, além de uma embarcação encomendada pelo clube. A matéria cita os barcos Irapuan, Vesper, São Paulo e Lili e informa que Raul Macêdo de Carvalho assumiu o treinamento pouco depois.",
+      "summary": "A história do remo relata que a primeira apresentação pública foi na clássica volta da Ilha e que, depois, a estreia corinthiana em regatas oficiais ocorreu com barcos emprestados pelo Clube Tietê e pela Escola de Educação Física da Força Pública, além de uma embarcação encomendada pelo clube. A matéria cita os barcos Irapuan, Vesper, São Paulo e Lili e informa que Raul Macêdo de Carvalho assumiu o treinamento pouco depois.",
       "confidence": "high",
       "uncertainty": "O texto não informa o ano da estreia; a ordem dos fatos é mantida conforme o relato retrospectivo.",
       "pages": "p. 40",
@@ -937,7 +937,7 @@
       "date": "Por volta de setembro de 1940",
       "title": "Seção de remo tinha cerca de 65 catraias e uma garagem recém-construída em 1940",
       "type": "estrutura esportiva / remo",
-      "summary": "Em seu panorama da seção, Francisco Marcon afirma que o Corinthians possuía cerca de 65 catraias, além de barcos escolares e de passeio, e descreve a garagem de barcos como recém-construída. O número e a descrição são atribuídos ao artigo.",
+      "summary": "Em seu panorama da seção, Francisco Marcon afirma que o Corinthians possuía cerca de 65 catraias, além de barcos escolares e de passeio, e descreve a garagem de barcos como recém-construída. O número e a descrição são atribuídos ao artigo, e 65 pode ser o total de embarcações.",
       "confidence": "high",
       "uncertainty": "“Cerca de 65” e “recém-construída” são expressões do artigo, sem data exata ou verificação independente.",
       "pages": "p. 40",
@@ -968,7 +968,7 @@
       "date": "1951",
       "title": "Legenda da Revista atribuiu a Jackson um gol na partida decisiva contra o Guarani",
       "type": "gol / futebol",
-      "summary": "Na reportagem sobre a partida contra o Guarani que decidiu o Campeonato Paulista de 1951, a legenda de uma fotografia diz: “Em baixo: Jackson assinalando magistral tento.” O periódico não fornece, nessa legenda, o placar, a data exata ou o nome completo do jogador.",
+      "summary": "Na reportagem sobre a partida contra o Guarani que decidiu o Campeonato Paulista de 1951, a legenda de uma fotografia diz: “Em baixo: Jackson a[ilegível] assinalando magistral tento.” O periódico não fornece, nessa legenda, o placar, a data exata ou o nome completo do jogador.",
       "confidence": "high",
       "uncertainty": "O jogador é identificado apenas como Jackson e a legenda não informa placar nem data da partida. O contexto liga a imagem ao relato sobre a decisão, sem acrescentar dados externos.",
       "pages": "PDF p. 19, 20",

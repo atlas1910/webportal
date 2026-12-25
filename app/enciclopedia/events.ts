@@ -1,15 +1,29 @@
 import encyclopedia from "./personagens-data.json";
+import conferenciasData from "./conferencias.json";
 import occurrenceData from "./occurrences-data.json";
 
 type Person = (typeof encyclopedia.people)[number];
 export type RelatedEvent = Person["relatedEvents"][number];
 type SupplementalOccurrence = (typeof occurrenceData.occurrences)[number];
 
+export type Conferencia = {
+  resultado: string;
+  alcance: string;
+  independente: boolean;
+  fonte: string;
+  observacao: string;
+  links: { nome: string; url: string }[];
+  pendente: boolean;
+};
+
+const conferencias: Record<string, Conferencia | undefined> = conferenciasData;
+
 export type OccurrenceRecord = RelatedEvent &
   Partial<
     Pick<SupplementalOccurrence, "sourceEvidence" | "mentionedEntities">
   > & {
   people: Pick<Person, "slug" | "name" | "categories">[];
+  conferencia?: Conferencia;
 };
 
 function eventSignature(event: RelatedEvent) {
@@ -134,6 +148,9 @@ for (const event of occurrenceData.occurrences) {
 }
 
 const allOccurrences = [...occurrenceRecords.values()];
+for (const occurrence of allOccurrences) {
+  occurrence.conferencia = conferencias[occurrence.id];
+}
 const relatedOccurrences = new Map<
   string,
   {

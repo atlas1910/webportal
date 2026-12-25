@@ -1,10 +1,21 @@
 import type { NextConfig } from "next";
+import enderecosAntigos from "./app/enciclopedia/enderecos-antigos.json";
+
+// Correções de título ou de nome mudam o endereço da página: o antigo leva ao novo.
+const enderecosCorrigidos = Object.entries(enderecosAntigos).flatMap(([pasta, trocas]) =>
+  Object.entries(trocas).map(([antigo, novo]) => ({
+    source: `/enciclopedia/${pasta}/${antigo}/`,
+    destination: `/enciclopedia/${pasta}/${novo}/`,
+    permanent: true
+  }))
+);
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   trailingSlash: true,
   async redirects() {
     return [
+      ...enderecosCorrigidos,
       {
         source: "/index.html",
         destination: "/sccp-principal/",
