@@ -44,6 +44,11 @@ const nextConfig: NextConfig = {
         {
           source: "/as-brabas/",
           destination: "/as-brabas.html"
+        },
+        {
+          // Quiz: a página vem da Cloudflare; os arquivos dela não passam pelo portal.
+          source: "/quiz/temporada2026/",
+          destination: "https://atlas1910-temporada.pages.dev/"
         }
       ]
     };
