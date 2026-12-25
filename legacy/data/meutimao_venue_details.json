@@ -481,9 +481,10 @@
     "stadium_name": "Estádio Olímpico Atahualpa",
     "stadium_url": "https://www.meutimao.com.br/estadio/estadio_olimpico_atahualpa?genero=feminino",
     "city": "Quito",
-    "state": null,
+    "state": "Pichincha",
     "country": "Equador",
-    "match_url": "https://www.meutimao.com.br/jogo/1404/libertadores-feminina-2019/final/corinthians-2-x-0-ferroviaria"
+    "match_url": "https://www.meutimao.com.br/jogo/1404/libertadores-feminina-2019/final/corinthians-2-x-0-ferroviaria",
+    "locality_correction_source": "https://www.meutimao.com.br/estadio/estadio_olimpico_atahualpa?genero=feminino"
   },
   "estadioolimpicodehelsinque": {
     "original_name": "Estádio Olímpico de Helsinque",
@@ -962,7 +963,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/1441/brasileiro-feminino-2020/internacional-0-x-4-corinthians",
-    "last_checked": "2026-09-28T05:24:31.356597+00:00"
+    "last_checked": "2026-11-27T17:27:35.230894+00:00"
   },
   "match:5315": {
     "original_name": "https://www.meutimao.com.br/jogo/5315/paulista-feminino-2017/ad_centro_olimpico-0-x-4-corinthians",
@@ -972,7 +973,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/5315/paulista-feminino-2017/ad_centro_olimpico-0-x-4-corinthians",
-    "last_checked": "2026-09-28T05:24:32.750822+00:00"
+    "last_checked": "2026-11-27T17:27:36.522413+00:00"
   },
   "match:6145": {
     "original_name": "https://www.meutimao.com.br/jogo/6145/amistosos-1944/amistoso/luiz_de_queiroz-4-x-8-corinthians",
@@ -982,7 +983,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/6145/amistosos-1944/amistoso/luiz_de_queiroz-4-x-8-corinthians",
-    "last_checked": "2026-09-28T05:24:33.545961+00:00"
+    "last_checked": "2026-11-27T17:27:37.432051+00:00"
   },
   "match:6147": {
     "original_name": "https://www.meutimao.com.br/jogo/6147/amistosos-1944/amistoso/brasil_de_garca-0-x-10-corinthians",
@@ -992,7 +993,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/6147/amistosos-1944/amistoso/brasil_de_garca-0-x-10-corinthians",
-    "last_checked": "2026-09-28T05:24:34.337100+00:00"
+    "last_checked": "2026-11-27T17:27:38.190271+00:00"
   },
   "match:7052": {
     "original_name": "https://www.meutimao.com.br/jogo/7052/jogo-varzeano-1910/amistoso/corinthians-1-x-0-santanna-sp",
@@ -1002,7 +1003,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/7052/jogo-varzeano-1910/amistoso/corinthians-1-x-0-santanna-sp",
-    "last_checked": "2026-09-28T05:24:35.113196+00:00"
+    "last_checked": "2026-11-27T17:27:38.934235+00:00"
   },
   "match:7053": {
     "original_name": "https://www.meutimao.com.br/jogo/7053/jogo-varzeano-1910/amistoso/corinthians-2-x-1-carlos_gomes-sp",
@@ -1012,7 +1013,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/7053/jogo-varzeano-1910/amistoso/corinthians-2-x-1-carlos_gomes-sp",
-    "last_checked": "2026-09-28T05:24:35.877768+00:00"
+    "last_checked": "2026-11-27T17:27:39.721622+00:00"
   },
   "match:7059": {
     "original_name": "https://www.meutimao.com.br/jogo/7059/jogo-varzeano-1910/amistoso/corinthians-3-x-1-uniao_lapa",
@@ -1022,7 +1023,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/7059/jogo-varzeano-1910/amistoso/corinthians-3-x-1-uniao_lapa",
-    "last_checked": "2026-09-28T05:24:36.674540+00:00"
+    "last_checked": "2026-11-27T17:27:40.465458+00:00"
   },
   "match:7575": {
     "original_name": "https://www.meutimao.com.br/jogo/7575/copa-paulista-2022/ec_sao_bernardo-0-x-4-corinthians",
@@ -1032,7 +1033,7 @@
     "state": "SP",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/7575/copa-paulista-2022/ec_sao_bernardo-0-x-4-corinthians",
-    "last_checked": "2026-09-28T05:24:38.139229+00:00"
+    "last_checked": "2026-11-27T17:27:41.796526+00:00"
   },
   "1odemaio": {
     "original_name": "1º de Maio",
@@ -1494,5 +1495,15 @@
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/5989/amistosos-1947/amistoso/atletico_piracicabano-2-x-4-corinthians",
     "last_checked": "2026-10-01T07:31:55.012240+00:00"
+  },
+  "edsonpassos": {
+    "original_name": "Édson Passos",
+    "stadium_name": "Édson Passos",
+    "stadium_url": "https://www.meutimao.com.br/estadio/edson_passos?genero=feminino",
+    "city": "Mesquita",
+    "state": "RJ",
+    "country": "Brasil",
+    "match_url": "https://www.meutimao.com.br/jogo/1439/brasileiro-feminino-2020/flamengo-1-x-3-corinthians",
+    "last_checked": "2026-10-02T07:30:32.892724+00:00"
   }
 }
