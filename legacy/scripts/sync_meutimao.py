@@ -50,7 +50,44 @@ BRAZIL_STATES = {
     "RO": "Rondônia", "RR": "Roraima", "SC": "Santa Catarina", "SP": "São Paulo",
     "SE": "Sergipe", "TO": "Tocantins"
 }
+SEASON_PAGE_LIMIT = 80
+MAX_MISSING_GAMES = 20
+MONTH_SLUGS = (
+    "janeiro", "fevereiro", "marco", "abril", "maio", "junho",
+    "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"
+)
+FAZENDINHA_LOCATION = {
+    "city": "São Paulo",
+    "state": "SP",
+    "country": "Brasil",
+    "coordinates": [-46.5685153, -23.5268908],
+    "source_url": "https://en.wikipedia.org/wiki/Parque_S%C3%A3o_Jorge"
+}
+MANE_GARRINCHA_LOCATION = {
+    "city": "Brasília",
+    "state": "DF",
+    "country": "Brasil",
+    "coordinates": [-47.899211, -15.7835191],
+    "source_url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Nacional_de_Bras%C3%ADlia_Man%C3%A9_Garrincha"
+}
+PACAEMBU_LOCATION = {
+    "city": "São Paulo",
+    "state": "SP",
+    "country": "Brasil",
+    "coordinates": [-46.665351, -23.54856],
+    "source_url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Municipal_Paulo_Machado_de_Carvalho"
+}
+# "Nacional" reúne jogos em Lima, Santiago e outras cidades: sem outra fonte, fica sem ponto.
+AMBIGUOUS_VENUE_NAMES = {"nacional"}
 VENUE_LOCALITY_CORRECTIONS = {
+    "pacaembu": PACAEMBU_LOCATION,
+    "mercadolivrearenapacaembu": PACAEMBU_LOCATION,
+    "fazendinha": FAZENDINHA_LOCATION,
+    "estadioalfredoschurig": FAZENDINHA_LOCATION,
+    "estadioalfredoschurigfazendinha": FAZENDINHA_LOCATION,
+    "manegarrincha": MANE_GARRINCHA_LOCATION,
+    "estadionacionalmanegarrincha": MANE_GARRINCHA_LOCATION,
+    "arenabrbmanegarrincha": MANE_GARRINCHA_LOCATION,
     "hongkongstadium": {
         "city": "Hong Kong",
         "country": "Hong Kong",
@@ -94,6 +131,72 @@ VENUE_LOCALITY_CORRECTIONS = {
         "country": "Colombia",
         "coordinates": [-73.3533681, 5.5420478],
         "source_url": "https://www.openstreetmap.org/node/5548746213"
+    }
+}
+
+# Pontos conferidos na Wikipédia e no OpenStreetMap (diferença menor que 150 m entre as duas).
+for names, city, state, longitude, latitude, article in (
+    (("Maracanã",), "Rio de Janeiro", "RJ", -43.23028, -22.91167, "Est%C3%A1dio_do_Maracan%C3%A3"),
+    (("Vila Belmiro",), "Santos", "SP", -46.3389, -23.95111, "Est%C3%A1dio_Urbano_Caldeira"),
+    (("Canindé",), "São Paulo", "SP", -46.61871, -23.52053, "Est%C3%A1dio_do_Canind%C3%A9"),
+    (("Fonte Luminosa",), "Araraquara", "SP", -48.17, -21.77436, "Est%C3%A1dio_da_Fonte_Luminosa"),
+    (("Jaime Cintra", "Jayme Cintra"), "Jundiaí", "SP", -46.85928, -23.18831, "Est%C3%A1dio_Jayme_Cintra"),
+    (("Trapichão",), "Maceió", "AL", -35.75949, -9.67084, "Est%C3%A1dio_Rei_Pel%C3%A9"),
+    (("Rua Javari",), "São Paulo", "SP", -46.60472, -23.55333, "Est%C3%A1dio_Conde_Rodolfo_Crespi"),
+    (("Bruno José", "Bruno José Daniel"), "Santo André", "SP", -46.50944, -23.6694, "Est%C3%A1dio_Bruno_Jos%C3%A9_Daniel")
+):
+    for venue_name in names:
+        VENUE_LOCALITY_CORRECTIONS[re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", venue_name).encode("ascii", "ignore").decode("ascii").lower())] = {
+            "city": city,
+            "state": state,
+            "country": "Brasil",
+            "coordinates": [longitude, latitude],
+            "source_url": f"https://pt.wikipedia.org/wiki/{article}"
+        }
+
+# Mesmo estádio com duas grafias e pontos a menos de 120 m: um ponto só, para não alternar.
+for names, city, longitude, latitude, source_url in (
+    (("Joaquinzão", "Estádio Joaquim de Moraes Filho (Joaquinzão)"), "Taubaté", -45.5706166, -23.0278057, "https://www.openstreetmap.org/way/646501864"),
+    (("Campos Maia", "José Maria de Campos Maia"), "Mirassol", -49.5068916, -20.8223716, "https://www.openstreetmap.org/relation/9955043"),
+    (("Abreuzão",), "Marília", -49.940958, -22.219356, "https://www.meutimao.com.br/estadio/abreuzao/")
+):
+    for venue_name in names:
+        VENUE_LOCALITY_CORRECTIONS[re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", venue_name).encode("ascii", "ignore").decode("ascii").lower())] = {
+            "city": city,
+            "state": "SP",
+            "country": "Brasil",
+            "coordinates": [longitude, latitude],
+            "source_url": source_url
+        }
+
+# "Majestoso" é o apelido de dois estádios: o da Ponte Preta e o do Criciúma.
+HERIBERTO_HULSE = {
+    "name": "Heriberto Hülse",
+    "city": "Criciúma",
+    "state": "SC",
+    "country": "Brasil",
+    "coordinates": [-49.3675, -28.68417],
+    "source_url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Heriberto_H%C3%BClse"
+}
+
+# Jogos cujo estádio histórico não pode ser confundido com o estádio atual de nome parecido.
+MATCH_VENUE_CORRECTIONS = {
+    # Não é o Maracanã do Rio. Sem fonte para o endereço em 1963, fica sem ponto no mapa.
+    "4941": {
+        "name": "Estádio Maracaná do Panamá",
+        "city": "Cidade do Panamá",
+        "state": None,
+        "country": "Panamá",
+        "coordinates": None,
+        "source_url": "https://www.meutimao.com.br/jogo/4941/amistosos-1963/amistoso/selecao_panamenha-0-x-7-corinthians"
+    },
+    "4836": {
+        "name": "Highbury (Arsenal Stadium)",
+        "city": "Londres",
+        "state": "Inglaterra",
+        "country": "Reino Unido",
+        "coordinates": [-0.10278, 51.55778],
+        "source_url": "https://www.corinthians.com.br/noticias/a-historia-completa-do-dia-em-que-o-corinthians-representou-a-selecao-brasileira"
     }
 }
 
@@ -155,6 +258,10 @@ def canonical_stadium_name(name):
 SHARED_STADIUM_ALIAS_GROUPS = (
     ("Estadio Olímpico Atahualpa", ("Olímpico Atahualpa",)),
     ("Arena Independência", ("Independência", "Estádio Raimundo Sampaio")),
+    ("Estádio Alfredo Schürig (Fazendinha)", ("Fazendinha", "Estádio Alfredo Schürig", "Alfredo Schürig")),
+    ("Estádio Joaquim de Moraes Filho (Joaquinzão)", ("Joaquinzão", "Joaquim de Morais Filho", "Joaquim de Morais Filho (Joaquinzão)")),
+    ("Abreuzão", ("Bento de Abreu Sampaio Vidal (Abreuzão)",)),
+    ("José Maria de Campos Maia", ("Campos Maia",)),
 )
 
 
@@ -362,7 +469,10 @@ def build_coordinate_registry(collections):
             if not names:
                 continue
             renamed_group = renamed_stadium_group(names)
-            current_name = renamed_group["current_name"] if renamed_group else names[0]
+            current_name = renamed_group["current_name"] if renamed_group else next(
+                (canonical for name in names if (canonical := canonical_stadium_alias(name)) != name),
+                names[0]
+            )
             record = {
                 "name": current_name,
                 "coordinates": coordinates,
@@ -468,7 +578,44 @@ def match_context_score(record, context):
     return score
 
 
+def same_place(records):
+    """Cadastros a menos de ~200 m um do outro são o mesmo estádio com nomes diferentes."""
+    longitudes = [float(record["coordinates"][0]) for record in records]
+    latitudes = [float(record["coordinates"][1]) for record in records]
+    return max(longitudes) - min(longitudes) <= 0.002 and max(latitudes) - min(latitudes) <= 0.002
+
+
+def preferred_record(records):
+    """Escolha estável: o cadastro do estádio vale mais que a cópia guardada em uma partida."""
+    return min(records, key=lambda record: (
+        "TIME MANDANTE" in (record.get("properties") or {}),
+        normalize_name(record["name"])
+    ))
+
+
 def resolve_stadium(name, registry, context=None):
+    """Resolve o estádio; ponto conferido em fonte vale mais que cadastro ou cache aproximado."""
+    location = resolve_registered_stadium(name, registry, context)
+    canonical = canonical_stadium_alias(name)
+    fixed_point = (
+        VENUE_LOCALITY_CORRECTIONS.get(normalize_name(name))
+        or VENUE_LOCALITY_CORRECTIONS.get(normalize_name(canonical))
+        or {}
+    ).get("coordinates")
+    if fixed_point:
+        fixed_name = canonical if canonical != str(name or "").strip() else (location or {}).get("name") or name
+        return {
+            **(location or {"properties": {}}),
+            "name": canonical_stadium_alias(fixed_name),
+            "coordinates": tuple(fixed_point),
+            "geocoding": None
+        }
+    return location
+
+
+def resolve_registered_stadium(name, registry, context=None):
+    if normalize_name(name) in AMBIGUOUS_VENUE_NAMES:
+        return None
     candidates = stadium_registry_candidates(name, registry)
     if not candidates:
         return None
@@ -478,12 +625,16 @@ def resolve_stadium(name, registry, context=None):
         return None
     if len(compatible) == 1:
         score, candidate = compatible[0]
-        if len(candidates) > 1 and score == 0:
+        if len(candidates) > 1 and score == 0 and not same_place(candidates):
             return None
         return candidate
     best_score = max(score for score, _ in compatible)
     best = [candidate for score, candidate in compatible if score == best_score]
-    return best[0] if best_score > 0 and len(best) == 1 else None
+    if best_score == 0 and not same_place(candidates):
+        return None
+    if len(best) == 1:
+        return best[0]
+    return preferred_record(best) if same_place(best) else None
 
 
 def read_geocode_cache():
@@ -1342,9 +1493,7 @@ def parse_card(card, modality, season, page_url):
     }
 
 
-def fetch_season(session, modality, season):
-    base_url = SOURCE_URLS[modality]
-    page_url = f"{base_url}{season}"
+def fetch_season_page(session, modality, season, page_url):
     response = session.get(page_url, timeout=45)
     response.raise_for_status()
     text = response.text
@@ -1357,13 +1506,45 @@ def fetch_season(session, modality, season):
         raise RuntimeError(f"Título inesperado para {page_url}: {title!r}; a base local foi mantida.")
 
     cards = soup.select("li.calendar")
-    if not cards:
-        raise RuntimeError(f"A página não contém cartões de partidas em {page_url}; a base local foi mantida.")
     games = [
         game for card in cards
         if (game := parse_card(card, modality, season, page_url)) is not None
     ]
+    return games, len(cards)
+
+
+def fetch_season(session, modality, season):
+    page_url = f"{SOURCE_URLS[modality]}{season}"
+    games, card_count = fetch_season_page(session, modality, season, page_url)
+    if not card_count:
+        raise RuntimeError(f"A página não contém cartões de partidas em {page_url}; a base local foi mantida.")
+    if card_count >= SEASON_PAGE_LIMIT:
+        # A página da temporada corta a lista em 80 jogos; os filtros por mês trazem os demais.
+        found = {game["MEUTIMAO_ID"]: game for game in games}
+        for month in MONTH_SLUGS:
+            time.sleep(0.25)
+            month_games, _ = fetch_season_page(session, modality, season, f"{page_url}?mes={month}")
+            for game in month_games:
+                found.setdefault(game["MEUTIMAO_ID"], game)
+        games = list(found.values())
     return games, page_url
+
+
+def keep_missing_games(new_games, previous_games, modality):
+    """Mantém jogos já conhecidos que a fonte deixou de listar, em vez de apagá-los."""
+    found = {str(game["properties"].get("MEUTIMAO_ID") or "") for game in new_games}
+    missing = [
+        game for game in previous_games
+        if str((game.get("properties") or {}).get("MEUTIMAO_ID") or "") not in found | {""}
+    ]
+    if len(missing) > MAX_MISSING_GAMES:
+        raise RuntimeError(
+            f"{len(missing)} jogos ({modality}) sumiram da fonte de uma vez; a base local foi mantida."
+        )
+    for game in missing:
+        properties = game["properties"]
+        print(f"Aviso: jogo {properties['MEUTIMAO_ID']} ({properties.get('DATA')}) não está mais na fonte; registro mantido.")
+    return new_games + deepcopy(missing)
 
 
 def scrape_all_matches():
@@ -1674,6 +1855,26 @@ def format_address_from_geocoding(geocoding):
 def attach_location(game, registry):
     properties = game["properties"]
     apply_venue_locality_correction(properties)
+    match_venue = MATCH_VENUE_CORRECTIONS.get(str(properties.get("MEUTIMAO_ID") or ""))
+    if (
+        normalize_name(properties.get("ESTÁDIO_ORIGINAL")) == "majestoso"
+        and normalize_name(properties.get("ADVERSÁRIO")) == "criciuma"
+    ):
+        match_venue = HERIBERTO_HULSE
+    if match_venue:
+        longitude, latitude = match_venue["coordinates"] or (None, None)
+        properties.update({
+            "ESTÁDIO": match_venue["name"],
+            "ESTÁDIO_DETALHE": match_venue["name"],
+            "CIDADE_FONTE": match_venue["city"],
+            "ESTADO_FONTE": match_venue["state"],
+            "PAIS_FONTE": match_venue["country"],
+            "FONTE_CORRECAO_LOCALIDADE": match_venue["source_url"],
+            "LATITUDE": latitude,
+            "LONGITUDE": longitude
+        })
+        game["geometry"] = {"type": "Point", "coordinates": [longitude, latitude]} if match_venue["coordinates"] else None
+        return game
     original_name = properties.get("ESTÁDIO_ORIGINAL") or properties.get("ESTÁDIO_DETALHE") or properties.get("ESTÁDIO") or ""
     location = resolve_stadium(original_name, registry, venue_context(properties))
     if not location:
@@ -2169,8 +2370,16 @@ def main():
         )
     else:
         scraped = scrape_all_matches()
-        male_games = [as_feature(game) for game in scraped["Masculino"]]
-        external_female_games = [as_feature(game) for game in scraped["Feminino"]]
+        male_games = keep_missing_games(
+            [as_feature(game) for game in scraped["Masculino"]],
+            read_collection(DATA / "partidas" / "corinthians_masculino.geojson").get("features", []),
+            "masculino"
+        )
+        external_female_games = keep_missing_games(
+            [as_feature(game) for game in scraped["Feminino"]],
+            read_collection(DATA / "partidas" / "corinthians_feminino_meutimao.geojson").get("features", []),
+            "feminino"
+        )
         old_female_collection = read_collection(DATA / "as_brabas" / "as_brabas_jogos.geojson")
         female_games = merge_female_game_sources(
             old_female_collection.get("features", []),

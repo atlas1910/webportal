@@ -1334,7 +1334,8 @@
     "state": "DF",
     "country": "Brasil",
     "match_url": "https://www.meutimao.com.br/jogo/8896/supercopa-2026/final/corinthians-2-x-0-flamengo",
-    "last_checked": "2026-10-01T07:31:43.795564+00:00"
+    "last_checked": "2026-10-01T07:31:43.795564+00:00",
+    "locality_correction_source": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Nacional_de_Bras%C3%ADlia_Man%C3%A9_Garrincha"
   },
   "maracana": {
     "original_name": "Maracanã",

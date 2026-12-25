@@ -1,35 +1,25 @@
 {
   "fonte": "Meu Timão",
-  "atualizado_em_utc": "2026-12-24T14:51:20.226452+00:00",
+  "atualizado_em_utc": "2026-12-25T07:00:30.645390+00:00",
   "masculino": {
     "temporadas": [
       1910,
       2026
     ],
-    "partidas": 6350,
-    "estádios_com_coordenadas": 516,
+    "partidas": 6356,
+    "estádios_com_coordenadas": 510,
     "estádios_sem_coordenadas": [
-      "Abreuzão",
       "Arena Botafogo",
-      "Baetão",
-      "Bruno José",
-      "Campos Maia",
       "El Bastión del Este",
       "Estadio Modelo",
+      "Estádio Maracaná do Panamá",
       "Estádio Nacional da Tailândia",
       "Estádio Raasunda",
-      "Fonte Nova",
-      "Ipatingão",
       "La Rosaleda",
-      "Mané Garrincha",
       "Municipal de Tuzla",
-      "Nacional",
-      "Nogueirão",
-      "Pituaçu",
-      "Rua Javari",
-      "Santa Cruz"
+      "Nacional"
     ],
-    "estádios_sem_coordenadas_total": 19,
+    "estádios_sem_coordenadas_total": 9,
     "partidas_sem_estadio_identificado": [
       {
         "meutimao_id": "7059",
@@ -78,20 +68,11 @@
     "partidas_meutimao": 485,
     "partidas_total_com_acervo_local": 579,
     "partidas_total_unificadas": 579,
-    "estádios_com_coordenadas": 207,
+    "estádios_com_coordenadas": 201,
     "estádios_sem_coordenadas": [
-      "Abreuzão",
-      "Baetão",
-      "Bruno José",
-      "Campos Maia",
-      "Fonte Nova",
-      "La Arboleda",
-      "Mané Garrincha",
-      "Nogueirão",
-      "Pituaçu",
-      "Rua Javari"
+      "La Arboleda"
     ],
-    "estádios_sem_coordenadas_total": 10,
+    "estádios_sem_coordenadas_total": 1,
     "partidas_sem_estadio_identificado": [
       {
         "meutimao_id": "5315",
