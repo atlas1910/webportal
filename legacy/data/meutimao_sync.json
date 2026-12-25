@@ -1,13 +1,13 @@
 {
   "fonte": "Meu Timão",
-  "atualizado_em_utc": "2026-12-25T07:00:30.645390+00:00",
+  "atualizado_em_utc": "2026-12-25T14:47:24.301457+00:00",
   "masculino": {
     "temporadas": [
       1910,
       2026
     ],
     "partidas": 6356,
-    "estádios_com_coordenadas": 510,
+    "estádios_com_coordenadas": 511,
     "estádios_sem_coordenadas": [
       "Arena Botafogo",
       "El Bastión del Este",
