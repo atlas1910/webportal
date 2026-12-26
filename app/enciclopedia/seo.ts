@@ -13,7 +13,6 @@ function wordCount(value: string) {
 }
 
 export function isProfileIndexable(person: EditorialProfile) {
-  // Keep catalog-only stubs out of search until they have substantive sourced text.
   const editorialText = [
     person.summary,
     ...person.biography,
@@ -31,7 +30,6 @@ export function isProfileIndexable(person: EditorialProfile) {
   return editorialWords >= MINIMUM_INDEXABLE_WORDS;
 }
 
-// O texto cresceu só por causa de uma correção; nenhuma outra fonte foi achada ainda.
 const AGUARDAM_CONFERENCIA = new Set(["CC-FULL-0041", "CC-FULL-0307", "CC-FULL-0409"]);
 
 export function isOccurrenceIndexable(occurrence: {
@@ -44,7 +42,6 @@ export function isOccurrenceIndexable(occurrence: {
   }[];
   conferencia?: { fonte: string; observacao: string; pendente: boolean };
 }) {
-  // Registro pendente não ganha pontos pela conferência: ainda falta achar a própria fonte.
   const { conferencia } = occurrence;
   if (!conferencia && AGUARDAM_CONFERENCIA.has(occurrence.id)) return false;
 
@@ -72,7 +69,6 @@ export function isOccurrenceIndexable(occurrence: {
   return editorialWords >= MINIMUM_INDEXABLE_OCCURRENCE_WORDS;
 }
 
-// O Google costuma cortar títulos com mais de 60 caracteres: só acrescenta o que couber.
 export function occurrencePageTitle(title: string, ano?: number | null) {
   if (ano) title = `${title} (${ano})`;
   const suffixes = /Corinthians/i.test(title)
@@ -82,7 +78,6 @@ export function occurrencePageTitle(title: string, ano?: number | null) {
   return suffix ? `${title} | ${suffix}` : title;
 }
 
-// Usa a primeira opção que couber; o nome do site só entra se sobrar espaço.
 export function tituloDaBusca(...opcoes: string[]) {
   const titulo = opcoes.find((opcao) => opcao.length <= 60) ?? opcoes[opcoes.length - 1];
   return titulo.length + 12 <= 60 ? `${titulo} | ATLAS1910` : titulo;

@@ -1,5 +1,3 @@
-"""Convert fan travel routes and prepare pending away-trip route candidates."""
-
 from __future__ import annotations
 
 import argparse
@@ -388,7 +386,7 @@ def prepare_candidate_route(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Converte as rotas da torcida e prepara as rotas dos jogos fora de casa.")
     parser.add_argument("--source-dir", type=Path, default=SOURCE_DIR)
     parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR)
     args = parser.parse_args()

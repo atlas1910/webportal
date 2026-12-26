@@ -1,5 +1,3 @@
-"""Build a web-ready layer from the global Who's On First country and dependency extracts."""
-
 import csv
 import json
 import tarfile

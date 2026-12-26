@@ -1,9 +1,3 @@
-/**
- * ==========================================================================
- * ATLAS1910 - Módulo de Mapas Base (Basemaps)
- * Provedores resilientes de alta disponibilidade sem necessidade de chaves de API
- * ==========================================================================
- */
 
 const BasemapManager = (function() {
   let mapInstance = null;
@@ -451,7 +445,6 @@ const BasemapManager = (function() {
     if (scaleSlot && scaleElement) scaleSlot.appendChild(scaleElement);
   }
 
-  // Definição dos mapas base oficiais 100% gratuitos e de alta disponibilidade com sincronização de zoom
   function createBasemapLayers() {
     const tileOptions = {
       maxZoom: 19,
@@ -574,7 +567,6 @@ const BasemapManager = (function() {
     },
 
     renderControls() {
-      // Prioriza a nova barra horizontal flutuante (#basemap-bar), com fallback para #basemap-grid
       const container = document.getElementById('basemap-bar') || document.getElementById('basemap-grid');
       if (!container) return;
 

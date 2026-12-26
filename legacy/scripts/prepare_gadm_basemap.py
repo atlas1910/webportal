@@ -1,5 +1,3 @@
-"""Build a compact GADM 4.1 overlay for countries in the stadium archive."""
-
 from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path

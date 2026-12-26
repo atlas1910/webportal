@@ -23,7 +23,6 @@ const FUNDACAO = "01/09/1910";
 const MUDOU = "atlas:endereco";
 const FILTROS: ("Todos" | Categoria)[] = ["Todos", "Eventos", "Jogadores", "Títulos"];
 
-// O endereço guarda ano, lugar, filtro e fato: voltar e compartilhar funcionam.
 function assinar(avisar: () => void) {
   window.addEventListener("popstate", avisar);
   window.addEventListener(MUDOU, avisar);
@@ -86,7 +85,6 @@ export function LinhaDoTempo({ regua, iniciais }: { regua: DadosRegua; iniciais:
     (regua.contagem[anoPedido] ? anoPedido : doLugar?.[0]?.grupo ?? ANO_INICIAL);
   const base = doLugar ?? fatos.filter((fato) => fato.grupo === periodo);
   const visiveis = base.filter((fato) => filtro === "Todos" || fato.categoria === filtro);
-  // 1910 abre na fundação; os outros anos, no primeiro registro.
   const fato =
     escolhido ??
     (lugar ? undefined : visiveis.find(({ data }) => data === FUNDACAO)) ??

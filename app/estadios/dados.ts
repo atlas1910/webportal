@@ -4,8 +4,6 @@ import { getFatos } from "../enciclopedia/linha-do-tempo";
 import type { LugarId } from "../enciclopedia/linha-do-tempo-tipos";
 import paginas from "./paginas.json";
 
-// "fonte" é o nome do estádio no Meu Timão. O robô nunca altera esse nome, então o
-// endereço da página continua o mesmo se o nome exibido no mapa mudar.
 type Pagina = { slug: string; nome: string; local: string; fonte: string; lugar?: string };
 
 type Propriedades = Record<string, string | number | null | undefined>;
@@ -113,7 +111,6 @@ const partidas = lerPartidas();
 const pontosDoMapa = lerPropriedades("estadios/estadios_estatisticas_unificadas.geojson")
   .filter((ponto) => Number(ponto.TOTAL_JOGOS) > 0 && ponto.LATITUDE != null);
 
-// Partidas e mapa podem dar nomes diferentes ao mesmo estádio: a posição é que liga os dois.
 function nomeNoMapa(partida: Propriedades) {
   if (partida.LATITUDE == null) return null;
   const ponto = pontosDoMapa.find(

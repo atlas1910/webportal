@@ -1,8 +1,3 @@
-"""
-ATLAS1910 - Sincronizador Automático de GeoPackage (.gpkg) para GeoJSON
-Lê os arquivos .gpkg na pasta data/ e atualiza os arquivos .geojson correspondentes para carregamento ultrarrápido no Leaflet e deploy na Vercel.
-"""
-
 import os
 import re
 import html
@@ -113,7 +108,6 @@ def sync_estadios():
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     estadios_dir = os.path.join(base_dir, "data", "estadios")
     
-    # 1. CAMPOS-DE-JOGO.gpkg (Mandante)
     gpkg_mandante = os.path.join(estadios_dir, "CAMPOS-DE-JOGO.gpkg")
     if os.path.exists(gpkg_mandante):
         print(f"Sincronizando {os.path.basename(gpkg_mandante)}...")
@@ -134,7 +128,6 @@ def sync_estadios():
             mandantes.to_file(out_path, driver="GeoJSON")
             print(f" -> Gerado {os.path.basename(out_path)} ({len(mandantes)} estadios mandantes)")
 
-    # 2. ESTADIOS_MUNDO.gpkg ou ESTADIOS DO MUNDO.gpkg
     for fname in ["ESTADIOS_MUNDO.gpkg", "ESTADIOS DO MUNDO.gpkg"]:
         gpkg_mundo = os.path.join(estadios_dir, fname)
         if os.path.exists(gpkg_mundo):
@@ -156,7 +149,6 @@ def sync_estadios():
                 gdf.to_file(out_path, driver="GeoJSON")
                 print(f" -> Gerado {os.path.basename(out_path)} ({len(gdf)} estadios no mundo)")
             break
-    # 2. ESTADIOS_MUNDO.gpkg (Estruturação completa com dados do Meu Timão e separação de camadas)
     try:
         from enrich_estadios_mundo import enrich_all_stadiums
         enrich_all_stadiums()
@@ -173,7 +165,6 @@ def sync_brabas():
         layers = pyogrio.list_layers(gpkg_brabas)
         layer_names = [l[0] for l in layers]
 
-        # 1. Jogos consolidado
         gdfs = []
         for lyr in ["Ate_2016", "Depois_da_reativacao"]:
             if lyr in layer_names:
@@ -186,7 +177,6 @@ def sync_brabas():
             all_jogos.to_file(out_jogos, driver="GeoJSON")
             print(f" -> Gerado {os.path.basename(out_jogos)} ({len(all_jogos)} jogos)")
 
-        # 2. Estadios consolidado
         if "Estadios_As_Brabas" in layer_names:
             gdf_est = gpd.read_file(gpkg_brabas, layer="Estadios_As_Brabas")
             gdf_est = gpd.GeoDataFrame(gdf_est, geometry="geometry", crs="EPSG:4326")

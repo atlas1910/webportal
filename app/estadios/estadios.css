@@ -1,4 +1,3 @@
-/* Páginas de estádio: mesmas cores da Linha do Tempo. */
 .est-numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1px; margin: 28px 0 0; border: 1px solid #34343a; background: #34343a; }
 .est-numeros div { display: flex; flex-direction: column-reverse; gap: 4px; padding: 16px; background: #0a0a0b; }
 .est-numeros dt { color: #b0b0b8; font-size: 13px; }

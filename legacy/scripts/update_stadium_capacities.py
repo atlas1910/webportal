@@ -1,5 +1,3 @@
-"""Fill missing stadium capacities from StadiumDB country tables."""
-
 import json
 import re
 import time

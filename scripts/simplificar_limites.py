@@ -1,11 +1,3 @@
-"""Gera paises_limites_web.geojson, versão leve dos limites de países.
-
-Rode só quando paises_limites_wof.geojson mudar (requer shapely >= 2.1):
-    python scripts/simplificar_limites.py
-
-A simplificação é feita em conjunto, para fronteiras comuns continuarem iguais.
-América do Sul e países pequenos mantêm mais detalhe; o resto é mais simples.
-"""
 import json
 from pathlib import Path
 
@@ -14,7 +6,7 @@ from shapely.geometry import shape
 
 BASE = Path(__file__).resolve().parent / "data" / "basemap"
 AMERICA_DO_SUL = set("BRA ARG URY PRY BOL PER CHL ECU COL VEN GUY SUR GUF".split())
-AREA_PAIS_PEQUENO = 2.0  # graus quadrados
+AREA_PAIS_PEQUENO = 2.0
 DETALHADO = {"tolerancia": 0.004, "ilha_minima": 1e-4, "precisao": 1e-4}
 SIMPLES = {"tolerancia": 0.05, "ilha_minima": 5e-3, "precisao": 1e-3}
 

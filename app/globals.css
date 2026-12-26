@@ -2,7 +2,6 @@
   color-scheme: dark;
   --bg: #050505;
   --panel: #101010;
-  --panel-soft: #151515;
   --line: rgba(255, 255, 255, 0.13);
   --muted: #a5a6ae;
   --white: #f4f4f5;
@@ -184,8 +183,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .topic-card p { max-width: 320px; margin: 0; color: #b0b0b8; font-size: 12px; line-height: 1.55; }
 .topic-cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 17px; color: #f4f4f5; font-size: 11px; font-weight: 700; }
 .topic-card-wide { grid-column: span 8; min-height: 280px; }
-.topic-card-brabas { border-color: rgba(195,157,255,.34); }
-.topic-card-brabas .topic-index { color: #d0b7ff; }
 
 .about-band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: linear-gradient(110deg, #101116, #0b0c11); }
 .about-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(28px, 7vw, 90px); }
@@ -323,13 +320,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .football-stat-counts span { color: #a7a7af; font-size: 12px; }
 .football-data-pending { margin: 0; padding: 13px 15px; border-left: 2px solid #facc15; background: rgba(250,204,21,.06); color: #ded8c4; font-size: 12px; line-height: 1.65; }
 .football-source-stat-groups { display: grid; gap: 10px; }
-.football-source-stats, .football-titles, .football-occurrence-map, .football-map-selection { padding: 17px 18px; border: 1px solid var(--line); border-radius: 5px; background: var(--panel); }
+.football-source-stats, .football-titles, .football-occurrence-map { padding: 17px 18px; border: 1px solid var(--line); border-radius: 5px; background: var(--panel); }
 .football-source-stats h3, .football-titles h3, .football-occurrence-map h3 { margin: 0 0 11px; font-size: 15px; }
 .football-source-total { margin: 0 0 12px; color: #dedee4; font-size: 12px; }
-.football-source-stats ul, .football-titles ul, .football-map-selection ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.football-source-stats li, .football-titles li, .football-map-selection li { display: grid; gap: 5px; color: #c6c6cc; font-size: 12px; line-height: 1.6; }
-.football-source-stats small, .football-titles small, .football-map-selection small { color: #a7a7af; font-size: 12px; }
-.football-source-stats a, .football-titles a, .football-map-selection a { color: #dedee4; text-underline-offset: 3px; }
+.football-source-stats ul, .football-titles ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.football-source-stats li, .football-titles li { display: grid; gap: 5px; color: #c6c6cc; font-size: 12px; line-height: 1.6; }
+.football-source-stats small, .football-titles small { color: #a7a7af; font-size: 12px; }
+.football-source-stats a, .football-titles a { color: #dedee4; text-underline-offset: 3px; }
 .football-occurrence-map > p { margin: 0 0 14px; color: #a7a7af; font-size: 12px; line-height: 1.65; }
 .football-map-controls { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 12px; }
 .football-map-filter { display: inline-flex; min-height: 34px; align-items: center; gap: 7px; padding: 0 10px; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; background: #101010; color: #c8c8cf; font: inherit; font-size: 12px; cursor: pointer; }
@@ -365,7 +362,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .encyclopedia-related-people a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .encyclopedia-related-people span { color: #a7a7af; font-size: 12px; line-height: 1.5; }
 .encyclopedia-event-list article { padding: 17px 18px; border: 1px solid var(--line); border-radius: 5px; background: var(--panel); }
-.encyclopedia-event-meta { display: flex; flex-wrap: wrap; gap: 8px; color: #a7a7af; font-size: 12px; }
 .encyclopedia-event-list h3 { margin: 9px 0; font-size: 15px; line-height: 1.4; }
 .encyclopedia-event-list p { margin: 0; color: #b6b6be; font-size: 12px; line-height: 1.65; }
 .encyclopedia-event-list .encyclopedia-event-pages { margin-top: 9px; color: #9696a0; font-size: 12px; }
@@ -399,7 +395,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .encyclopedia-occurrence-index-link a { display: inline-flex; align-items: center; gap: 8px; color: #e4e4e7; font-size: 12px; font-weight: 600; text-decoration: underline; text-decoration-color: #666; text-underline-offset: 4px; }
 .encyclopedia-occurrence-index-link a:hover { text-decoration-color: currentColor; }
 .encyclopedia-occurrence-index-link a:focus-visible { border-radius: 2px; outline: 2px solid #d4d4d8; outline-offset: 3px; }
-.encyclopedia-occurrence-index-count { margin: 28px 0 14px; color: #a7a7af; font-size: 12px; }
 .encyclopedia-occurrence-source-groups { display: grid; gap: 10px; }
 .encyclopedia-occurrence-source-group { overflow: hidden; border: 1px solid var(--line); border-radius: 5px; background: var(--panel); }
 .encyclopedia-occurrence-source-group > summary { display: flex; min-height: 54px; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 17px; color: #eee; font-size: 12px; font-weight: 650; cursor: pointer; list-style: none; }
@@ -421,15 +416,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .encyclopedia-nearby-event-link { color: #e7e7eb; font-size: 12px; font-weight: 600; line-height: 1.5; text-decoration: none; }
 .encyclopedia-nearby-events p { margin-top: 6px !important; color: #9696a0 !important; font-size: 12px !important; }
 .encyclopedia-nearby-events small { margin-top: 7px !important; }
-.encyclopedia-occurrence-hero { position: relative; display: flex; min-height: 255px; align-items: center; justify-content: space-between; gap: 36px; overflow: hidden; margin: 12px 0 25px; padding: 38px 42px; border: 1px solid rgba(255,255,255,.13); border-radius: 7px; background: radial-gradient(ellipse at 82% 45%,rgba(255,255,255,.1),transparent 32%),linear-gradient(115deg,#171717,#0a0a0a 70%); }
-.encyclopedia-occurrence-hero::before { position: absolute; inset: 0; background: linear-gradient(90deg,transparent 58%,rgba(255,255,255,.025)); content: ""; pointer-events: none; }
-.encyclopedia-occurrence-hero-copy { position: relative; z-index: 1; max-width: 700px; }
-.encyclopedia-occurrence-hero h1 { max-width: 720px; margin: 13px 0 12px; font-size: clamp(36px,5vw,58px); line-height: 1.08; letter-spacing: -.035em; }
-.encyclopedia-occurrence-hero .encyclopedia-lead { max-width: 640px; margin: 0; font-size: 14px; line-height: 1.75; }
-.encyclopedia-occurrence-hero-mark { display: grid; width: 150px; height: 150px; flex: none; align-content: center; justify-items: center; gap: 11px; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; color: #dedee4; transform: rotate(-8deg); }
-.encyclopedia-occurrence-hero-mark span { font-family: var(--font-display); font-size: 30px; letter-spacing: .12em; }
-.encyclopedia-occurrence-hero-mark i { width: 42px; height: 1px; background: #777; }
-.encyclopedia-occurrence-hero-mark small { color: #a7a7af; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
 .encyclopedia-occurrence-overview { display: grid; grid-template-columns: 150px 150px minmax(0,1fr); align-items: center; gap: 12px; margin: 0 0 42px; padding: 16px 19px; border: 1px solid rgba(255,255,255,.1); border-radius: 5px; background: linear-gradient(100deg,#111,#0a0a0a); }
 .encyclopedia-occurrence-overview div { display: grid; gap: 2px; padding-right: 12px; border-right: 1px solid rgba(255,255,255,.1); }
 .encyclopedia-occurrence-overview strong { font-size: 21px; line-height: 1.2; }
@@ -536,9 +522,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .encyclopedia-people-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .encyclopedia-profile-facts { grid-template-columns: 1fr; }
   .football-stat-counts { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .encyclopedia-occurrence-hero { min-height: 225px; padding: 29px; }
-  .encyclopedia-occurrence-hero-mark { width: 118px; height: 118px; }
-  .encyclopedia-occurrence-hero-mark span { font-size: 24px; }
   .encyclopedia-occurrence-overview { grid-template-columns: 130px 130px minmax(0,1fr); }
   .encyclopedia-occurrence-content-grid { grid-template-columns: minmax(0,1fr) 260px; gap: 20px; }
   .encyclopedia-occurrence-source-groups { gap: 9px; }
@@ -546,9 +529,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 @media (max-width: 520px) {
   .site-header { height: auto; min-height: 68px; flex-wrap: wrap; gap: 10px; padding: 12px 0; }
-  .encyclopedia-occurrence-hero { min-height: unset; margin-top: 5px; padding: 25px 20px; }
-  .encyclopedia-occurrence-hero-mark { display: none; }
-  .encyclopedia-occurrence-hero h1 { font-size: 36px; }
   .encyclopedia-occurrence-overview { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding: 14px; }
   .encyclopedia-occurrence-overview div { border-right: 0; }
   .encyclopedia-occurrence-overview p { grid-column: 1 / -1; margin: 0; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.09); }

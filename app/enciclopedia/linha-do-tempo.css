@@ -1,4 +1,3 @@
-/* Atlas em Linha do Tempo: régua fixa e artigo. Preto, branco e cinza. */
 .lt-pagina { min-height: 100vh; overflow: clip; background: #0a0a0b; }
 .lt-pagina .so-celular { display: none; }
 .lt-pagina :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
@@ -73,7 +72,6 @@
   .regua-seta { display: flex; align-items: center; justify-content: center; font-size: 17px; }
   span.regua-seta { opacity: .3; }
 
-  /* Régua ao lado, na linha do tempo */
   .lt { flex-direction: row; height: calc(100vh - 48px); height: calc(100dvh - 48px); min-height: 0; }
   .lt .regua { position: static; flex: none; width: 56px; border-right: 1px solid #34343a; }
   .lt .regua-decadas { display: none; }
@@ -97,7 +95,6 @@
   .lt-texto h2 { font-size: 23px; }
   .lt-resumo { font-size: 16px; }
 
-  /* No artigo completo a régua fica em cima, só com a década */
   .lt-pagina > .regua { position: static; }
   .lt-pagina > .regua .regua-decadas { display: none; }
   .lt-pagina > .regua .regua-anos { overflow-x: auto; }

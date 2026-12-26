@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 import enderecosAntigos from "./app/enciclopedia/enderecos-antigos.json";
 
-// Correções de título ou de nome mudam o endereço da página: o antigo leva ao novo.
 const enderecosCorrigidos = Object.entries(enderecosAntigos).flatMap(([pasta, trocas]) =>
   Object.entries(trocas).map(([antigo, novo]) => ({
     source: `/enciclopedia/${pasta}/${antigo}/`,
@@ -12,6 +11,7 @@ const enderecosCorrigidos = Object.entries(enderecosAntigos).flatMap(([pasta, tr
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  agentRules: false,
   trailingSlash: true,
   async redirects() {
     return [
@@ -46,7 +46,6 @@ const nextConfig: NextConfig = {
           destination: "/as-brabas.html"
         },
         {
-          // Quiz: a página vem da Cloudflare; os arquivos dela não passam pelo portal.
           source: "/quiz/temporada2026/",
           destination: "https://atlas1910-temporada.pages.dev/"
         }

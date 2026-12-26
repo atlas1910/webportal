@@ -1,5 +1,3 @@
-"""Import completed Corinthians football results from Meu Timão season pages."""
-
 import json
 import difflib
 import re
@@ -77,7 +75,6 @@ PACAEMBU_LOCATION = {
     "coordinates": [-46.665351, -23.54856],
     "source_url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Municipal_Paulo_Machado_de_Carvalho"
 }
-# "Nacional" reúne jogos em Lima, Santiago e outras cidades: sem outra fonte, fica sem ponto.
 AMBIGUOUS_VENUE_NAMES = {"nacional"}
 VENUE_LOCALITY_CORRECTIONS = {
     "pacaembu": PACAEMBU_LOCATION,
@@ -134,7 +131,6 @@ VENUE_LOCALITY_CORRECTIONS = {
     }
 }
 
-# Pontos conferidos na Wikipédia e no OpenStreetMap (diferença menor que 150 m entre as duas).
 for names, city, state, longitude, latitude, article in (
     (("Maracanã",), "Rio de Janeiro", "RJ", -43.23028, -22.91167, "Est%C3%A1dio_do_Maracan%C3%A3"),
     (("Vila Belmiro",), "Santos", "SP", -46.3389, -23.95111, "Est%C3%A1dio_Urbano_Caldeira"),
@@ -154,7 +150,6 @@ for names, city, state, longitude, latitude, article in (
             "source_url": f"https://pt.wikipedia.org/wiki/{article}"
         }
 
-# Mesmo estádio com duas grafias e pontos a menos de 120 m: um ponto só, para não alternar.
 for names, city, longitude, latitude, source_url in (
     (("Joaquinzão", "Estádio Joaquim de Moraes Filho (Joaquinzão)"), "Taubaté", -45.5706166, -23.0278057, "https://www.openstreetmap.org/way/646501864"),
     (("Campos Maia", "José Maria de Campos Maia"), "Mirassol", -49.5068916, -20.8223716, "https://www.openstreetmap.org/relation/9955043"),
@@ -169,7 +164,6 @@ for names, city, longitude, latitude, source_url in (
             "source_url": source_url
         }
 
-# "Majestoso" é o apelido de dois estádios: o da Ponte Preta e o do Criciúma.
 HERIBERTO_HULSE = {
     "name": "Heriberto Hülse",
     "city": "Criciúma",
@@ -179,9 +173,7 @@ HERIBERTO_HULSE = {
     "source_url": "https://pt.wikipedia.org/wiki/Est%C3%A1dio_Heriberto_H%C3%BClse"
 }
 
-# Jogos cujo estádio histórico não pode ser confundido com o estádio atual de nome parecido.
 MATCH_VENUE_CORRECTIONS = {
-    # Não é o Maracanã do Rio. Sem fonte para o endereço em 1963, fica sem ponto no mapa.
     "4941": {
         "name": "Estádio Maracaná do Panamá",
         "city": "Cidade do Panamá",
@@ -579,14 +571,12 @@ def match_context_score(record, context):
 
 
 def same_place(records):
-    """Cadastros a menos de ~200 m um do outro são o mesmo estádio com nomes diferentes."""
     longitudes = [float(record["coordinates"][0]) for record in records]
     latitudes = [float(record["coordinates"][1]) for record in records]
     return max(longitudes) - min(longitudes) <= 0.002 and max(latitudes) - min(latitudes) <= 0.002
 
 
 def preferred_record(records):
-    """Escolha estável: o cadastro do estádio vale mais que a cópia guardada em uma partida."""
     return min(records, key=lambda record: (
         "TIME MANDANTE" in (record.get("properties") or {}),
         normalize_name(record["name"])
@@ -594,7 +584,6 @@ def preferred_record(records):
 
 
 def resolve_stadium(name, registry, context=None):
-    """Resolve o estádio; ponto conferido em fonte vale mais que cadastro ou cache aproximado."""
     location = resolve_registered_stadium(name, registry, context)
     canonical = canonical_stadium_alias(name)
     fixed_point = (
@@ -1519,7 +1508,6 @@ def fetch_season(session, modality, season):
     if not card_count:
         raise RuntimeError(f"A página não contém cartões de partidas em {page_url}; a base local foi mantida.")
     if card_count >= SEASON_PAGE_LIMIT:
-        # A página da temporada corta a lista em 80 jogos; os filtros por mês trazem os demais.
         found = {game["MEUTIMAO_ID"]: game for game in games}
         for month in MONTH_SLUGS:
             time.sleep(0.25)
@@ -1531,7 +1519,6 @@ def fetch_season(session, modality, season):
 
 
 def keep_missing_games(new_games, previous_games, modality):
-    """Mantém jogos já conhecidos que a fonte deixou de listar, em vez de apagá-los."""
     found = {str(game["properties"].get("MEUTIMAO_ID") or "") for game in new_games}
     missing = [
         game for game in previous_games

@@ -1,25 +1,15 @@
-/**
- * ==========================================================================
- * ATLAS1910 - Acervo Cartográfico do Corinthians
- * Núcleo da Aplicação (Leaflet, Camadas do QGIS, Proteção de Dados e Temas)
- * Tipografia Oficial: Inter (Neo-Grotesque / Helvetica)
- * ==========================================================================
- */
 
 (function() {
   'use strict';
 
   let map;
   let routeOriginMarker;
-  const loadedLayers = {}; // id -> { leafletLayer, data, count, config, themeId }
+  const loadedLayers = {};
   let currentSelectedFeatureProps = null;
-  let currentTheme = "dark"; // "dark" (Luz Noturna) ou "light" (Modo Normal)
+  let currentTheme = "dark";
   let maleMatchFeatures = null;
   let maleMatchPromise = null;
 
-  /* ==========================================================================
-     1. INICIALIZAÇÃO
-     ========================================================================== */
   async function init() {
        const requestedSubgroupId = obterSubgrupoShareIdSolicitado();
        const sharedSubgroup = requestedSubgroupId ? obterSubgrupoPorShareId(requestedSubgroupId) : null;
@@ -47,18 +37,16 @@
       return;
     }
 
-    // 1. Carregar tema preferido salvo (ou padrão dark)
     const savedTheme = localStorage.getItem('atlas1910_theme') || "dark";
     applyTheme(savedTheme, false);
 
-    // 2. Criar mapa Leaflet otimizado - desabilitando animações que causam descompasso
     map = L.map('map', {
       zoomControl: false,
       attributionControl: true,
       preferCanvas: true,
       renderer: L.canvas({ tolerance: 0 }),
-      zoomAnimation: false,      // Desabilita animação de zoom para sincronização perfeita
-      markerZoomAnimation: false, // Evita descompasso entre tiles e camadas
+      zoomAnimation: false,
+      markerZoomAnimation: false,
       fadeAnimation: false,
       zoomSnap: 0.0625,
       zoomDelta: 1,
@@ -87,17 +75,13 @@
       updateJenksLegend();
     });
 
-    // 3. Inicializar Mapas Base sincronizados com o tema atual
     BasemapManager.init(map, currentTheme);
     BasemapManager.setupMapNavigationControls(map);
 
-    // 4. Ativar Mecanismos de Proteção contra Download e Cópia
     setupProtection();
 
-    // 5. Configurar Ouvintes de Eventos da Interface (antes dos dados, para nada ficar travado)
     setupUIEvents();
 
-    // Shared links keep the initial request focused on the selected layer.
     const statsSection = document.getElementById('btn-numbers-open')?.closest('.sidebar-extra-section');
     if ((requestedShareId || sharedSubgroup) && statsSection) {
       statsSection.hidden = true;
@@ -107,22 +91,16 @@
 
     expandirPainelDePerguntas();
 
-    // 6. Montar a lista de temáticas e carregar as camadas iniciais do CATALOGO_TEMAS
     await loadAllCatalogLayers(requestedShareId, sharedSubgroup);
 
   }
 
-  /* ==========================================================================
-     2. MECANISMOS DE PROTEÇÃO (ANTI-DOWNLOAD)
-     ========================================================================== */
   function setupProtection() {
-    // Bloqueia clique com botão direito do mouse no mapa e em toda a página
     document.addEventListener('contextmenu', function(e) {
       e.preventDefault();
       return false;
     });
 
-    // Bloqueia atalhos comuns de download/inspeção: Ctrl+S (Salvar), Ctrl+U (Ver Código-Fonte)
     document.addEventListener('keydown', function(e) {
       if ((e.ctrlKey || e.metaKey) && (e.key === 's' || e.key === 'S' || e.key === 'u' || e.key === 'U')) {
         e.preventDefault();
@@ -130,18 +108,13 @@
       }
     });
 
-    // Evita arraste acidental de imagens/SVG
     document.addEventListener('dragstart', function(e) {
       e.preventDefault();
     });
   }
 
-  /* ==========================================================================
-     3. CARREGAMENTO DAS CAMADAS DO QGIS / GEOJSON
-     ========================================================================== */
-  // Camadas iniciais ainda em download: a lista já aparece ligada enquanto elas chegam.
   const pendingLayerIds = new Set();
-  const layerRequests = new Map(); // evita baixar a mesma camada duas vezes
+  const layerRequests = new Map();
 
   function isLayerOnMap(id) {
     return Boolean(loadedLayers[id] && map.hasLayer(loadedLayers[id].leafletLayer));
@@ -165,7 +138,6 @@
     return document.querySelector(`#theme-list input.layer-switch[data-layer-id="${id}"]`);
   }
 
-  // Cada camada entra no mapa assim que chega, se o usuário não a desligou antes.
   async function loadInitialLayer(tema, camada) {
     try {
       const layer = await requestCatalogLayer(tema, camada);
@@ -180,7 +152,6 @@
     }
   }
 
-  // Atualiza contador, filtro e números que o usuário já tenha aberto durante a carga.
   function refreshStadiumData() {
     if (activeComp !== 'todas') {
       applyStadiumFilters();
@@ -236,7 +207,6 @@
           : camada.ativa)
       .map(camada => ({ tema, camada })));
 
-    // Lista e botões ficam prontos antes de qualquer download.
     initialLayers.forEach(({ camada }) => pendingLayerIds.add(camada.id));
     renderThemesUI();
     await Promise.all(initialLayers.map(({ tema, camada }) => loadInitialLayer(tema, camada)));
@@ -279,7 +249,6 @@
     }
   }
 
-  // Deixa no mapa somente as camadas pedidas pela pergunta escolhida.
   let layerSelectionToken = 0;
   async function definirCamadas(layerIds) {
     const token = ++layerSelectionToken;
@@ -302,7 +271,6 @@
     document.dispatchEvent(new CustomEvent('atlas:ficha', { detail: { tipo, props } }));
   }
 
-  // Funções usadas pelo painel de perguntas (js/perguntas.js).
   function expandirPainelDePerguntas() {
     window.AtlasMapa = {
       map,
@@ -430,7 +398,6 @@
           });
         }
 
-        // Seleção de ícone com suporte a variantes claro/escuro
         let iconPath = (feature.properties && (feature.properties.icone || feature.properties.icon || feature.properties.imagem_marcador)) || layerConfig.icone;
         if (layerConfig.routeFeatures && feature.properties && feature.properties.tipo === 'estadio_destino') {
           iconPath = obterMiniaturaClube(feature.properties.clube).src || iconPath;
@@ -475,7 +442,6 @@
             opacity: opacity * 0.55
           });
         }
-        // Círculo preenchido padrão
         const circleStyle = obterEstiloManchaEstadio(currentTheme, opacity, layerConfig.cor || ATLAS_JENKS_COLOR, map.getZoom());
         return L.circleMarker(latlng, {
           radius,
@@ -607,42 +573,6 @@
     return features
       .map(feature => feature.properties || {})
       .filter(properties => estadioCorrespondeNomesFiltro(properties, matchNames));
-  }
-
-  function findHistoricalStadiumProperties(stadiumProps) {
-    const targetNames = nomesExpandidosEstadio(stadiumProps).map(normalizeMatchValue).filter(Boolean);
-    const aliases = new Set(targetNames);
-
-    Object.entries(STADIUM_ALIASES_JS).forEach(([key, values]) => {
-      const group = [key, ...values].map(normalizeMatchValue);
-      if (targetNames.some(name => group.some(alias =>
-        name === alias || (alias.length >= 8 && name.includes(alias))
-      ))) {
-        group.forEach(alias => aliases.add(alias));
-      }
-    });
-
-    const historyFeatures = Object.values(loadedLayers)
-      .filter(layer => layer.config.historico)
-      .flatMap(layer => layer.data.features);
-    const matchingFeature = historyFeatures.find(feature => {
-      const properties = feature.properties || {};
-      const historyNames = [
-        properties.ESTADIO,
-        properties['ESTÁDIO'],
-        properties.NOME_OFICIAL,
-        properties.Name
-      ].map(normalizeMatchValue).filter(Boolean);
-      return historyNames.some(name => aliases.has(name) || [...aliases].some(alias =>
-        alias === 'PARQUESAOJORGE' ? name === alias : name.includes(alias)
-      ));
-    });
-    if (!matchingFeature) return stadiumProps;
-    const historyProperties = { ...matchingFeature.properties };
-    if (/^https:\/\/www\.meutimao\.com\.br\/jogo\//.test(stadiumProps.FONTE_PRIMEIRA_PARTIDA || '')) {
-      historyProperties.FONTE_PRIMEIRA_PARTIDA = stadiumProps.FONTE_PRIMEIRA_PARTIDA;
-    }
-    return historyProperties;
   }
 
   function showStadiumHistory(stadiumProps) {
@@ -853,9 +783,6 @@
     }
   }
 
-  /* ==========================================================================
-     4. RENDERIZAÇÃO DA BARRA LATERAL (TEMAS & CAMADAS)
-     ========================================================================== */
   function sanitizeGroupName(name) {
     if (!name) return '';
     const trimmed = String(name).trim();
@@ -1231,9 +1158,6 @@
     if (checkbox) checkbox.checked = true;
   }
 
-  /* ==========================================================================
-     5. PAINEL INFORMATIVO E DADOS DO ESTÁDIO
-     ========================================================================== */
   function showFeatureAttributes(layerName, props) {
     const panel = document.getElementById('attr-panel');
     const titleEl = document.getElementById('attr-layer-name');
@@ -1252,7 +1176,6 @@
 
     renderAttributesList(currentSelectedFeatureProps, '');
     
-    // Abre a ficha e oculta o botão flutuante de reabertura
     panel.style.display = 'flex';
     avisarFicha('atributos', props);
   }
@@ -1261,7 +1184,6 @@
     const bodyEl = document.getElementById('attr-body');
     if (!bodyEl) return;
 
-    // Ignora colunas técnicas internas do QGIS/KML se existirem
     const ignoredKeys = new Set(['altitudeMo', 'tessellate', 'extrude', 'visibility', 'drawOrder', 'icon', 'fid', 'id', 'DESCRICAO_ORIGINAL']);
     
     const entries = Object.entries(props || {}).filter(([k]) => !ignoredKeys.has(k));
@@ -1349,9 +1271,6 @@
     return escapeHtml(str).replace(/\n/g, '<br>');
   }
 
-    /* ==========================================================================
-      6. ESTATÍSTICAS HISTÓRICAS DO TIMÃO & FILTROS
-      ========================================================================== */
   let activeComp = 'todas';
 
   function matchesActiveCompetition(properties) {
@@ -1528,9 +1447,6 @@
     return stadiumIdentities.size;
   }
 
-  /* ==========================================================================
-     7. GERENCIAMENTO DE TEMA
-     ========================================================================== */
   function updateThemedIcons(theme, layerIds = Object.keys(loadedLayers)) {
     layerIds
       .map(layerId => loadedLayers[layerId])
@@ -1604,14 +1520,11 @@
       mapToggleBtn.title = theme === 'dark' ? 'Ativar tema claro' : 'Ativar tema escuro';
     }
 
-    // Atualiza logotipo: dark usa PRETO-TRANSPARENTE.png, light usa BRANCO-TRANSPARENTE.png
     const logoImg = document.getElementById('site-logo');
     if (logoImg) {
       logoImg.src = theme === "dark" ? "assets/PRETO-TRANSPARENTE.png" : "assets/BRANCO-TRANSPARENTE.png";
     }
 
-    // Atualiza logo das Brabas de acordo com o modo visual:
-    // O tema controla as variantes visuais da identidade feminina.
     const brabasImg = document.getElementById('brabas-icon-img');
     if (brabasImg) {
       brabasImg.src = theme === "dark" ? "assets/brabas-dark.png" : "assets/brabas-light.png";
@@ -1621,7 +1534,6 @@
       floatingBrabasImg.src = theme === "dark" ? "assets/brabas-dark.png" : "assets/brabas-light.png";
     }
 
-    // Atualiza ícones com suporte a variantes claro/escuro (ex: campos mandante)
     updateThemedIcons(theme);
 
     if (syncBasemap && typeof BasemapManager !== 'undefined') {
@@ -1635,9 +1547,6 @@
     applyTheme(nextTheme, true);
   }
 
-  /* ==========================================================================
-     8. CONTROLES DA SIDEBAR (RECOLHER/EXPANDIR DESKTOP + DRAWER MOBILE)
-     ========================================================================== */
   function setupSidebarControls() {
     const sidebar        = document.getElementById('sidebar');
     const collapseBtn    = document.getElementById('btn-sidebar-collapse');
@@ -1646,7 +1555,6 @@
     const mobileCloseBtn = document.getElementById('btn-mobile-close');
     const backdrop       = document.getElementById('drawer-backdrop');
 
-    // Desktop - recolher painel de camadas
     if (collapseBtn) {
       collapseBtn.addEventListener('click', function() {
         sidebar.classList.add('collapsed');
@@ -1655,7 +1563,6 @@
       });
     }
 
-    // Desktop - expandir painel de camadas
     if (expandBtn) {
       expandBtn.addEventListener('click', function() {
         sidebar.classList.remove('collapsed');
@@ -1664,14 +1571,12 @@
       });
     }
 
-    // Mobile - abrir gaveta de camadas
     function openMobileDrawer() {
       sidebar.classList.remove('mobile-hidden');
       if (backdrop) backdrop.classList.add('active');
       setTimeout(() => { if (map) map.invalidateSize(); }, 300);
     }
 
-    // Mobile - fechar gaveta de camadas
     function closeMobileDrawer() {
       sidebar.classList.add('mobile-hidden');
       if (backdrop) backdrop.classList.remove('active');
@@ -1698,11 +1603,9 @@
       backdrop.addEventListener('click', closeMobileDrawer);
     }
 
-    // Sincronização ao redimensionar tela (desktop <-> mobile)
     window.addEventListener('resize', function() {
       const isMobile = window.innerWidth <= 820;
       if (!isMobile) {
-        // Só vale no celular: a gaveta volta fechada ao girar a tela.
         sidebar.classList.add('mobile-hidden');
         if (backdrop) backdrop.classList.remove('active');
       } else {
@@ -1712,9 +1615,6 @@
     });
   }
 
-  /* ==========================================================================
-     9. OUVINTES DE EVENTOS DA INTERFACE
-     ========================================================================== */
   function setupUIEvents() {
     const themeListEl = document.getElementById('theme-list');
 
@@ -1723,7 +1623,6 @@
       mapThemeToggleBtn.onclick = toggleTheme;
     }
 
-    // Controles de recolher/expandir sidebar e mobile drawer
     setupSidebarControls();
 
     const numbersOpenButton = document.getElementById('btn-numbers-open');
@@ -1738,7 +1637,6 @@
       });
     }
 
-    // Ligar / Desligar Camadas
     themeListEl.addEventListener('change', async function(e) {
       if (e.target.dataset.layerId) {
         const input = e.target;
@@ -1788,7 +1686,6 @@
           }
         }
 
-        // Atualiza badge de contagem
         let totalActive = 0;
         Object.values(loadedLayers).forEach(l => {
           if (map.hasLayer(l.leafletLayer)) totalActive++;
@@ -1800,7 +1697,6 @@
       }
     });
 
-    // Zoom para Camada
     themeListEl.addEventListener('click', async function(e) {
       const shareButton = e.target.closest('.share-btn');
       if (shareButton) {
@@ -1850,11 +1746,9 @@
       }
     });
 
-    // Painel informativo do estádio
     const attrPanel = document.getElementById('attr-panel');
     const attrCloseBtn = document.getElementById('attr-close-btn');
 
-    // Minimizar / Fechar ficha
     if (attrCloseBtn) {
       attrCloseBtn.onclick = () => {
         attrPanel.style.display = 'none';
@@ -1871,7 +1765,6 @@
       };
     }
 
-    // ═══ FILTROS ESPACIAIS & DE COMPETIÇÃO ═══
     const compSelect = document.getElementById('filter-comp');
     if (compSelect) {
       compSelect.onchange = function() {
@@ -1880,7 +1773,6 @@
       };
     }
 
-    // ═══ POP-UP MODAL: COLABORE COM O PROJETO ═══
     const colaboreToggleBtn = document.getElementById('btn-colabore-toggle');
     const colaborePanel     = document.getElementById('colabore-panel');
     const colaboreCloseBtn  = document.getElementById('colabore-close-btn');
@@ -1912,7 +1804,6 @@
         if (colaborePanel && colaborePanel.classList.contains('active')) {
           closeColaborePopup();
         } else {
-          // Ao abrir manualmente, registra para não incomodar no timer automático
           localStorage.setItem(COLABORE_SHOWN_KEY, 'true');
           openColaborePopup();
         }
@@ -1933,7 +1824,6 @@
       }
     });
 
-    // Aparece após 4 minutos do acesso à página, mesmo com o usuário totalmente parado, apenas uma vez
     if (!localStorage.getItem(COLABORE_SHOWN_KEY)) {
       const pageOpenedAt = Date.now();
       const popupDelayMs = 4 * 60 * 1000;
@@ -1946,10 +1836,8 @@
         }
       };
 
-      // Timer principal de 4 minutos
       setTimeout(triggerOnce, popupDelayMs);
 
-      // Verificação adicional para garantir execução mesmo com aba em segundo plano ou tela parada
       document.addEventListener('visibilitychange', () => {
         if (document.visibilityState === 'visible') {
           triggerOnce();
@@ -1968,7 +1856,6 @@
       .replace(/'/g, '&#039;');
   }
 
-  // Inicializa quando o DOM estiver carregado
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {

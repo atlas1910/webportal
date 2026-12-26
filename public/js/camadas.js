@@ -1,8 +1,3 @@
-/**
- * ==========================================================================
- * ATLAS1910 - CATÁLOGO DE TEMÁTICAS E CAMADAS
- * ==========================================================================
- */
 
 const ATLAS_GEOJSON_BOUNDS_CACHE = new WeakMap();
 let ATLAS_RENAMED_STADIUMS = [];
@@ -270,9 +265,6 @@ const ATLAS_BRASILEIRAO_2026_ROUTE_LAYERS = [
 ];
 
 const CATALOGO_TEMAS = [
-  /* ========================================================================
-     1. ESTÁDIOS
-     ======================================================================== */
   {
     id: "estadios",
     nome: "Estádios",
@@ -463,15 +455,11 @@ function resolverEscudoHistorico(properties, theme, fallback) {
   return fallback || null;
 }
 
-/* ==========================================================================
-   CATÁLOGO DE TEMÁTICAS E CAMADAS - AS BRABAS
-   Mesma lógica e uniformidade de recursos da Homepage
-   ========================================================================== */
 const CATALOGO_TEMAS_BRABAS = [
   {
     id: "estadios_brabas",
     nome: "Estádios",
-    cor: "#c084fc", // Roxo Brabas
+    cor: "#c084fc",
     camadas: [
       {
         id: "brabas_corinthians_localizacoes",
@@ -934,42 +922,6 @@ function agruparPontosCoincidentes(features) {
   return output;
 }
 
-function criarTooltipEstatisticas(properties) {
-  const container = document.createElement('div');
-  container.className = 'atlas-stat-tooltip';
-  let grouped = properties.ESTADIOS_AGRUPADOS;
-  if (typeof grouped === 'string') {
-    try {
-      grouped = JSON.parse(grouped);
-    } catch {
-      grouped = null;
-    }
-  }
-  if (!Array.isArray(grouped) || !grouped.length) grouped = [{
-    nome: properties.ESTADIO || properties['ESTÁDIO'] || properties.NOME_OFICIAL || 'Estádio',
-    jogos: Number(properties.TOTAL_JOGOS) || 0,
-    vitorias: Number(properties.VITORIAS ?? properties['VITÓRIAS']) || 0,
-    empates: Number(properties.EMPATES) || 0,
-    derrotas: Number(properties.DERROTAS) || 0
-  }];
-
-  grouped.forEach(stadium => {
-    const row = document.createElement('div');
-    const gameLabel = stadium.jogos === 1 ? 'jogo' : 'jogos';
-    row.textContent = `${stadium.nome}: ${stadium.jogos} ${gameLabel} (${stadium.vitorias}V ${stadium.empates}E ${stadium.derrotas}D)`;
-    container.appendChild(row);
-  });
-
-  if (grouped.length > 1) {
-    const total = document.createElement('strong');
-    const totalGames = grouped.reduce((sum, stadium) => sum + stadium.jogos, 0);
-    total.textContent = `Total no ponto: ${totalGames} ${totalGames === 1 ? 'jogo' : 'jogos'}`;
-    container.appendChild(total);
-  }
-
-  return container;
-}
-
 function posicionarPreviaEstatisticasMapa(map, layer, preview) {
   const mapElement = map.getContainer();
   const mapBounds = mapElement.getBoundingClientRect();
@@ -1235,62 +1187,6 @@ function chaveIdentidadeEstadio(stadium) {
 
 function obterNomeAntigoEstadio(properties) {
   return String(properties && properties.NOME_ANTIGO || regraEstadioRenomeado(properties)?.previous_name || '').trim();
-}
-
-function consolidarEstadiosRenomeados(features) {
-  const unchanged = [];
-  const renamed = new Map();
-
-  features.forEach(feature => {
-    const properties = feature.properties || {};
-    const group = regraEstadioRenomeado(properties);
-    if (!group) {
-      unchanged.push(feature);
-      return;
-    }
-
-    const key = normalizarNomeEstadio(group.current_name);
-    const names = obterNomesEstadio(properties).map(normalizarNomeEstadio);
-    const isCurrentName = names.some(name => nomesEstadioCorrespondem(name, key));
-    let entry = renamed.get(key);
-    if (!entry) {
-      entry = { feature, properties: { ...properties }, aliases: new Set(), isCurrentName };
-      renamed.set(key, entry);
-    } else {
-      Object.entries(properties).forEach(([property, value]) => {
-        if ((entry.properties[property] === null || entry.properties[property] === undefined || entry.properties[property] === '')
-          && value !== null && value !== undefined && value !== '') entry.properties[property] = value;
-      });
-      if (isCurrentName && !entry.isCurrentName) {
-        entry.feature = feature;
-        entry.isCurrentName = true;
-      }
-    }
-    names.forEach(name => {
-      if (name && name !== key) entry.aliases.add(name);
-    });
-  });
-
-  const renamedFeatures = [...renamed.values()].map(entry => {
-    const properties = { ...entry.properties };
-    const group = regraEstadioRenomeado([properties.NOME_ANTIGO, ...entry.aliases, properties['ESTÁDIO'], properties.ESTADIO]);
-    if (!group) return entry.feature;
-    for (const key of ['ESTÁDIO', 'ESTADIO', 'Name', 'NOME_OFICIAL']) {
-      if (key in properties) properties[key] = group.current_name;
-    }
-    properties['ESTÁDIO'] = group.current_name;
-    properties.NOME_ANTIGO = group.previous_name;
-    properties.FONTE_NOME_ANTIGO = (group.sources || [])[0] || properties.FONTE_NOME_ANTIGO || '';
-    properties.NOMES_ALTERNATIVOS = [...new Set([
-      ...(Array.isArray(properties.NOMES_ALTERNATIVOS) ? properties.NOMES_ALTERNATIVOS : []),
-      ...entry.aliases,
-      ...(group.aliases || []),
-      group.previous_name
-    ].filter(Boolean))];
-    return { ...entry.feature, properties };
-  });
-
-  return [...unchanged, ...renamedFeatures];
 }
 
 function expandirNomesEstadioFiltro(nomes, gruposAdicionais = []) {
@@ -1706,43 +1602,4 @@ function classeJenks(value, breaks) {
     if (value <= breaks[index]) return index - 1;
   }
   return Math.max(0, breaks.length - 2);
-}
-
-function desenharLegendaJenks(
-  container,
-  breaks,
-  color,
-  markerRadii = [6, 8, 10, 12, 14],
-  borderColor = "#09090b",
-  iconUrl = null,
-  zoom = 9
-) {
-  if (!container) return;
-  if (breaks.length < 2) {
-    container.hidden = true;
-    return;
-  }
-
-  const numberFormat = new Intl.NumberFormat("pt-BR");
-  const fillColor = corComOpacidade(color, 0.28);
-  const legendBorderColor = corComOpacidade(borderColor, 0.55);
-  const radiusScale = obterFatorEscalaJenks(zoom);
-  container.innerHTML = `
-    <div class="jenks-legend-title">Jogos por estádio</div>
-    <div class="jenks-legend-note">Círculos maiores representam mais jogos.</div>
-    <div class="jenks-legend-items">
-      ${breaks.slice(1).map((upper, index) => {
-        const lower = index === 0 ? breaks[0] : breaks[index] + 1;
-        const radius = (markerRadii[index] || markerRadii[markerRadii.length - 1]) * radiusScale;
-        const diameter = radius * 2;
-        const imageSize = iconUrl ? Math.min(22, diameter - 6) : 0;
-        return `
-          <div class="jenks-legend-item">
-            <span class="jenks-legend-circle${iconUrl ? " jenks-legend-circle-with-icon" : ""}" style="width:${diameter}px;height:${diameter}px;background:${fillColor};border-color:${legendBorderColor};--jenks-border-width:0.25px">${iconUrl ? `<img src="${encodeURI(iconUrl).replace(/"/g, "&quot;")}" alt="" style="width:${imageSize}px;height:${imageSize}px;object-fit:contain">` : ""}</span>
-            <span>${numberFormat.format(lower)}–${numberFormat.format(upper)} jogos</span>
-          </div>`;
-      }).join("")}
-    </div>
-  `;
-  container.hidden = false;
 }

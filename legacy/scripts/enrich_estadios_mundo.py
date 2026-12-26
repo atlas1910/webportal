@@ -1,9 +1,3 @@
-"""
-ATLAS1910 - Enriquecimento e Organização Estruturada da Base de Estádios do Corinthians
-Atualiza ESTADIOS_MUNDO.gpkg, estadios_mundo.geojson, estadios_mundo_internacionais.geojson
-e estadios_masculinos_estatisticas.geojson com atributos separados e padronizados.
-"""
-
 import json
 import re
 import html
@@ -39,7 +33,6 @@ def renamed_stadium_group(value):
             return group
     return None
 
-# Dicionário de Sinônimos e Mapeamento de Estádios para o acervo histórico
 ESTADIO_ALIASES = {
     normalize_name("Neo Quimica Arena"): [normalize_name("Arena Corinthians"), normalize_name("Neo Quimica Arena")],
     normalize_name("Pacaembu"): [normalize_name("Pacaembu"), normalize_name("Estadio do Pacaembu"), normalize_name("Paulo Machado de Carvalho")],
@@ -69,7 +62,6 @@ ESTADIO_ALIASES = {
     normalize_name("Pachuca"): [normalize_name("Estadio Hidalgo"), normalize_name("Revolucion Mexicana")]
 }
 
-# Dados históricos oficiais para estádios de registros remotos/varzeanos
 for _stadium_group in STADIUM_NAME_HISTORY:
     _verified_aliases = [
         normalize_name(name)
@@ -86,7 +78,6 @@ for _stadium_group in STADIUM_NAME_HISTORY:
             *_verified_aliases
         ]))
 
-# Dados históricos oficiais para estádios de registros remotos/varzeanos
 HISTORICO_COMPLEMENTAR = {
     normalize_name("Gymnasio de Jau"): {
         "partida": "XV de Jaú 0 x 2 Corinthians", "data": "1935-08-25", "ano": 1935,
@@ -165,7 +156,6 @@ HISTORICO_COMPLEMENTAR = {
     }
 }
 
-# Países internacionais conhecidos para classificação
 PAISES_INTERNACIONAIS = {
     "argentina": "Argentina",
     "uruguai": "Uruguai",
@@ -235,12 +225,10 @@ def load_venue_details():
     return {}
 
 def extract_match_from_description(description):
-    """Extrai informações da primeira partida a partir do texto original de forma tolerante."""
     raw = html.unescape(description or "")
     text = re.sub(r"<br\s*/?>", "\n", raw, flags=re.I)
     text = re.sub(r"<[^>]+>", "", text).strip()
     
-    # 1. Procura por data (DD/MM/AAAA)
     date_val = None
     ano_val = None
     dm = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", text)
@@ -284,13 +272,11 @@ def extract_match_from_description(description):
             adversario = away
             match_str = f"{home} {placar} {away}"
 
-    # Competição na mesma linha da data
     if date_val:
         comp_m = re.search(r"\d{1,2}/\d{1,2}/\d{4}\s*-\s*([^\n\r]+)", text)
         if comp_m:
             competicao = comp_m.group(1).strip()
 
-    # Link/fonte se houver
     url_m = re.search(r"https?://[^\s<>]+", text)
     url_fonte = url_m.group(0) if url_m else None
 
@@ -350,7 +336,6 @@ def enrich_all_stadiums(write_statistics=True):
         props = row.to_dict()
         geom = props.pop("geometry", None)
         
-        # Nome do estádio e oficial
         st_name = str(props.get("ESTADIO") or props.get("Name") or "").strip()
         st_clean = st_name.rstrip("*").strip()
         of_name = str(props.get("NOME_OFICIAL") or "").strip()
@@ -359,7 +344,6 @@ def enrich_all_stadiums(write_statistics=True):
             st_clean = renamed_group["current_name"]
         st_clean = canonical_stadium_alias(st_clean)
         if not of_name and "DESCRICAO_ORIGINAL" in props:
-            # Pega primeira linha que não seja vazia
             first_line = str(props["DESCRICAO_ORIGINAL"]).split("<br>")[0].split("\n")[0].strip()
             if first_line and not re.search(r"(?:Primeira partida|\d{1,2}/\d{1,2}/\d{4})", first_line, re.I):
                 of_name = re.sub(r"<[^>]+>", "", first_line).strip()
@@ -372,10 +356,8 @@ def enrich_all_stadiums(write_statistics=True):
         estado = None
         pais = "Brasil"
 
-        # Busca partidas correspondentes no Meu Timão
         matched_games = []
         
-        # 1. Busca por data exata extraída da descrição
         if parsed["date"] and parsed["date"] in matches_by_date:
             date_stadium_names = {
                 normalize_name(name)
@@ -393,7 +375,6 @@ def enrich_all_stadiums(write_statistics=True):
                 )
             ]
             
-        # 2. Busca por nome do estádio ou apelidos conhecidos
         if not matched_games:
             candidates = [normalize_name(st_clean), normalize_name(of_name)]
             expanded = list(candidates)
@@ -407,10 +388,8 @@ def enrich_all_stadiums(write_statistics=True):
                     matched_games = matches_by_stadium[c]
                     break
 
-        # Se encontrou partidas no banco de dados oficial do Meu Timão
         partidas_do_estadio = []
         if matched_games:
-            # Pega o nome do estádio usado no Meu Timão
             target_st = matched_games[0].get("ESTÁDIO") or matched_games[0].get("ESTADIO")
             target_norm = normalize_name(target_st)
             if target_norm in matches_by_stadium:
@@ -418,7 +397,6 @@ def enrich_all_stadiums(write_statistics=True):
             else:
                 partidas_do_estadio = sorted(matched_games, key=lambda x: str(x.get("DATA") or ""))
 
-        # Atributos de Primeira Partida
         primeira_partida_str = parsed["partida"]
         data_primeira = parsed["date"]
         ano_primeira = parsed["year"]
@@ -444,7 +422,6 @@ def enrich_all_stadiums(write_statistics=True):
 
             mando = "Mandante" if first_game.get("MANDANTE / VISITANTE (SCCP)") == "Sim" else "Visitante"
 
-        # Consulta dados históricos complementares se não encontrou data
         comp_key = normalize_name(st_clean)
         if not data_primeira and comp_key in HISTORICO_COMPLEMENTAR:
             h = HISTORICO_COMPLEMENTAR[comp_key]
@@ -458,7 +435,6 @@ def enrich_all_stadiums(write_statistics=True):
             estado = h.get("estado")
             pais = h.get("pais") or pais
 
-        # Estatísticas acumuladas
         total_jogos = len(partidas_do_estadio) if partidas_do_estadio else (1 if data_primeira else 0)
         vitorias = sum(1 for g in partidas_do_estadio if g.get("RESULTADO") == "VITÓRIA")
         empates = sum(1 for g in partidas_do_estadio if g.get("RESULTADO") == "EMPATE")
@@ -476,8 +452,6 @@ def enrich_all_stadiums(write_statistics=True):
         conhecidos = vitorias + empates + derrotas
         aproveitamento = round(((vitorias * 3 + empates) / (conhecidos * 3)) * 100, 1) if conhecidos > 0 else 0.0
 
-        # Localização (Cidade, Estado, País)
-        # Procura em venue_details ou primeira partida
         v_key = normalize_name(st_clean)
         v_info = venue_details.get(v_key, {})
         if not v_info and of_name:
@@ -493,20 +467,16 @@ def enrich_all_stadiums(write_statistics=True):
             estado = sample.get("ESTADO_FONTE")
             pais = sample.get("PAIS_FONTE") or pais
 
-        # Detecção de país internacional por texto e coordenadas
         combined_text = f"{st_clean} {of_name} {desc_raw}".lower()
         for k_pais, v_pais in PAISES_INTERNACIONAIS.items():
             if k_pais in combined_text:
                 pais = v_pais
                 break
 
-        # Coordenadas geográficas
         coords = [geom.x, geom.y] if geom else [None, None]
-        # Se coordenadas caírem fora da América do Sul e o país for Brasil, checar nomes
         lon, lat = coords[0], coords[1]
         if lon is not None and (lon > -30 or lon < -80 or lat > 10 or lat < -40):
             if pais == "Brasil":
-                # Verifica nomes especiais
                 if "yokohama" in combined_text or "tokyo" in combined_text or "nissan" in combined_text:
                     pais = "Japão"
                 elif "copenhague" in combined_text or "parken" in combined_text:
@@ -522,7 +492,6 @@ def enrich_all_stadiums(write_statistics=True):
                 elif "ullevi" in combined_text:
                     pais = "Suécia"
 
-        # Observações limpas
         obs_lines = []
         for line in parsed["text"].splitlines():
             line_str = line.strip()
@@ -535,7 +504,6 @@ def enrich_all_stadiums(write_statistics=True):
             obs_lines.append(line_str)
         observacoes = " | ".join(obs_lines) if obs_lines else None
 
-        # Monta registro com colunas limpas, padronizadas e sem caracteres corrompidos
         record = {
             "ESTADIO": st_clean,
             "NOME_OFICIAL": of_name or None,
@@ -572,7 +540,6 @@ def enrich_all_stadiums(write_statistics=True):
     for record in enriched_records:
         apply_venue_locality_correction(record)
 
-    # Calcular contagem por década de estreia
     decade_counts = {}
     for r in enriched_records:
         ano = r["ANO_PRIMEIRA_PARTIDA"]
@@ -587,7 +554,6 @@ def enrich_all_stadiums(write_statistics=True):
 
     enriched_gdf = gpd.GeoDataFrame(enriched_records, geometry="geometry", crs="EPSG:4326")
 
-    # Ordenação de colunas elegante e padronizada
     col_order = [
         "ESTADIO",
         "NOME_OFICIAL",
@@ -626,21 +592,17 @@ def enrich_all_stadiums(write_statistics=True):
         names = ", ".join(missing_geometry["ESTADIO"].astype(str).head(10))
         raise ValueError(f"{len(missing_geometry)} estádios sem geometria no GeoPackage original: {names}")
 
-    # 1. Salva ESTADIOS_MUNDO.gpkg
     print(f"Gravando {gpkg_path}...")
     enriched_gdf.to_file(gpkg_path, layer="ESTADIOS CORINTHIANS", driver="GPKG", mode="w")
 
-    # 2. Salva estadios_mundo.geojson
     print(f"Gravando {geojson_path}...")
     enriched_gdf.to_file(geojson_path, driver="GeoJSON")
 
-    # 3. Salva estadios_mundo_internacionais.geojson (fora do Brasil)
     internacionais_gdf = enriched_gdf[enriched_gdf["PAIS"] != "Brasil"].copy()
     intl_path = ESTADIOS_DIR / "estadios_mundo_internacionais.geojson"
     print(f"Gravando {intl_path} com {len(internacionais_gdf)} estádios internacionais...")
     internacionais_gdf.to_file(intl_path, driver="GeoJSON")
 
-    # 4. Preserva a camada agregada por todos os jogos quando a sincronização a gera.
     if write_statistics:
         stats_gdf = enriched_gdf.copy()
         stats_path = ESTADIOS_DIR / "estadios_masculinos_estatisticas.geojson"

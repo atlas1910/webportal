@@ -14,3 +14,5 @@ archive/
 MIGRAR NEXT JS/
 next-env.d.ts.tmp
 *.log
+next-env.d.ts
+*.tsbuildinfo

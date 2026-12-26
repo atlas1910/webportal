@@ -4,13 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <base href="/">
-  <title>ATLAS1910 - As Brabas (Futebol Feminino do Corinthians)</title>
-  <!-- Metadados e URL Oficial -->
+  <title>As Brabas: Corinthians feminino em mapa | ATLAS1910</title>
   <link rel="canonical" href="https://atlas1910.vercel.app/as-brabas/">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#0b0514">
-  <meta name="keywords" content="Corinthians feminino, As Brabas, futebol feminino, estádios, história, mapas, ATLAS1910">
-  <meta name="description" content="Acervo Histórico e Cartográfico do Futebol Feminino do Sport Club Corinthians Paulista. Mapeamento de estádios, jogos, placares e títulos.">
+  <meta name="description" content="Mapa interativo das Brabas, o futebol feminino do Corinthians: estádios, jogos, placares e a Libertadores feminina.">
   <meta property="og:title" content="ATLAS1910 - As Brabas (Corinthians Feminino)">
   <meta property="og:description" content="A história espacial das Brabas: títulos da Libertadores, Brasileirão, Paulistão e todos os estádios percorridos.">
   <meta property="og:url" content="https://atlas1910.vercel.app/as-brabas/">
@@ -43,24 +41,20 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="preload" href="data/estadio_name_history.json?v=20260928-renamed-stadiums-v1" as="fetch" crossorigin="anonymous">
 
-  <!-- Leaflet CSS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  
-  <!-- Host Grotesk para a interface; Geist e Special Gothic ficam reservadas à marca -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Host+Grotesk:wght@300;400;500;700;800&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="css/style.css?v=20261224-fast-start-v1">
+
+  <link rel="stylesheet" href="css/style.css?v=20261226">
 </head>
 <body data-section="brabas" data-theme="dark">
   <a class="skip-link" href="#map-container">Pular para o mapa interativo</a>
   <div id="app">
 
-    <!-- ═══ BARRA LATERAL DO ACERVO DAS BRABAS ═══ -->
     <aside id="sidebar" class="mobile-hidden">
 
-      <!-- Alça de arrastar para visual mobile -->
       <div class="drawer-handle-bar">
         <div class="drawer-handle"></div>
       </div>
@@ -70,8 +64,8 @@
           <div class="brand">
             <img id="site-logo" class="site-logo" src="assets/ATLAS%20BRABAS%202.png" alt="ATLAS1910">
             <div class="brand-text">
-              <h1 class="portal-title">ATLAS1910</h1>
-              <p class="portal-sub">Acervo Cartográfico do Corinthians</p>
+              <p class="portal-title">ATLAS1910</p>
+              <h1 class="portal-sub">As Brabas: Corinthians feminino em mapa</h1>
             </div>
           </div>
           <div class="header-tools">
@@ -87,7 +81,6 @@
           <a href="/acervo/" target="_top">O acervo</a>
         </nav>
 
-        <!-- Botão para o mapa masculino (mesma posição e ícone temático dinâmico) -->
         <div class="section-switch-container">
           <a href="/sccp-principal/" target="_top" id="btn-section-nav" class="btn-section-nav home-mode" title="Ir para o mapa do futebol masculino">
             <img id="brabas-icon-img" class="brabas-nav-img" src="assets/brabas-dark.png" alt="As Brabas">
@@ -103,7 +96,6 @@
         </p>
       </header>
 
-      <!-- BARRA DE DESTAQUE: OCULTAR PAINEL -->
       <div class="sidebar-collapse-container">
         <button id="btn-sidebar-collapse" class="btn-prominent-collapse" title="Ocultar painel para expandir o mapa">
           <span class="collapse-icon">◀</span>
@@ -111,20 +103,16 @@
         </button>
       </div>
 
-      <!-- Conteúdo rolável da barra lateral -->
       <div class="sidebar-scrollable">
-        <!-- Seção: Camadas e Temáticas das Brabas (Uniformidade com a Homepage) -->
         <section class="section">
           <div class="section-header">
             <span class="section-title">GRUPOS E CAMADAS</span>
             <span class="badge-count" id="active-layer-count">1 ativa</span>
           </div>
           <div id="theme-list" class="theme-list">
-            <!-- Temas e camadas injetados via brabas.js -->
           </div>
         </section>
 
-        <!-- Seções complementares começam recolhidas para manter o foco nas camadas. -->
         <section class="sidebar-extra-section">
           <button id="btn-numbers-open" class="sidebar-extra-action numbers-trigger" type="button" aria-haspopup="dialog" aria-controls="numbers-dialog" title="Abrir Números">
             <span>Números</span>
@@ -140,7 +128,6 @@
               </form>
             </div>
             <div class="stats-grid" id="brabas-stats-grid">
-              <!-- Estatísticas injetadas dinamicamente via brabas.js -->
             </div>
           </dialog>
         </section>
@@ -151,7 +138,6 @@
           </button>
         </section>
 
-        <!-- Rodapé -->
         <footer class="app-footer">
           <div><strong>ATLAS1910 - AS BRABAS</strong> · Base oficial <a href="https://x.com/daniel_keppler" target="_blank" rel="noopener noreferrer" class="footer-link">Daniel Keppler</a></div>
           <nav class="atlas-social-links" aria-label="Redes sociais do ATLAS1910">
@@ -169,10 +155,8 @@
       </div>
     </aside>
 
-    <!-- Fundo escurecido para fechamento no mobile ao tocar fora -->
     <div id="drawer-backdrop" class="drawer-backdrop"></div>
 
-    <!-- ═══ ÁREA PRINCIPAL DO MAPA ═══ -->
     <main id="map-container">
       <div id="map" role="application" aria-label="Mapa interativo da história espacial das Brabas"></div>
       <div class="map-bottom-left-controls">
@@ -213,16 +197,13 @@
         <div id="map-scale-slot" class="map-scale-slot" aria-label="Escala do mapa"></div>
       </div>
 
-      <!-- Botão para expandir a sidebar quando recolhida (desktop) -->
       <button id="btn-sidebar-expand" class="btn-sidebar-expand" title="Mostrar painel das Brabas">
         <span class="expand-icon">▶</span>
         <span class="expand-label">MOSTRAR PAINEL DAS BRABAS</span>
       </button>
 
-      <!-- ═══ MAPAS BASE FLUTUANTES (Canto Superior Direito) ═══ -->
       <div class="map-top-controls">
         <nav id="basemap-bar" class="basemap-floating-bar" role="toolbar" aria-label="Alternar Mapa de Fundo">
-          <!-- Gerado via basemaps.js -->
         </nav>
         <div class="map-navigation-row">
           <div class="map-zoom-control" role="group" aria-label="Controles de zoom do mapa">
@@ -264,7 +245,6 @@
         </button>
       </div>
 
-      <!-- Painel informativo do estádio das Brabas -->
       <div id="attr-panel" class="attr-panel" style="display: none;">
         <div class="attr-header">
           <div class="attr-title-box">
@@ -280,10 +260,8 @@
         </div>
       </div>
 
-      <!-- Backdrop escurecido do Pop-up "Colabore com o Projeto" -->
       <div id="colabore-backdrop" class="colabore-backdrop" style="display: none;"></div>
 
-      <!-- Pop-up Modal "Colabore com o Projeto" -->
       <div id="colabore-panel" class="colabore-panel" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="colabore-dialog-title">
         <div class="colabore-header">
           <div class="colabore-title-box">
@@ -305,13 +283,11 @@
     </main>
   </div>
 
-  <!-- Leaflet JS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.12.1/proj4.min.js"></script>
 
-  <!-- Módulos da Aplicação -->
-  <script src="js/basemaps.js?v=20260929-map-legend-disclosure-v1"></script>
-  <script src="js/camadas.js?v=20261224-perguntas-v1"></script>
-  <script src="js/brabas.js?v=20261224-fast-start-v1"></script>
+  <script src="js/basemaps.js?v=20261226"></script>
+  <script src="js/camadas.js?v=20261226"></script>
+  <script src="js/brabas.js?v=20261226"></script>
 </body>
 </html>

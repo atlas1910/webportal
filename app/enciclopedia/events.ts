@@ -17,7 +17,6 @@ export type Conferencia = {
   pendente: boolean;
 };
 
-// Mostrados nas páginas e na busca. O endereço segue o título completo, para não mudar.
 const titulosCurtos: Record<string, string | undefined> = titulosCurtosData;
 
 export function tituloCurto(event: { id: string; title: string }) {

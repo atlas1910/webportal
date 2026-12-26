@@ -1,7 +1,6 @@
 export const ANTES = "antes";
 export const SEM_DATA = "sem-data";
 
-// Mesmos códigos usados pelo mapa em public/js/perguntas.js.
 export const LUGARES = {
   pg: "Ponte Grande",
   psj: "Parque São Jorge",

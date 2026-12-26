@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://atlas1910.vercel.app/sitemap.xml

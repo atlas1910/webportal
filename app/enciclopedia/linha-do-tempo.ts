@@ -8,7 +8,6 @@ import {
   type LugarId
 } from "./linha-do-tempo-tipos";
 
-// A ordem importa: o primeiro lugar citado no título (ou, sem ele, no resumo) vale.
 const PADROES: [LugarId, RegExp][] = [
   ["pg", /Ponte Grande/],
   ["psj", /Parque São Jorge|Fazendinha|Alfredo Sch/],
@@ -34,7 +33,6 @@ function categoriaDe(occurrence: OccurrenceRecord): Categoria {
   const titulo = (occurrence.tituloCompleto ?? occurrence.title).toLocaleLowerCase(
     "pt-BR"
   );
-  // Vice-campeonato é acontecimento, não título conquistado.
   if (/t[íi]tulo/.test(tipo) && !/vice|segundo lugar/.test(titulo)) return "Títulos";
   if (/jogador|trajet|personag|recorde/.test(tipo)) return "Jogadores";
   return "Eventos";
@@ -93,7 +91,6 @@ function ordem(occurrence: OccurrenceRecord) {
   const ano = anoDe(occurrence.date);
   if (ano === null) return "9999";
   const exata = /^\d{4}-\d{2}(-\d{2})?$/.test(occurrence.date ?? "");
-  // Registros só com o ano ficam depois dos que têm dia ou mês.
   return exata ? String(occurrence.date) : `${ano}-99`;
 }
 

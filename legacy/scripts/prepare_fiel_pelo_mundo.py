@@ -1,5 +1,3 @@
-"""Convert the user-provided Fiel Pelo Mundo KMZ into a compact GeoJSON."""
-
 from __future__ import annotations
 
 import argparse
@@ -151,7 +149,7 @@ def copy_icons(source_directory: Path, output_directory: Path) -> int:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Converte o KMZ Fiel Pelo Mundo em GeoJSON.")
     parser.add_argument("kmz", type=Path, help="Source KMZ file")
     parser.add_argument("geojson", type=Path, help="Output GeoJSON file")
     parser.add_argument(

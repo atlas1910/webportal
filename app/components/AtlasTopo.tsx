@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-// Mesma barra do Atlas em Mapa (public/mapa/sccp-principal.html).
 export function AtlasTopo({
   inicio = false,
   secao = "tempo"

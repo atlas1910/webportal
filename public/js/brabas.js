@@ -1,17 +1,10 @@
-/**
- * ==========================================================================
- * ATLAS1910 - AS BRABAS (Futebol Feminino do Corinthians)
- * Módulo Especializado de Mapeamento, Estatísticas e Painel Histórico
- * Mesmos recursos, controles e lógica da Homepage
- * ==========================================================================
- */
 
 (function() {
   'use strict';
 
   let map;
   let currentTheme = "dark";
-  const loadedLayers = {}; // id -> { leafletLayer, data, count, config, themeId }
+  const loadedLayers = {};
   let rawJogos = [];
   let rawEstadios = [];
   let brabasLayerStatistics = [];
@@ -19,10 +12,6 @@
   let brabasDataPromise = null;
   let activeCompeticao = "todas";
 
-  /* ==========================================================================
-     UTILITÁRIO DE NORMALIZAÇÃO DE NOMES DE ESTÁDIO
-     Garante 100% de correspondência entre jogos internacionais e estádios
-     ========================================================================== */
   function normalizeStadiumName(str) {
     if (!str) return '';
     return String(str)
@@ -100,9 +89,6 @@
     return [...uniqueMatches.values()];
   }
 
-  /* ==========================================================================
-     1. INICIALIZAÇÃO
-     ========================================================================== */
   async function init() {
        const requestedSubgroupId = obterSubgrupoShareIdSolicitado();
        const sharedSubgroup = requestedSubgroupId ? obterSubgrupoPorShareId(requestedSubgroupId) : null;
@@ -132,14 +118,13 @@
     const savedTheme = localStorage.getItem('atlas1910_brabas_theme') || "dark";
     applyTheme(savedTheme, false);
 
-    // Mapa otimizado - desabilitando animações que causam descompasso entre tiles e camadas
     map = L.map('map', {
       zoomControl: false,
       attributionControl: true,
       preferCanvas: true,
       renderer: L.canvas({ tolerance: 0 }),
-      zoomAnimation: false,      // Desabilita animação de zoom para sincronização perfeita
-      markerZoomAnimation: false, // Evita descompasso entre tiles e camadas
+      zoomAnimation: false,
+      markerZoomAnimation: false,
       fadeAnimation: false,
       zoomSnap: 0.0625,
       zoomDelta: 1,
@@ -159,7 +144,7 @@
     BasemapManager.setupMapNavigationControls(map);
 
     setupProtection();
-    setupEvents(); // antes dos dados, para nenhum botão ficar travado
+    setupEvents();
     await loadAllCatalogLayers(requestedShareId, sharedSubgroup);
     if (brabasLayerStatistics.length) {
       renderBrabasStats();
@@ -182,9 +167,6 @@
     });
   }
 
-  /* ==========================================================================
-     2. CARREGAMENTO DOS DADOS (GEOJSON)
-     ========================================================================== */
   function loadBrabasData() {
     if (!brabasDataPromise) {
       brabasDataPromise = (async () => {
@@ -274,12 +256,8 @@
       });
   }
 
-  /* ==========================================================================
-     3. CARREGAMENTO DAS CAMADAS DO CATÁLOGO DAS BRABAS
-     ========================================================================== */
-  // Camadas iniciais ainda em download: a lista já aparece ligada enquanto elas chegam.
   const pendingLayerIds = new Set();
-  const layerRequests = new Map(); // evita baixar a mesma camada duas vezes
+  const layerRequests = new Map();
 
   function isLayerOnMap(id) {
     return Boolean(loadedLayers[id] && map.hasLayer(loadedLayers[id].leafletLayer));
@@ -303,7 +281,6 @@
     return document.querySelector(`#theme-list input.layer-switch[data-layer-id="${id}"]`);
   }
 
-  // Cada camada entra no mapa assim que chega, se o usuário não a desligou antes.
   async function loadInitialLayer(tema, camada) {
     try {
       const layer = await requestCatalogLayer(tema, camada);
@@ -365,7 +342,6 @@
             : camada.ativa)
         .map(camada => ({ tema, camada }))
     );
-    // Lista e botões ficam prontos antes de qualquer download.
     activeLayers.forEach(({ camada }) => pendingLayerIds.add(camada.id));
     renderThemesUI();
     await Promise.all(activeLayers.map(({ tema, camada }) => loadInitialLayer(tema, camada)));
@@ -525,7 +501,6 @@
           });
         }
 
-        // Se a camada possui ícone customizado com suporte a variante dark/light
         if (!isStatisticsLayer && layerConfig.iconeDark && layerConfig.iconeLight) {
           const iconUrl = currentTheme === 'light' ? layerConfig.iconeLight : layerConfig.iconeDark;
           const size = layerConfig.tamanhoIcone || [20, 20];
@@ -541,7 +516,6 @@
           });
         }
 
-        // Se a camada possui ícone customizado simples (sem variante de tema)
         if (!isStatisticsLayer && layerConfig.icone) {
           const size = layerConfig.tamanhoIcone || [20, 20];
           return L.marker(latlng, {
@@ -558,12 +532,10 @@
 
         const estNome = (p['ESTÁDIO'] || p['EST\ufffdDIO'] || '').trim().toUpperCase();
         
-        // Se for a camada de estatísticas dinâmicas, calcula raio proporcional
         const radius = isStatisticsLayer
           ? obterRaioJenks(p.TOTAL_JOGOS || p['TOTAL_JOGOS'], layerConfig, map.getZoom())
           : 5;
 
-        // Destaque para palcos históricos
         const isPrincipal = estNome.includes("FAZENDINHA") || estNome.includes("NEO QUÍMICA");
         const fillColor = isStatisticsLayer
           ? (layerConfig.cor || ATLAS_JENKS_COLOR)
@@ -652,9 +624,6 @@
     });
   }
 
-  /* ==========================================================================
-     4. RENDERIZAÇÃO DA BARRA LATERAL (TEMAS & CAMADAS - MESMA LÓGICA DA HOME)
-     ========================================================================== */
   function sanitizeGroupName(name) {
     if (!name) return '';
     const trimmed = String(name).trim();
@@ -918,7 +887,6 @@
     }
     updateJenksLegend();
 
-    // Ouvintes de checkbox, zoom e opacidade
     container.querySelectorAll('input.layer-switch[data-layer-id]').forEach(chk => {
       chk.onchange = async function() {
         const layerId = this.dataset.layerId;
@@ -1104,13 +1072,8 @@
     if (checkbox) checkbox.checked = true;
   }
 
-  /* ==========================================================================
-     5. FILTROS INTERATIVOS & SINCRONIZAÇÃO
-     ========================================================================== */
   function applyFiltersToActiveLayers() {
-    // Filtrar jogos de acordo com os filtros selecionados
     const filteredJogos = rawJogos.filter(j => {
-      // 1. Filtro Competição
       if (activeCompeticao !== "todas"
         && getBrabasCompetitionCategory(j) !== activeCompeticao) return false;
 
@@ -1205,9 +1168,6 @@
     }
   }
 
-  /* ==========================================================================
-     6. ESTATÍSTICAS HISTÓRICAS DAS BRABAS
-     ========================================================================== */
   function getBrabasMappedStadiumCount() {
     const identities = new Set();
     rawEstadios.forEach(feature => {
@@ -1225,7 +1185,7 @@
       return;
     }
     const totals = resumirEstatisticasEstadios(brabasLayerStatistics);
-    const titulos = 19; // 5 Libertadores, 6 Brasileiros, 4 Paulistas, 3 Supercopas, 1 Copa BR
+    const titulos = 19;
 
     const aproveitamento = totals.jogos > 0
       ? Math.round(((totals.vitorias * 3 + totals.empates) / (totals.jogos * 3)) * 100)
@@ -1334,9 +1294,6 @@
     panel.style.display = 'flex';
   }
 
-  /* ==========================================================================
-     7. PAINEL DE HISTÓRIA E ESTATÍSTICAS DE ESTÁDIO DAS BRABAS
-     ========================================================================== */
   function showEstadioDetails(estProps, jogos) {
     const attrPanel = document.getElementById('attr-panel');
     const attrBody = document.getElementById('attr-body');
@@ -1414,9 +1371,6 @@
     attrPanel.style.display = 'flex';
   }
 
-  /* ==========================================================================
-     8. EVENTOS DA INTERFACE
-     ========================================================================== */
   function applyTheme(theme, syncBasemap = true) {
     currentTheme = theme === 'light' ? 'light' : 'dark';
     document.body.dataset.theme = currentTheme;
@@ -1504,7 +1458,6 @@
   }
 
   function setupEvents() {
-    // Filtro Competição
     const compSelect = document.getElementById('filter-comp');
     if (compSelect) {
       compSelect.onchange = async (e) => {
@@ -1538,7 +1491,6 @@
       });
     }
 
-    // Painel informativo do estádio
     const attrPanel = document.getElementById('attr-panel');
     const attrCloseBtn = document.getElementById('attr-close-btn');
 
@@ -1548,7 +1500,6 @@
       };
     }
 
-    // Colabore com o Projeto
     setupColaboreModal();
     setupSidebarControls();
   }
@@ -1585,7 +1536,6 @@
         if (colaborePanel && colaborePanel.classList.contains('active')) {
           closeColaborePopup();
         } else {
-          // Ao abrir manualmente, registra para não incomodar no timer automático
           localStorage.setItem(COLABORE_SHOWN_KEY, 'true');
           openColaborePopup();
         }
@@ -1606,7 +1556,6 @@
       }
     });
 
-    // Aparece após 4 minutos do acesso à página, mesmo com o usuário totalmente parado, apenas uma vez
     if (!localStorage.getItem(COLABORE_SHOWN_KEY)) {
       const pageOpenedAt = Date.now();
       const popupDelayMs = 4 * 60 * 1000;
@@ -1619,10 +1568,8 @@
         }
       };
 
-      // Timer principal de 4 minutos
       setTimeout(triggerOnce, popupDelayMs);
 
-      // Verificação adicional para garantir execução mesmo com aba em segundo plano ou tela parada
       document.addEventListener('visibilitychange', () => {
         if (document.visibilityState === 'visible') {
           triggerOnce();

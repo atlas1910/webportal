@@ -1,5 +1,3 @@
-"""Repair Corinthians Independência fixtures that were geocoded to Tunja."""
-
 from collections import Counter
 from pathlib import Path
 

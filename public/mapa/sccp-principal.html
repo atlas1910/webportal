@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <base href="/">
   <title>ATLAS1910 - Acervo Cartográfico do Corinthians</title>
-  <!-- Metadados e URL Oficial -->
   <link rel="canonical" href="https://atlas1910.vercel.app/sccp-principal/">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#09090b">
-  <meta name="keywords" content="Corinthians, cartografia, estádios, história do futebol, mapas, ATLAS1910">
   <meta name="description" content="Acervo Cartográfico do Sport Club Corinthians Paulista. Mapeamento histórico de estádios, sedes, subsedes de torcidas e mobilidade urbana em São Paulo.">
   <meta property="og:title" content="ATLAS1910 - Acervo Cartográfico do Corinthians">
   <meta property="og:description" content="Mapeamento histórico de estádios, sedes, subsedes de torcidas e mobilidade urbana em São Paulo.">
@@ -35,16 +33,14 @@
   </script>
   <link rel="icon" type="image/png" href="assets/favicon.png">
 
-  <!-- Leaflet CSS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  
-  <!-- Host Grotesk para a interface; Geist e Special Gothic ficam reservadas à marca -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Host+Grotesk:wght@300;400;500;700;800&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="css/style.css?v=20261224-fast-start-v1">
-  <link rel="stylesheet" href="css/perguntas.css?v=20261224-perguntas-v1">
+
+  <link rel="stylesheet" href="css/style.css?v=20261226">
+  <link rel="stylesheet" href="css/perguntas.css?v=20261226">
 </head>
 <body data-theme="dark">
   <a class="skip-link" href="#map-container">Pular para o mapa interativo</a>
@@ -63,10 +59,8 @@
   </header>
   <div id="app">
 
-    <!-- ═══ BARRA LATERAL DO ACERVO ═══ -->
     <aside id="sidebar" class="mobile-hidden collapsed" aria-label="Opções avançadas">
 
-      <!-- Alça de arrastar para visual mobile -->
       <div class="drawer-handle-bar">
         <div class="drawer-handle"></div>
       </div>
@@ -75,7 +69,6 @@
         <div class="logo-row">
           <h2 class="avancado-titulo">Avançado</h2>
           <div class="header-tools">
-            <!-- Botão para fechar o painel gaveta no mobile -->
             <button id="btn-mobile-close" class="icon-btn btn-close-mobile" title="Fechar painel">
               X
             </button>
@@ -83,7 +76,6 @@
         </div>
       </header>
 
-      <!-- BARRA DE DESTAQUE: OCULTAR PAINEL (Contraste Invertido) -->
       <div class="sidebar-collapse-container">
         <button id="btn-sidebar-collapse" class="btn-prominent-collapse" title="Fechar opções avançadas">
           <span class="collapse-icon">×</span>
@@ -91,12 +83,10 @@
         </button>
       </div>
 
-      <!-- Conteúdo rolável da barra lateral -->
       <div class="sidebar-scrollable">
         <section class="section avancado-fundo">
           <div class="section-header"><span class="section-title">Fundo do mapa</span></div>
         <nav id="basemap-bar" class="basemap-floating-bar" role="toolbar" aria-label="Alternar Mapa de Fundo">
-          <!-- Botões dos Basemaps gerados via js/basemaps.js -->
         </nav>
       <div class="map-left-controls">
         <button id="btn-equal-earth" class="projection-toggle" type="button" aria-pressed="false" title="Reprojetar o mapa para WGS 84 / Equal Earth (EPSG:8857)">
@@ -109,18 +99,15 @@
         </button>
       </div>
         </section>
-        <!-- Seção: Camadas e Temáticas -->
         <section class="section">
           <div class="section-header">
             <span class="section-title">Camadas</span>
             <span class="badge-count" id="active-layer-count">1 ativa</span>
           </div>
           <div id="theme-list" class="theme-list">
-            <!-- Temas e camadas injetados via js/camadas.js -->
           </div>
         </section>
 
-        <!-- Seções complementares começam recolhidas para manter o foco nas camadas. -->
         <section class="sidebar-extra-section">
           <button id="btn-numbers-open" class="sidebar-extra-action numbers-trigger" type="button" aria-haspopup="dialog" aria-controls="numbers-dialog" title="Abrir Números">
             <span>Números</span>
@@ -136,7 +123,6 @@
               </form>
             </div>
             <div class="stats-grid" id="stats-grid">
-              <!-- Estatísticas geradas dinamicamente via js/app.js -->
             </div>
           </dialog>
         </section>
@@ -147,7 +133,6 @@
           </button>
         </section>
 
-        <!-- Rodapé -->
         <footer class="app-footer">
           <div><strong>ATLAS1910</strong> · Todos os direitos reservados</div>
           <nav class="atlas-social-links" aria-label="Redes sociais do ATLAS1910">
@@ -165,7 +150,6 @@
       </div>
     </aside>
 
-    <!-- ═══ PAINEL DE PERGUNTAS ═══ -->
     <section id="painel" class="painel" aria-label="Explorar o mapa">
       <h1 class="painel-titulo">Atlas em Mapa</h1>
       <div class="painel-busca">
@@ -201,10 +185,8 @@
       </div>
     </section>
 
-    <!-- Fundo escurecido para fechamento no mobile ao tocar fora -->
     <div id="drawer-backdrop" class="drawer-backdrop"></div>
 
-    <!-- ═══ ÁREA PRINCIPAL DO MAPA ═══ -->
     <main id="map-container">
       <div id="map" role="application" aria-label="Mapa interativo do acervo cartográfico do Corinthians"></div>
       <div class="map-bottom-left-controls">
@@ -221,8 +203,6 @@
         <div id="map-scale-slot" class="map-scale-slot" aria-label="Escala do mapa"></div>
       </div>
 
-
-      <!-- ═══ MAPAS BASE FLUTUANTES (Canto Superior Direito - Horizontal) ═══ -->
       <div class="map-top-controls">
         <div class="map-navigation-row">
           <div class="map-zoom-control" role="group" aria-label="Controles de zoom do mapa">
@@ -241,13 +221,10 @@
         </div>
       </div>
 
-
       <noscript><p class="map-noscript">Este mapa interativo requer JavaScript. A navegação pelo acervo e pelas camadas está disponível com JavaScript ativado.</p></noscript>
-
 
       <button id="painel-ver-lista" class="painel-botao painel-ver-lista" type="button">Ver lista</button>
 
-      <!-- Painel informativo do estádio -->
       <div id="attr-panel" class="attr-panel" style="display: none;">
         <div class="attr-header">
           <div class="attr-title-box">
@@ -270,10 +247,8 @@
         </div>
       </div>
 
-      <!-- Backdrop escurecido do Pop-up "Colabore com o Projeto" -->
       <div id="colabore-backdrop" class="colabore-backdrop" style="display: none;"></div>
 
-      <!-- Pop-up Modal "Colabore com o Projeto" -->
       <div id="colabore-panel" class="colabore-panel" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="colabore-dialog-title">
         <div class="colabore-header">
           <div class="colabore-title-box">
@@ -295,14 +270,12 @@
     </main>
   </div>
 
-  <!-- Leaflet JS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.12.1/proj4.min.js"></script>
 
-  <!-- Módulos da Aplicação -->
-  <script src="js/basemaps.js?v=20260929-map-legend-disclosure-v1"></script>
-  <script src="js/camadas.js?v=20261224-perguntas-v1"></script>
-  <script src="js/perguntas.js?v=20261225-estadios-v1"></script>
-  <script src="js/app.js?v=20261224-perguntas-v1"></script>
+  <script src="js/basemaps.js?v=20261226"></script>
+  <script src="js/camadas.js?v=20261226"></script>
+  <script src="js/perguntas.js?v=20261226"></script>
+  <script src="js/app.js?v=20261226"></script>
 </body>
 </html>

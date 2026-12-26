@@ -1,8 +1,3 @@
-/**
- * ATLAS1910 - Atlas em Mapa
- * Painel "Pergunta primeiro": liga cada pergunta às camadas do mapa, monta a
- * lista de locais e completa a ficha com partidas e histórias.
- */
 (function() {
   'use strict';
 
@@ -14,7 +9,6 @@
     { id: 'viagens', texto: 'Quanto o time viaja em 2026?', curto: 'Viagens de 2026', camadas: ROTAS, itens: itensViagens, unidade: ['viagem', 'viagens'] },
     { id: 'fiel', texto: 'Onde a Fiel está no mundo?', curto: 'Fiel no mundo', camadas: ['fiel_pelo_mundo'], itens: itensFiel, unidade: ['núcleo', 'núcleos'] }
   ];
-  // Mesmos códigos usados pela Linha do Tempo em /enciclopedia/?lugar=
   const LUGARES = [
     { id: 'pg', nomes: ['PONTEGRANDE'] },
     { id: 'psj', nomes: ['PARQUESAOJORGE', 'FAZENDINHA', 'ALFREDOSCHURIG'] },
@@ -23,7 +17,6 @@
     { id: 'mar', nomes: ['MARACANA'] },
     { id: 'mor', nomes: ['MORUMBI'] }
   ];
-  // Países com jogos que ainda não têm contorno no arquivo de fronteiras.
   const SIGLAS = { BRA: 'BR', JPN: 'JP', FRA: 'FR', BEL: 'BE', NLD: 'NL', CHE: 'CH', GRC: 'GR', TTO: 'TT' };
   const HOMONIMOS = /PRUDENTE|PEQUENO/;
 
@@ -50,7 +43,6 @@
   function cidadeEstado(p) {
     const [cidade, estado] = [p.CIDADE, p.ESTADO].map(valor => {
       const texto = String(valor || '').trim();
-      // Alguns registros vêm todos em maiúsculas; siglas de estado ficam como estão.
       return texto.length > 3 && texto === texto.toUpperCase()
         ? texto.toLowerCase().replace(/(^|\s)(?!d[aeo]s?\s)\S/g, letra => letra.toUpperCase())
         : texto;
@@ -98,7 +90,6 @@
     return `${latlng.lat.toFixed(5)},${latlng.lng.toFixed(5)}`;
   }
 
-  // ESTADIOS_CORINTHIANS_HISTORICOS já está da casa mais antiga para a atual.
   function epoca(item) {
     const nome = normalizarNomeEstadio(item.nome);
     return ESTADIOS_CORINTHIANS_HISTORICOS.findIndex(nomes => nomes.some(alias => nome.includes(normalizarNomeEstadio(alias))));
@@ -122,7 +113,6 @@
     const nomes = new Intl.DisplayNames(['pt-BR'], { type: 'region' });
     const paises = new Map();
     partidas.forEach(f => {
-      // Parte das partidas não tem código de país, só o nome.
       const codigo = f.properties.PAIS_ISO3;
       const nome = codigos.has(codigo) ? nomes.of(codigos.get(codigo)) : f.properties.PAIS_FONTE;
       if (!nome || nome === 'Brasil') return;
@@ -173,7 +163,6 @@
     })).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
   }
 
-  /* ---------- Fichas próprias (país, viagem e núcleo da Fiel) ---------- */
   function no(tag, classe, texto) {
     const node = document.createElement(tag);
     if (classe) node.className = classe;
@@ -237,7 +226,6 @@
     document.body.classList.add('ficha-aberta');
   }
 
-  /* ---------- Ficha do estádio: resumo, partidas e histórias ---------- */
   function aoAbrirFicha(event) {
     const { tipo, props } = event.detail;
     const painel = el('attr-panel');
@@ -260,7 +248,6 @@
     if (total) {
       link.href = `/enciclopedia/?lugar=${lugar.id}`;
       link.textContent = `Histórias daqui (${total})`;
-      // Guarda o estádio no endereço para o botão voltar reabrir a mesma ficha.
       link.onclick = () => window.parent.history.replaceState(window.parent.history.state, '', `/sccp-principal/?local=${lugar.id}`);
     }
     const item = itens.find(i => i.chave === props) || itens.find(i => i.nome === nomeEstadio(props));
@@ -275,7 +262,6 @@
     el('ficha-partidas').textContent = aberto ? 'Fechar partidas' : 'Ver partidas';
   }
 
-  // Anel branco no ponto escolhido, sempre fora da área coberta pela ficha.
   function marcar(item, ponto) {
     selecionado = item ? item.chave : null;
     if (anel) anel.remove();
@@ -292,7 +278,6 @@
     if (coberto) atlas.map.panBy(p.subtract(alvo), { animate: false });
   }
 
-  /* ---------- Lista e busca ---------- */
   let mostrados = [];
   function desenharLista() {
     const termo = simples(el('painel-busca').value.trim());
@@ -394,7 +379,6 @@
     return true;
   }
 
-  // Endereço usado pelas páginas de /estadios/: nome do estádio como aparece no mapa.
   async function abrirEstadioPorNome(nome) {
     await escolher(PERGUNTAS[0], { manterVista: true });
     const procurado = normalizarNomeEstadio(nome);
@@ -453,7 +437,6 @@
       document.getElementById('perguntas').addEventListener('click', () => { el('painel-ver-lista').hidden = false; }, { once: true });
       return;
     }
-    // O catálogo ainda está sendo montado: espera a lista de camadas existir.
     await Promise.resolve();
     const parametros = new URLSearchParams(window.location.search);
     const lugar = parametros.get('local');

@@ -1,6 +1,4 @@
 #!/usr/bin/env python3
-"""Export the 2026 Libertadores group venues from GeoPackage to GeoJSON."""
-
 from __future__ import annotations
 
 import argparse
@@ -14,6 +12,7 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
+PUBLIC = ROOT.parent / "public"
 ICON_BY_TEAM = {
     "Corinthians": "assets/icones/escudos-historicos/2012.png",
     "Colo-Colo": "assets/icones/competicoes/libertadores-2026/colo-colo.png",
@@ -35,7 +34,7 @@ ICON_BY_TEAM = {
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Exporta os estádios da Libertadores 2026 do GeoPackage para GeoJSON.")
     parser.add_argument("geopackage", type=Path, help="GeoPackage with the four group layers")
     parser.add_argument("teams_csv", type=Path, help="UTF-8 CSV with team names and attributes")
     parser.add_argument(
@@ -124,8 +123,8 @@ def build_features(geopackage: Path, teams_csv: Path) -> list[dict[str, Any]]:
                 icon_path = ICON_BY_TEAM.get(team)
                 if icon_path is None:
                     raise ValueError(f"No icon mapping exists for {team}")
-                if not (ROOT / icon_path).is_file():
-                    raise FileNotFoundError(f"Missing team crest: {ROOT / icon_path}")
+                if not (PUBLIC / icon_path).is_file():
+                    raise FileNotFoundError(f"Missing team crest: {PUBLIC / icon_path}")
 
                 features.append(
                     {

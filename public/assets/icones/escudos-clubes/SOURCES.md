@@ -15,7 +15,7 @@ Os PNGs foram obtidos como thumbnails de 60 px do Wikimedia Commons. As miniatur
 | `bahia.png` | [Esporte Clube Bahia logo](https://commons.wikimedia.org/wiki/File:Esporte_Clube_Bahia_logo.svg) | Domínio público; Esporte Clube Bahia |
 | `portuguesa.png` | [Portuguesa de desportos Escudo 2012-Presente](https://commons.wikimedia.org/wiki/File:Portuguesa_de_desportos_Escudo_2012-Presente.png) | CC BY-SA 4.0; BraFotbol |
 
-O escudo atual do Corinthians usa `assets/icones/escudos-historicos/2012.png`, fornecido pelo usuário em `ESCUDOS PARA WEBGIS/2012.png`. Clubes sem miniatura dedicada exibem iniciais em vez de uma imagem remota.
+O escudo atual do Corinthians usa `assets/icones/escudos-historicos/2012.png`. Clubes sem miniatura dedicada exibem iniciais em vez de uma imagem remota.
 
 ## Escudos servidos pelo Football Logos
 
