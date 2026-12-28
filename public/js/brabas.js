@@ -21,6 +21,11 @@
       .toUpperCase();
   }
 
+  // Roxo forte e igual em qualquer zoom.
+  function estiloPontoBrabas(theme, opacity, color, zoom) {
+    return { ...obterEstiloManchaEstadio(theme, opacity, color, zoom), opacity, fillOpacity: opacity * 0.62 };
+  }
+
   function normalizeBrabasTeamName(name) {
     const normalized = normalizeStadiumName(name);
     if (normalized.includes('CORINTHIANS')) return 'CORINTHIANS';
@@ -595,7 +600,7 @@
           : (isPrincipal ? "#e879f9" : defaultColor);
 
         const circleStyle = isStatisticsLayer
-          ? obterEstiloManchaEstadio(currentTheme, opacity, layerConfig.cor || ATLAS_JENKS_COLOR, map.getZoom())
+          ? estiloPontoBrabas(currentTheme, opacity, layerConfig.cor || ATLAS_JENKS_COLOR, map.getZoom())
           : {
             fillColor,
             color: currentTheme === 'dark' ? '#ffffff' : '#09090b',
@@ -1063,7 +1068,7 @@
             map.getZoom()
           ));
           const markerOpacity = marker.options.atlasFilterHidden ? 0 : opacity;
-          marker.setStyle(obterEstiloManchaEstadio(
+          marker.setStyle(estiloPontoBrabas(
             currentTheme,
             markerOpacity,
             layer.config.cor || ATLAS_JENKS_COLOR,
@@ -1483,7 +1488,7 @@
       layerObj.leafletLayer.eachLayer(marker => {
         if (typeof marker.setStyle !== 'function') return;
         const style = config.classificacao === 'jenks'
-          ? obterEstiloManchaEstadio(
+          ? estiloPontoBrabas(
             currentTheme,
             config.opacidade !== undefined ? config.opacidade : 1,
             config.cor || ATLAS_JENKS_COLOR,

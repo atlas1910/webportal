@@ -476,7 +476,7 @@ const CATALOGO_TEMAS_BRABAS = [
         estatisticasIncorporadas: true,
         somenteComEstatisticasPositivas: true,
         tamanhoIcone: [24, 24],
-        cor: ATLAS_JENKS_COLOR,
+        cor: "#a855f7",
         ativa: false,
         opacidade: 1.0,
         permitirCamadasSimultaneas: true,
