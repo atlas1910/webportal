@@ -47,13 +47,38 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Host+Grotesk:wght@300;400;500;700;800&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=20261228">
+  <link rel="stylesheet" href="css/style.css?v=20261229">
+  <link rel="stylesheet" href="css/perguntas.css?v=20261229">
 </head>
 <body data-section="brabas" data-theme="dark">
   <a class="skip-link" href="#map-container">Pular para o mapa interativo</a>
+  <header class="atlas-topo">
+    <a class="atlas-topo-marca" href="/" target="_top" aria-label="ATLAS1910, página inicial">
+      <img id="site-logo" src="assets/ATLAS%20BRABAS%202.png" alt="" width="30" height="30">
+      <span>ATLAS1910</span>
+    </a>
+    <details class="topo-sobre">
+      <summary aria-label="Sobre este mapa"><span class="topo-sobre-longo">Sobre este mapa</span><span class="topo-sobre-curto" aria-hidden="true">i</span></summary>
+      <div class="topo-sobre-texto">
+        <h2>Mapa do futebol feminino do Corinthians</h2>
+          <p>Este mapa interativo reúne mais de 120 estádios onde as Brabas, o time feminino do Corinthians, têm jogos registrados desde 1997, no Brasil e no exterior. Toque em um ponto para ver partidas, resultados e gols naquele estádio.</p>
+          <h3>Estádios com mais jogos das Brabas</h3>
+          <p>Parque São Jorge (Fazendinha), Arena Barueri e Neo Química Arena são os que mais receberam partidas registradas no mapa.</p>
+          <h3>O que mais você encontra</h3>
+          <p>Os países onde o time já jogou, a Libertadores de 2026 e um filtro por competição.</p>
+          <p>Veja também o <a href="/sccp-principal/" target="_top">mapa do futebol masculino</a> e o <a href="/quiz/temporada2026/" target="_top">quiz da temporada</a>.</p>
+          <p class="topo-sobre-fonte">Fontes dos jogos: Daniel Keppler e Meu Timão.</p>
+      </div>
+    </details>
+    <nav class="atlas-topo-nav" aria-label="Navegação do portal">
+      <a href="/sccp-principal/" target="_top">Mapa</a>
+      <a href="/as-brabas/" target="_top" aria-current="page">As Brabas</a>
+      <a href="/quiz/temporada2026/" target="_top">Quiz</a>
+    </nav>
+  </header>
   <div id="app">
 
-    <aside id="sidebar" class="mobile-hidden">
+    <aside id="sidebar" class="mobile-hidden collapsed" aria-label="Opções avançadas">
 
       <div class="drawer-handle-bar">
         <div class="drawer-handle"></div>
@@ -61,69 +86,45 @@
 
       <header class="app-header">
         <div class="logo-row">
-          <div class="brand">
-            <img id="site-logo" class="site-logo" src="assets/ATLAS%20BRABAS%202.png" alt="ATLAS1910">
-            <div class="brand-text">
-              <p class="portal-title">ATLAS1910</p>
-              <h1 class="portal-sub">As Brabas: Corinthians feminino em mapa</h1>
-            </div>
-          </div>
+          <h2 class="avancado-titulo">Avançado</h2>
           <div class="header-tools">
             <button id="btn-mobile-close" class="icon-btn btn-close-mobile" title="Fechar painel">
               X
             </button>
           </div>
         </div>
-
-        <nav class="portal-nav" aria-label="Navegação do portal">
-          <a href="/" target="_top">Início</a>
-          <a href="/quiz/temporada2026/" target="_top">Quiz</a>
-        </nav>
-
-        <div class="section-switch-container">
-          <a href="/sccp-principal/" target="_top" id="btn-section-nav" class="btn-section-nav home-mode" title="Ir para o mapa do futebol masculino">
-            <img id="brabas-icon-img" class="brabas-nav-img" src="assets/brabas-dark.png" alt="As Brabas">
-            <span class="nav-text-group">
-              <span class="nav-title">ATLAS EM MAPA</span>
-              <span class="nav-subtitle">&larr; Mapa do futebol masculino</span>
-            </span>
-          </a>
-        </div>
-
-        <p class="portal-intro">
-          O maior projeto do futebol feminino sul-americano
-        </p>
       </header>
 
       <div class="sidebar-collapse-container">
-        <button id="btn-sidebar-collapse" class="btn-prominent-collapse" title="Ocultar painel para expandir o mapa">
-          <span class="collapse-icon">◀</span>
-          <span class="collapse-text">OCULTAR PAINEL DAS BRABAS</span>
+        <button id="btn-sidebar-collapse" class="btn-prominent-collapse" title="Fechar opções avançadas">
+          <span class="collapse-icon">×</span>
+          <span class="collapse-text">Fechar</span>
         </button>
       </div>
 
       <div class="sidebar-scrollable">
+        <section class="section avancado-fundo">
+          <div class="section-header"><span class="section-title">Fundo do mapa</span></div>
+        <nav id="basemap-bar" class="basemap-floating-bar" role="toolbar" aria-label="Alternar Mapa de Fundo">
+        </nav>
+      <div class="map-left-controls">
+        <button id="btn-equal-earth" class="projection-toggle" type="button" aria-pressed="false" title="Reprojetar o mapa para WGS 84 / Equal Earth (EPSG:8857)">
+          <span class="projection-toggle-label">Equal Earth</span>
+          <span class="projection-toggle-badge">NOVO!</span>
+        </button>
+        <button id="map-theme-toggle" class="map-theme-toggle" type="button" aria-label="Alternar tema claro e escuro" title="Alternar tema claro e escuro">
+          <span class="map-theme-toggle-half map-theme-toggle-foreground" aria-hidden="true"></span>
+          <span class="map-theme-toggle-half map-theme-toggle-background" aria-hidden="true"></span>
+        </button>
+      </div>
+        </section>
         <section class="section">
           <div class="section-header">
-            <span class="section-title">GRUPOS E CAMADAS</span>
+            <span class="section-title">Camadas</span>
             <span class="badge-count" id="active-layer-count">1 ativa</span>
           </div>
           <div id="theme-list" class="theme-list">
           </div>
-        </section>
-
-        <section class="sidebar-extra-section">
-          <details class="sobre-mapa">
-            <summary class="sidebar-extra-action"><span>Sobre este mapa</span></summary>
-            <h2>Mapa do futebol feminino do Corinthians</h2>
-            <p>Este mapa interativo reúne mais de 120 estádios onde as Brabas, o time feminino do Corinthians, têm jogos registrados desde 1997, no Brasil e no exterior. Toque em um ponto para ver partidas, resultados e gols naquele estádio.</p>
-            <h3>Estádios com mais jogos das Brabas</h3>
-            <p>Parque São Jorge (Fazendinha), Arena Barueri e Neo Química Arena são os que mais receberam partidas registradas no mapa.</p>
-            <h3>O que mais você encontra</h3>
-            <p>Os países onde o time já jogou, a Libertadores de 2026 e um filtro por competição.</p>
-            <p>Veja também o <a href="/sccp-principal/" target="_top">mapa do futebol masculino</a> e o <a href="/quiz/temporada2026/" target="_top">quiz da temporada</a>.</p>
-            <p class="sobre-mapa-fonte">Fontes dos jogos: Daniel Keppler e Meu Timão.</p>
-          </details>
         </section>
 
         <section class="sidebar-extra-section">
@@ -168,6 +169,42 @@
       </div>
     </aside>
 
+    <section id="painel" class="painel" aria-label="Explorar o mapa">
+      <h1 class="painel-titulo">As Brabas: Corinthians feminino em mapa</h1>
+      <div class="painel-busca">
+        <input id="painel-busca" type="search" placeholder="Buscar nesta pergunta" aria-label="Buscar local nesta pergunta" autocomplete="off">
+      </div>
+      <p class="painel-rotulo">Comece por uma pergunta</p>
+      <div class="painel-perguntas">
+        <div id="perguntas" class="painel-perguntas-lista" role="group" aria-label="Perguntas"></div>
+        <button id="btn-layer-panel" class="painel-botao painel-avancado" type="button">Avançado<span class="so-computador">: camadas e fundo</span></button>
+      </div>
+      <div class="painel-lista">
+        <div class="painel-lista-topo">
+          <button id="painel-voltar" class="painel-botao so-celular" type="button">‹ Voltar ao mapa</button>
+          <div id="painel-filtro" class="painel-filtro">
+            <label for="filter-comp">Competição</label>
+            <select id="filter-comp" class="filter-select">
+                <option value="todas">Todas as Competições</option>
+                <option value="AMISTOSO">Amistoso</option>
+                <option value="BRASILEIRO">Campeonato Brasileiro</option>
+                <option value="PAULISTA">Campeonato Paulista</option>
+                <option value="COPA_DAS_CAMPEAS">Copa das Campeãs</option>
+                <option value="COPA_DO_BRASIL">Copa do Brasil</option>
+                <option value="LIBERTADORES">Copa Libertadores</option>
+                <option value="COPA_PAULISTA">Copa Paulista</option>
+                <option value="OUTRAS">Outras competições</option>
+                <option value="SUPERCOPA">Supercopa do Brasil</option>
+                <option value="INTERNACIONAL">Torneios Internacionais</option>
+              </select>
+          </div>
+          <p id="painel-total" class="painel-total" aria-live="polite">Carregando locais...</p>
+          <span id="filtered-stadium-count" hidden></span>
+        </div>
+        <ul id="painel-itens" class="painel-itens"></ul>
+      </div>
+    </section>
+
     <div id="drawer-backdrop" class="drawer-backdrop"></div>
 
     <main id="map-container">
@@ -181,43 +218,12 @@
           <div id="jenks-legend-content" class="map-legend-content">
             <p class="jenks-legend-empty">Ative uma camada estatística para ver a legenda.</p>
           </div>
+          <p id="legenda-tamanho" class="legenda-tamanho">Círculo maior = mais jogos</p>
         </aside>
-        <section id="map-filter-panel" class="map-filter-panel map-auto-collapse" aria-label="Filtros">
-          <button id="btn-map-filter-toggle" class="map-filter-header map-panel-toggle map-action-button" type="button" aria-expanded="true" aria-controls="map-filter-fields" title="Recolher filtros">
-            <strong>Filtros</strong>
-            <span class="badge-count" id="filtered-stadium-count">Carregando...</span>
-            <svg class="hierarchy-disclosure-icon filter-disclosure-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"></path></svg>
-          </button>
-          <div id="map-filter-fields" class="map-filter-fields">
-            <div class="filter-group">
-              <label class="filter-label" for="filter-comp">Competição:</label>
-              <select id="filter-comp" class="filter-select">
-                <option value="todas">Todas as Competições</option>
-                <option value="AMISTOSO">Amistoso</option>
-                <option value="BRASILEIRO">Campeonato Brasileiro</option>
-                <option value="PAULISTA">Campeonato Paulista</option>
-                <option value="COPA_DAS_CAMPEAS">Copa das Campeãs</option>
-                <option value="COPA_DO_BRASIL">Copa do Brasil</option>
-                <option value="LIBERTADORES">Copa Libertadores</option>
-                <option value="COPA_PAULISTA">Copa Paulista</option>
-                <option value="OUTRAS">Outras competições</option>
-                <option value="SUPERCOPA">Supercopa do Brasil</option>
-                <option value="INTERNACIONAL">Torneios Internacionais</option>
-              </select>
-            </div>
-          </div>
-        </section>
         <div id="map-scale-slot" class="map-scale-slot" aria-label="Escala do mapa"></div>
       </div>
 
-      <button id="btn-sidebar-expand" class="btn-sidebar-expand" title="Mostrar painel das Brabas">
-        <span class="expand-icon">▶</span>
-        <span class="expand-label">MOSTRAR PAINEL DAS BRABAS</span>
-      </button>
-
       <div class="map-top-controls">
-        <nav id="basemap-bar" class="basemap-floating-bar" role="toolbar" aria-label="Alternar Mapa de Fundo">
-        </nav>
         <div class="map-navigation-row">
           <div class="map-zoom-control" role="group" aria-label="Controles de zoom do mapa">
             <div class="map-zoom-buttons">
@@ -225,7 +231,7 @@
             </div>
             <label class="map-zoom-range">
               <span id="map-zoom-max" class="map-zoom-limit">máx.</span>
-              <input id="map-zoom-slider" type="range" min="0" max="19" step="0.0625" value="8" aria-label="Nível de zoom">
+              <input id="map-zoom-slider" type="range" min="0" max="19" step="0.0625" value="9" aria-label="Nível de zoom">
               <span id="map-zoom-min" class="map-zoom-limit">mín.</span>
             </label>
             <div class="map-zoom-buttons">
@@ -235,28 +241,9 @@
         </div>
       </div>
 
-      <div class="map-left-controls">
-        <button id="btn-equal-earth" class="projection-toggle" type="button" aria-pressed="false">
-          <span class="projection-toggle-label">Equal Earth</span>
-          <span class="projection-toggle-badge">NOVO!</span>
-        </button>
-        <button id="map-theme-toggle" class="map-theme-toggle" type="button" aria-label="Alternar tema roxo e branco" title="Alternar tema roxo e branco" aria-pressed="false">
-          <span class="map-theme-toggle-half map-theme-toggle-foreground" aria-hidden="true"></span>
-          <span class="map-theme-toggle-half map-theme-toggle-background" aria-hidden="true"></span>
-        </button>
-      </div>
-
       <noscript><p class="map-noscript">Este mapa interativo requer JavaScript. A navegação pelo acervo e pelas camadas está disponível com JavaScript ativado.</p></noscript>
 
-      <div class="map-layer-controls">
-        <button id="btn-layer-panel" class="btn-floating-action btn-layer-panel map-action-button" type="button" title="Camadas" aria-label="Camadas">
-          <svg class="layer-panel-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="m12 3 9 5-9 5-9-5 9-5Z"></path>
-            <path d="m3 12 9 5 9-5"></path>
-            <path d="m3 16 9 5 9-5"></path>
-          </svg>
-        </button>
-      </div>
+      <button id="painel-ver-lista" class="painel-botao painel-ver-lista" type="button">Ver lista</button>
 
       <div id="attr-panel" class="attr-panel" style="display: none;">
         <div class="attr-header">
@@ -270,6 +257,10 @@
         </div>
         <div class="attr-content" id="attr-body">
           <div class="attr-hint">Clique em uma feição do mapa para ler as informações ou estatísticas disponíveis.</div>
+        </div>
+        <div id="ficha-acoes" class="ficha-acoes" hidden>
+          <button id="ficha-partidas" class="painel-botao principal" type="button" aria-expanded="false">Ver partidas</button>
+          <a id="ficha-historias" class="painel-botao" target="_top" hidden></a>
         </div>
       </div>
 
@@ -301,6 +292,7 @@
 
   <script src="js/basemaps.js?v=20261226"></script>
   <script src="js/camadas.js?v=20261226"></script>
-  <script src="js/brabas.js?v=20261226"></script>
+  <script src="js/perguntas.js?v=20261229"></script>
+  <script src="js/brabas.js?v=20261229"></script>
 </body>
 </html>

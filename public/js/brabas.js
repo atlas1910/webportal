@@ -156,6 +156,56 @@
     } else {
       renderBrabasStats();
     }
+    window.AtlasMapa = {
+      map,
+      definirCamadas,
+      camada: id => loadedLayers[id] || null,
+      abrirEstadio: openBrabasStadiumDetails,
+      carregarPartidas: loadBrabasMatchFeatures,
+      competicaoAtiva: () => activeCompeticao
+    };
+    document.dispatchEvent(new CustomEvent('atlas:mapa-criado'));
+  }
+
+  let layerSelectionToken = 0;
+  async function definirCamadas(layerIds) {
+    const token = ++layerSelectionToken;
+    const wanted = new Set(layerIds);
+    document.querySelectorAll('#theme-list input.layer-switch[data-layer-id]').forEach(input => {
+      input.checked = wanted.has(input.dataset.layerId);
+    });
+    Object.entries(loadedLayers).forEach(([id, layer]) => {
+      if (!wanted.has(id)) map.removeLayer(layer.leafletLayer);
+    });
+    await Promise.all(layerIds.map(ensureBrabasLayerLoaded));
+    if (token !== layerSelectionToken) return false;
+    layerIds.forEach(enableLayerExclusive);
+    syncLayerSwitches();
+    applyFiltersToActiveLayers();
+    updateJenksLegend();
+    return true;
+  }
+
+  // Alguns jogos vieram sem o país; nesse caso vale o país do estádio no acervo.
+  async function loadBrabasMatchFeatures() {
+    await loadBrabasData();
+    return rawJogos.map(game => {
+      const lat = Number(game.LATITUDE);
+      const lng = Number(game.LONGITUDE);
+      const located = Boolean(lat && lng);
+      const stadium = !game.PAIS_ISO3 && located && rawEstadios.find(feature => {
+        const [x, y] = feature.geometry.coordinates;
+        return Math.abs(x - lng) < 0.001 && Math.abs(y - lat) < 0.001;
+      });
+      return {
+        properties: stadium ? { ...game, PAIS_FONTE: stadium.properties['PAÍS'] } : game,
+        geometry: located ? { type: 'Point', coordinates: [lng, lat] } : null
+      };
+    });
+  }
+
+  function avisarFicha(tipo, props) {
+    document.dispatchEvent(new CustomEvent('atlas:ficha', { detail: { tipo, props } }));
   }
 
   function setupProtection() {
@@ -242,9 +292,12 @@
     return index;
   }
 
+  let detailRequest = 0;
   function openBrabasStadiumDetails(properties, history = false) {
+    const request = ++detailRequest;
     loadBrabasData()
       .then(() => {
+        if (request !== detailRequest) return;
         if (history) {
           showBrabasStadiumHistory(properties);
           return;
@@ -582,15 +635,10 @@
           const p = feature.properties || {};
           const group = escapeHtml(p.Grupo || 'Sem grupo');
           const team = escapeHtml(p.Time || 'Equipe');
-          const stadium = escapeHtml(p['Estádio'] || '');
-          const city = [p.Cidade, p.País].filter(Boolean).map(escapeHtml).join(', ');
-          const details = [
-            `<strong>${team}</strong>`,
-            `Grupo ${group}`,
-            stadium,
-            city
-          ].filter(Boolean).join('<br>');
-          layer.bindPopup(details);
+          layer.on('click', event => {
+            L.DomEvent.stopPropagation(event);
+            document.dispatchEvent(new CustomEvent('atlas:time', { detail: p }));
+          });
           layer.bindTooltip(`${team} - Grupo ${group}`, { direction: 'top' });
           return;
         }
@@ -1166,6 +1214,7 @@
         : filteredJogos.length;
       countBadge.textContent = `${displayedStadiums.size} estádios (${totalJogos} jogos)`;
     }
+    document.dispatchEvent(new CustomEvent('atlas:filtro'));
   }
 
   function getBrabasMappedStadiumCount() {
@@ -1292,6 +1341,7 @@
     `;
     destacarCorinthiansEmTexto(panel);
     panel.style.display = 'flex';
+    avisarFicha('historia', properties);
   }
 
   function showEstadioDetails(estProps, jogos) {
@@ -1303,7 +1353,7 @@
     if (attrPanel) attrPanel.classList.remove('history-view');
     const estNome = estProps['ESTÁDIO'] || estProps.ESTADIO || estProps['EST\ufffdDIO'] || estProps.NOME_OFICIAL || estProps.Name || 'Estádio';
     if (titleEl) titleEl.textContent = estNome;
-    if (tagEl) tagEl.textContent = 'ESTATÍSTICA DE JOGOS';
+    if (tagEl) tagEl.textContent = 'Estatística de jogos';
 
     const total = jogos.length;
     const vit = jogos.filter(j => j["RESULTADO"] === "VITÓRIA").length;
@@ -1369,6 +1419,7 @@
     `;
     destacarCorinthiansEmTexto(attrPanel);
     attrPanel.style.display = 'flex';
+    avisarFicha('estatisticas', estProps);
   }
 
   function applyTheme(theme, syncBasemap = true) {
@@ -1388,12 +1439,6 @@
       siteLogo.src = currentTheme === 'dark'
         ? 'assets/ATLAS%20BRABAS%202.png'
         : 'assets/ATLAS%20BRABAS.png';
-    }
-    const brabasLogo = document.getElementById('brabas-icon-img');
-    if (brabasLogo) {
-      brabasLogo.src = currentTheme === 'dark'
-        ? 'assets/brabas-dark.png'
-        : 'assets/brabas-light.png';
     }
 
     Object.values(loadedLayers).forEach(layerObj => {
@@ -1496,7 +1541,9 @@
 
     if (attrCloseBtn) {
       attrCloseBtn.onclick = () => {
+        detailRequest++;
         attrPanel.style.display = 'none';
+        avisarFicha('fechada', null);
       };
     }
 

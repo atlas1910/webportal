@@ -2,7 +2,16 @@
   'use strict';
 
   const ROTAS = ATLAS_BRASILEIRAO_2026_ROUTE_LAYERS.map(layer => layer.id);
-  const PERGUNTAS = [
+  const BRABAS = document.body.dataset.section === 'brabas';
+  const CAMADAS = BRABAS
+    ? { jogos: 'brabas_estadios_estatisticas_unificadas', casas: 'brabas_corinthians_localizacoes', paises: 'brabas_paises_visitados_feminino', libertadores: 'brabas_libertadores_2026' }
+    : { jogos: 'estadios_estatisticas_unificadas', casas: 'estadios_corinthians_localizacoes', paises: 'paises_visitados_masculino' };
+  const PERGUNTAS = BRABAS ? [
+    { id: 'jogos', texto: 'Onde as Brabas já jogaram?', curto: 'Onde já jogaram?', camadas: [CAMADAS.jogos], itens: itensJogos, unidade: ['estádio', 'estádios'] },
+    { id: 'casas', texto: 'Em que casas do clube jogaram?', curto: 'As casas do clube', camadas: [CAMADAS.casas], itens: itensCasas, unidade: ['casa', 'casas'] },
+    { id: 'paises', texto: 'Que países as Brabas visitaram?', curto: 'Países', camadas: [CAMADAS.paises, CAMADAS.jogos], itens: itensPaises, unidade: ['país', 'países'] },
+    { id: 'libertadores', texto: 'Quem jogou a Libertadores 2026?', curto: 'Libertadores 2026', camadas: [CAMADAS.libertadores], itens: itensLibertadores, unidade: ['time', 'times'] }
+  ] : [
     { id: 'jogos', texto: 'Onde o Corinthians já jogou?', curto: 'Onde já jogou?', camadas: ['estadios_estatisticas_unificadas'], itens: itensJogos, unidade: ['estádio', 'estádios'] },
     { id: 'casas', texto: 'Quais foram as casas do clube?', curto: 'As casas do clube', camadas: ['estadios_corinthians_localizacoes'], itens: itensCasas, unidade: ['casa', 'casas'] },
     { id: 'paises', texto: 'Que países o time visitou?', curto: 'Países', camadas: ['paises_visitados_masculino', 'estadios_estatisticas_unificadas'], itens: itensPaises, unidade: ['país', 'países'] },
@@ -17,6 +26,7 @@
     { id: 'mar', nomes: ['MARACANA'] },
     { id: 'mor', nomes: ['MORUMBI'] }
   ];
+  const PAISES_POR_NOME = { PARAGUAI: 'PRY', EQUADOR: 'ECU', ARGENTINA: 'ARG' };
   const SIGLAS = { BRA: 'BR', JPN: 'JP', FRA: 'FR', BEL: 'BE', NLD: 'NL', CHE: 'CH', GRC: 'GR', TTO: 'TT' };
   const HOMONIMOS = /PRUDENTE|PEQUENO/;
 
@@ -24,7 +34,13 @@
   const celular = () => window.innerWidth <= 820;
   const numero = value => Number(value || 0).toLocaleString('pt-BR');
   const simples = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const nomeEstadio = p => p.NOME_ATUAL || p.ESTADIO || p['ESTÁDIO'] || p.Name || 'Estádio';
+  const legivel = texto => texto.length > 4 && texto === texto.toUpperCase()
+    ? texto.toLowerCase().replace(/(?<![^\s(])(?!(?:d[aeo]s?|e)\s)[^\s(]/g, letra => letra.toUpperCase())
+    : texto;
+  const nomeEstadio = p => {
+    const nome = String(p.NOME_ATUAL || p.ESTADIO || p['ESTÁDIO'] || p.Name || 'Estádio').trim();
+    return BRABAS ? legivel(nome) : nome;
+  };
 
   let atlas;
   let atual = null;
@@ -69,7 +85,7 @@
   }
 
   function itensJogos() {
-    const camada = atlas.camada('estadios_estatisticas_unificadas');
+    const camada = atlas.camada(CAMADAS.jogos);
     if (!camada) return [];
     let visiveis = null;
     if (atlas.competicaoAtiva() !== 'todas') {
@@ -96,7 +112,7 @@
   }
 
   function itensCasas() {
-    const camada = atlas.camada('estadios_corinthians_localizacoes');
+    const camada = atlas.camada(CAMADAS.casas);
     if (!camada) return [];
     return camada.data.features
       .filter(pontoDe)
@@ -106,14 +122,14 @@
   }
 
   async function itensPaises() {
-    const camada = atlas.camada('paises_visitados_masculino');
+    const camada = atlas.camada(CAMADAS.paises);
     const partidas = await atlas.carregarPartidas();
     const codigos = new Map(Object.entries(SIGLAS));
     (camada ? camada.data.features : []).forEach(f => codigos.set(f.properties.ADM0_A3, f.properties.ISO_A2));
     const nomes = new Intl.DisplayNames(['pt-BR'], { type: 'region' });
     const paises = new Map();
     partidas.forEach(f => {
-      const codigo = f.properties.PAIS_ISO3;
+      const codigo = f.properties.PAIS_ISO3 || PAISES_POR_NOME[String(f.properties.PAIS_FONTE || '').toUpperCase()];
       const nome = codigos.has(codigo) ? nomes.of(codigos.get(codigo)) : f.properties.PAIS_FONTE;
       if (!nome || nome === 'Brasil') return;
       if (!paises.has(nome)) paises.set(nome, { jogos: [], limites: L.latLngBounds([]) });
@@ -163,6 +179,34 @@
     })).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
   }
 
+  async function itensLibertadores() {
+    const camada = atlas.camada(CAMADAS.libertadores);
+    if (!camada) return [];
+    const partidas = (await atlas.carregarPartidas()).map(f => f.properties)
+      .filter(j => /libertadores.*2026/i.test(j['COMPETIÇÃO'] || ''));
+    return camada.data.features.map(f => {
+      const p = f.properties;
+      return {
+        chave: p,
+        nome: p.Time,
+        detalhe: `Grupo ${p.Grupo} · ${[p.Cidade, p.País].filter(Boolean).join(', ')}`,
+        busca: p['Estádio'],
+        valor: '',
+        ponto: pontoDe(f),
+        abrir: () => abrirFicha('Libertadores 2026', p.Time, fichaTime(p, partidas))
+      };
+    }).sort((a, b) => a.chave.Grupo.localeCompare(b.chave.Grupo) || (b.nome === 'Corinthians') - (a.nome === 'Corinthians') || a.nome.localeCompare(b.nome, 'pt-BR'));
+  }
+
+  function fichaTime(p, partidas) {
+    const nome = normalizarNomeEstadio(p.Time.replace(/ FC$/, ''));
+    const proprias = nome === 'CORINTHIANS';
+    const jogos = proprias ? partidas : partidas.filter(j => normalizarNomeEstadio(j['ADVERSÁRIO']).includes(nome));
+    const linhas = [paragrafo(`Grupo ${p.Grupo}. Estádio do time: ${p['Estádio']}, em ${[p.Cidade, p.País].filter(Boolean).join(', ')}.`)];
+    if (!jogos.length) return [...linhas, paragrafo('O mapa não registra jogo contra as Brabas nesta edição.')];
+    return [...linhas, no('strong', '', proprias ? 'Jogos das Brabas' : 'Contra as Brabas'), listaJogos(jogos)];
+  }
+
   function no(tag, classe, texto) {
     const node = document.createElement(tag);
     if (classe) node.className = classe;
@@ -182,6 +226,10 @@
       m.append(no('span', 'm-val', numero(valor)), no('span', 'm-lbl', rotulo));
       bloco.append(m);
     });
+    return [bloco, listaJogos(jogos)];
+  }
+
+  function listaJogos(jogos) {
     const lista = no('ol', 'ficha-jogos');
     [...jogos].sort((a, b) => String(b.DATA || '').localeCompare(String(a.DATA || ''))).forEach(j => {
       const linha = no('li');
@@ -189,7 +237,7 @@
       linha.append(no('span', '', formatarDataJogo(j.DATA)), no('strong', '', `${j['TIME MANDANTE'] || ''}${placar}${j['TIME VISITANTE'] || ''}`), no('small', '', [j['ESTÁDIO'], j['COMPETIÇÃO']].filter(Boolean).join(' · ')));
       lista.append(linha);
     });
-    return [bloco, lista];
+    return lista;
   }
 
   function fichaViagem(p, config, km) {
@@ -217,7 +265,8 @@
     painel.classList.remove('history-view', 'com-partidas');
     painel.classList.add('ficha-simples');
     painel.querySelector('.attr-tag').textContent = rotulo;
-    painel.querySelector('.attr-search-box').style.display = 'none';
+    const buscaFicha = painel.querySelector('.attr-search-box');
+    if (buscaFicha) buscaFicha.style.display = 'none';
     el('attr-layer-name').textContent = titulo;
     el('attr-body').replaceChildren(...conteudo);
     el('attr-body').scrollTop = 0;
@@ -307,7 +356,7 @@
   function abrirItem(item) {
     document.body.classList.remove('lista-aberta');
     if (item.ponto) {
-      atlas.map.setView(item.ponto, Math.max(atlas.map.getZoom(), atual.id === 'fiel' ? 6 : 11), { animate: false });
+      atlas.map.setView(item.ponto, Math.max(atlas.map.getZoom(), ['fiel', 'libertadores'].includes(atual.id) ? 6 : 11), { animate: false });
     } else if (item.limites && item.limites.isValid()) {
       atlas.map.fitBounds(item.limites, enquadramento(8));
     }
@@ -324,7 +373,8 @@
   function enquadrar(pergunta) {
     const map = atlas.map;
     if (pergunta.id === 'jogos') {
-      map.setView([celular() ? -21 : -20.5, -47.5], celular() ? 5 : 5.5, { animate: false });
+      if (BRABAS) map.setView([-22.6, -47.6], celular() ? 6 : 7, { animate: false });
+      else map.setView([celular() ? -21 : -20.5, -47.5], celular() ? 5 : 5.5, { animate: false });
       return;
     }
     if (pergunta.id === 'paises') {
@@ -413,6 +463,15 @@
     };
     el('ficha-partidas').onclick = () => mostrarPartidas(!el('attr-panel').classList.contains('com-partidas'));
     document.addEventListener('atlas:ficha', aoAbrirFicha);
+    document.addEventListener('atlas:time', event => {
+      const item = itens.find(i => i.chave === event.detail);
+      if (item) {
+        item.abrir();
+        marcar(item, item.ponto);
+      } else {
+        abrirFicha('Libertadores 2026', event.detail.Time, fichaTime(event.detail, []).slice(0, 1));
+      }
+    });
     document.addEventListener('atlas:filtro', () => {
       if (!atual || atual.id !== 'jogos' || !itens.length) return;
       itens = itensJogos();
