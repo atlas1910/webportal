@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "ATLAS1910 - Atlas em Mapa e Atlas em Linha do Tempo do Corinthians";
+export const alt = "ATLAS1910 - O Corinthians em mapas";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -55,7 +55,7 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", position: "relative", gap: 22 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 16, color: "#c9c9cf", fontSize: 18, letterSpacing: 7 }}>
             <span style={{ width: 40, height: 2, backgroundColor: "#f4f4f5" }} />
-            ATLAS EM MAPA · ATLAS EM LINHA DO TEMPO
+            O CORINTHIANS EM MAPAS
           </div>
           <div style={{ display: "flex", flexDirection: "column", fontSize: 68, fontWeight: 700, letterSpacing: 0, lineHeight: 1.03 }}>
             <span>O Corinthians em</span>
@@ -63,7 +63,7 @@ export default function OpenGraphImage() {
             <span style={{ color: "#a9a9b1" }}>de sua gente.</span>
           </div>
           <div style={{ display: "flex", color: "#c8c8ce", fontSize: 24 }}>
-            Atlas em Mapa · Atlas em Linha do Tempo · memória corinthiana
+            Futebol masculino · As Brabas · Quiz da temporada
           </div>
           <div style={{ display: "flex", marginTop: 26, fontSize: 20, fontWeight: 700, letterSpacing: 5 }}>
             ATLAS1910

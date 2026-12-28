@@ -421,10 +421,6 @@
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && document.body.classList.contains('ficha-aberta')) fecharFicha();
     });
-    fetch('/enciclopedia/lugares.json')
-      .then(r => r.ok ? r.json() : {})
-      .then(dados => { historias = dados; })
-      .catch(() => {});
   }
 
   document.addEventListener('atlas:mapa-criado', async () => {

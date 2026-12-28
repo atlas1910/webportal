@@ -191,7 +191,7 @@ type FootballData = {
   titles: {
     competition: string;
     season: string;
-    sourceLocator: string;
+    sourceLocator: string | null;
     decisiveMatch: {
       date: string;
       stadium: string | null;

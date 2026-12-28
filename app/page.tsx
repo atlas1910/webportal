@@ -6,17 +6,17 @@ import { SiteHeader } from "./components/SiteHeader";
 import { siteUrl } from "./site-config";
 
 export const metadata: Metadata = {
-  title: "Atlas em Mapa e em Linha do Tempo do Corinthians | ATLAS1910",
+  title: "O Corinthians em mapas | ATLAS1910",
   description:
-    "Explore o Corinthians em mapas no Atlas em Mapa e conheça personagens, acontecimentos e fontes no Atlas em Linha do Tempo do ATLAS1910.",
+    "Explore a história do Corinthians em mapas interativos: estádios, partidas, competições e deslocamentos do futebol masculino e feminino, e o quiz da temporada.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "ATLAS1910: Atlas em Mapa e Atlas em Linha do Tempo do Corinthians",
+    title: "ATLAS1910 | O Corinthians em mapas",
     description:
-      "Do mapa de estádios, partidas e competições às histórias de personagens corinthianos documentadas no acervo.",
+      "Explore a história do Corinthians em mapas interativos: estádios, partidas, competições e deslocamentos do futebol masculino e feminino, e o quiz da temporada.",
     url: "/",
     images: [{ url: "/opengraph-image/", alt: "ATLAS1910 - História do Corinthians em mapas" }]
   }
@@ -68,7 +68,7 @@ export default function Home() {
     name: "ATLAS1910",
     url: siteUrl,
     description:
-      "Projeto dividido entre o Atlas em Mapa, com mapas e dados espaciais do Corinthians, e o Atlas em Linha do Tempo, com personagens, acontecimentos e fontes documentais.",
+      "Mapas e dados espaciais da história do Corinthians, no futebol masculino e feminino.",
     inLanguage: "pt-BR",
     publisher: {
       "@type": "Organization",
@@ -102,17 +102,16 @@ export default function Home() {
             />
           </div>
           <div className="hero-content">
-            <span className="eyebrow">Atlas em Mapa · Atlas em Linha do Tempo · Desde 1910</span>
+            <span className="eyebrow">Atlas em Mapa · Desde 1910</span>
             <h1 id="hero-title">
               O Corinthians visto em mapa
               <br />
               <span>e sob uma perspectiva espacial.</span>
             </h1>
             <p className="hero-copy">
-              O ATLAS1910 reúne duas formas de conhecer a história do Corinthians:
-              o Atlas em Mapa organiza mapas e dados espaciais; o Atlas
-              em Linha do Tempo apresenta personagens, acontecimentos e referências do
-              acervo.
+              O ATLAS1910 conta a história do Corinthians em mapas: estádios,
+              partidas, competições e deslocamentos do futebol masculino e
+              feminino.
             </p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/sccp-principal/" prefetch={false}>
@@ -121,14 +120,10 @@ export default function Home() {
               <a className="button button-brabas" href="/as-brabas/">
                 As Brabas
               </a>
-              <Link className="button" href="/enciclopedia/">
-                Explorar o Atlas em Linha do Tempo
-              </Link>
+              <a className="button" href="/quiz/temporada2026/">
+                Quiz da temporada
+              </a>
             </div>
-            <p className="hero-note">
-              O Atlas em Mapa é o mapa interativo; o Atlas em Linha do Tempo é a
-              enciclopédia documental e editorial do Corinthians.
-            </p>
           </div>
         </section>
 
@@ -170,20 +165,19 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="content-section" aria-labelledby="encyclopedia-title">
+        <section className="content-section" aria-labelledby="quiz-title">
           <div className="encyclopedia-home-feature">
             <div>
-              <span className="eyebrow">Atlas em Linha do Tempo · Memória corinthiana</span>
-              <h2 id="encyclopedia-title">Histórias e personagens do Corinthians</h2>
+              <span className="eyebrow">Temporada 2026</span>
+              <h2 id="quiz-title">Quiz da temporada</h2>
               <p>
-                Consulte perfis de jogadores, fundadores, dirigentes, torcedores
-                e outras figuras. Os artigos relacionam trajetórias e
-                acontecimentos a livros, páginas e registros identificados.
+                Conte a quais jogos do Corinthians você foi em 2026 e veja no mapa
+                a distância que percorreu.
               </p>
             </div>
-            <Link className="button button-primary" href="/enciclopedia/">
-              Entrar no Atlas em Linha do Tempo <span className="button-arrow" aria-hidden="true">↗</span>
-            </Link>
+            <a className="button button-primary" href="/quiz/temporada2026/">
+              Fazer o quiz <span className="button-arrow" aria-hidden="true">↗</span>
+            </a>
           </div>
         </section>
 
@@ -231,9 +225,6 @@ export default function Home() {
                 e referências associadas às feições. As páginas de cada camada
                 indicam seus dados e fontes disponíveis.
               </p>
-              <Link className="text-link" href="/acervo/">
-                Como navegar pelo acervo <span aria-hidden="true">→</span>
-              </Link>
             </div>
           </div>
         </section>

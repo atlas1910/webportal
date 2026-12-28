@@ -26,31 +26,31 @@ const specialGothic = Special_Gothic_Expanded_One({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "ATLAS1910 | Atlas em Mapa e em Linha do Tempo do Corinthians",
+    default: "ATLAS1910 | O Corinthians em mapas",
     template: "%s | ATLAS1910"
   },
   description:
-    "Explore o Corinthians em duas perspectivas: mapas e dados no Atlas em Mapa; personagens, acontecimentos e memória no Atlas em Linha do Tempo.",
+    "Explore a história do Corinthians em mapas interativos: estádios, partidas, competições e deslocamentos do futebol masculino e feminino, e o quiz da temporada.",
   applicationName: "ATLAS1910",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "pt_BR",
     siteName: "ATLAS1910",
-    title: "ATLAS1910 | Atlas em Mapa e em Linha do Tempo do Corinthians",
+    title: "ATLAS1910 | O Corinthians em mapas",
     description:
-      "Conheça os mapas do Corinthians no Atlas em Mapa e as histórias, personagens e fontes do Atlas em Linha do Tempo.",
+      "Explore a história do Corinthians em mapas interativos: estádios, partidas, competições e deslocamentos do futebol masculino e feminino, e o quiz da temporada.",
     url: "/",
     images: [{
       url: "/opengraph-image/",
-      alt: "ATLAS1910 - Atlas em Mapa e Atlas em Linha do Tempo do Corinthians"
+      alt: "ATLAS1910 - O Corinthians em mapas"
     }]
   },
   twitter: {
     card: "summary_large_image",
-    title: "ATLAS1910 | Atlas em Mapa e em Linha do Tempo do Corinthians",
+    title: "ATLAS1910 | O Corinthians em mapas",
     description:
-      "Explore o Atlas em Mapa e o Atlas em Linha do Tempo do Corinthians: mapas, personagens, partidas e memória do clube.",
+      "Explore a história do Corinthians em mapas interativos: estádios, partidas, competições e deslocamentos do futebol masculino e feminino, e o quiz da temporada.",
     images: ["/opengraph-image/"]
   },
   robots: { index: true, follow: true, "max-image-preview": "large" },

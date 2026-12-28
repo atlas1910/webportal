@@ -33,19 +33,16 @@ function getPerson(slug: string): Person | undefined {
   return encyclopedia.people.find((person) => person.slug === slug);
 }
 
+function sourceLabel(source: Person["sources"][number]) {
+  return source.author ? `${source.title} · ${source.author}` : source.title;
+}
+
 function isHomonymousProfile(person: Person) {
   return (personNameCounts.get(normalizePersonName(person.name)) ?? 0) > 1;
 }
 
 function sourceDisambiguator(person: Person) {
-  return person.source.author || person.source.title;
-}
-
-function pageLabels(person: Person) {
-  return person.pages
-    .map((page) => String(page))
-    .filter(Boolean)
-    .join(", ");
+  return person.sources[0].author || person.sources[0].title;
 }
 
 function isFootballRecordType(
@@ -270,8 +267,8 @@ export default async function PersonArticlePage({
           <span className="eyebrow">Atlas em Linha do Tempo · Personagem corinthiano</span>
           <h1>{person.name}</h1>
           <p className="encyclopedia-article-source">
-            Fonte do registro: {person.source.title}
-            {person.source.author ? ` · ${person.source.author}` : ""}
+            {person.sources.length > 1 ? "Fontes do registro" : "Fonte do registro"}:{" "}
+            {person.sources.map(sourceLabel).join("; ")}
           </p>
           {person.portrait && (
             <figure className="encyclopedia-profile-portrait">
@@ -331,10 +328,9 @@ export default async function PersonArticlePage({
               </dd>
             </div>
             <div>
-              <dt>Fonte principal deste perfil</dt>
+              <dt>{person.sources.length > 1 ? "Livros deste perfil" : "Fonte principal deste perfil"}</dt>
               <dd>
-                {person.source.title}
-                {person.source.author ? ` — ${person.source.author}` : ""}
+                {person.sources.map(sourceLabel).join("; ")}
               </dd>
             </div>
           </dl>
@@ -454,17 +450,11 @@ export default async function PersonArticlePage({
                             </summary>
                             <article>
                               {event.summary && <p>{event.summary}</p>}
-                              {event.pages && (
-                                <p className="encyclopedia-event-pages">
-                                  Páginas citadas: {event.pages}
-                                </p>
-                              )}
                               {event.uncertainty && (
                                 <p className="encyclopedia-event-uncertainty">
                                   Nota de conferência: {event.uncertainty}
                                 </p>
                               )}
-                              <small>Referência do acervo: {event.id}</small>
                               <Link
                                 className="encyclopedia-occurrence-link"
                                 href={occurrencePath(event)}
@@ -491,21 +481,14 @@ export default async function PersonArticlePage({
 
         <section className="encyclopedia-article-section" aria-labelledby="sources-title">
           <h2 id="sources-title">Fontes e referências</h2>
-          <div className="encyclopedia-source-card">
-            <h3>{person.source.title}</h3>
-            {person.source.author && <p>Autoria: {person.source.author}</p>}
-            <p>
-              Páginas associadas a este perfil no catálogo:{" "}
-              {pageLabels(person) || "não informadas"}.
-            </p>
-            <p>
-              Identificador de origem: {person.source.entityId}.
-            </p>
-          </div>
+          {person.sources.map((source) => (
+            <div className="encyclopedia-source-card" key={source.title}>
+              <h3>{source.title}</h3>
+              {source.author && <p>Autoria: {source.author}</p>}
+            </div>
+          ))}
           <p className="encyclopedia-source-method">
-            As páginas e eventos indicados são referências do catálogo digital.
-            A numeração segue a fonte original quando registrada e pode divergir
-            da numeração do arquivo digitalizado.
+            Os eventos indicados são referências do catálogo digital do acervo.
           </p>
         </section>
 

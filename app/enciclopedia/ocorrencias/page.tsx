@@ -168,13 +168,6 @@ export default function OccurrencesIndexPage() {
                         )}
                       </span>
                       <strong>{occurrence.title}</strong>
-                      <small>
-                        {occurrence.pages
-                          ? occurrence.pages.startsWith("PDF p. ")
-                            ? occurrence.pages
-                            : `Referência nas páginas ${occurrence.pages}`
-                          : `Registro ${occurrence.id}`}
-                      </small>
                       <span className="encyclopedia-occurrence-index-arrow" aria-hidden="true">
                         ↗
                       </span>

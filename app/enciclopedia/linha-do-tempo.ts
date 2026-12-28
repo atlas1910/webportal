@@ -62,11 +62,6 @@ export function formatConfidence(value: string) {
   }
 }
 
-function formatarPaginas(pages: string | null | undefined) {
-  if (!pages) return "página não informada";
-  return /p\.|pdf/i.test(pages) ? pages : `p. ${pages}`;
-}
-
 function paraFato(occurrence: OccurrenceRecord): Fato {
   const ano = anoDe(occurrence.date);
   return {
@@ -80,7 +75,7 @@ function paraFato(occurrence: OccurrenceRecord): Fato {
     categoria: categoriaDe(occurrence),
     lugar: lugarDe(occurrence),
     href: occurrencePath(occurrence),
-    fonte: [occurrence.sourceAuthor, occurrence.sourceTitle, formatarPaginas(occurrence.pages)]
+    fonte: [occurrence.sourceAuthor, occurrence.sourceTitle]
       .filter(Boolean)
       .join(", "),
     pessoas: occurrence.people.map(({ slug, name }) => ({ slug, nome: name }))

@@ -50,8 +50,8 @@ export default function EncyclopediaPage() {
     summary: person.summary,
     aliases: person.aliases,
     source: {
-      title: person.source.title,
-      author: person.source.author
+      title: person.sources.map((source) => source.title).join(" · "),
+      author: person.sources.length === 1 ? person.sources[0].author : null
     },
     portrait: person.portrait
       ? {
@@ -115,7 +115,7 @@ export default function EncyclopediaPage() {
           <p className="encyclopedia-lead">
             Uma enciclopédia corinthiana em construção: pesquise jogadores,
             fundadores, dirigentes, torcedores e outros personagens. Os perfis
-            conectam trajetórias e acontecimentos a livros, páginas e registros
+            conectam trajetórias e acontecimentos a livros e registros
             do acervo, com as fontes identificadas para consulta.
           </p>
         </header>
@@ -144,7 +144,7 @@ export default function EncyclopediaPage() {
           <p>
             Esta edição reúne as pessoas identificáveis nos catálogos dos livros.
             Quando ainda não há texto biográfico revisado, o artigo apresenta os
-            registros e as páginas de referência sem inventar uma trajetória.
+            registros e os livros de referência sem inventar uma trajetória.
             Entidades coletivas e registros cuja identidade não permite confirmar
             que se trata de uma pessoa não são apresentados como personagens.
             Registros de livros diferentes permanecem separados até que sua

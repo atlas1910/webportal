@@ -4,15 +4,13 @@ import Image from "next/image";
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <span>ATLAS1910 · Atlas em Mapa e Atlas em Linha do Tempo do Corinthians</span>
+      <span>ATLAS1910 · O Corinthians em mapas</span>
       <span>
         <Link href="/sccp-principal/" prefetch={false}>Atlas em Mapa</Link>
         {" · "}
-        <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
+        <a href="/as-brabas/">As Brabas</a>
         {" · "}
-        <Link href="/estadios/">Estádios</Link>
-        {" · "}
-        <Link href="/acervo/">Sobre o acervo</Link>
+        <a href="/quiz/temporada2026/">Quiz da temporada</a>
       </span>
       <nav className="atlas-social-links" aria-label="Redes sociais do ATLAS1910">
         <a

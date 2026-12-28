@@ -9,12 +9,20 @@ const enderecosCorrigidos = Object.entries(enderecosAntigos).flatMap(([pasta, tr
   }))
 );
 
+// Seções fora do ar por enquanto. Para voltar a mostrar, tire da lista e devolva os links do menu.
+const secoesOcultas = ["enciclopedia", "estadios", "acervo"].map((secao) => ({
+  source: `/${secao}/:resto*`,
+  destination: "/",
+  permanent: false
+}));
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   agentRules: false,
   trailingSlash: true,
   async redirects() {
     return [
+      ...secoesOcultas,
       ...enderecosCorrigidos,
       {
         source: "/index.html",

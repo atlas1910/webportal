@@ -15,14 +15,13 @@ export function SiteHeader() {
         />
         <span className="brand-word">
           <strong>ATLAS1910</strong>
-          <span>Atlas em Mapa · Atlas em Linha do Tempo</span>
+          <span>O Corinthians em mapas</span>
         </span>
       </Link>
       <nav className="header-nav" aria-label="Navegação principal">
         <Link href="/sccp-principal/" prefetch={false}>Atlas em Mapa</Link>
-        <Link href="/enciclopedia/">Atlas em Linha do Tempo</Link>
-        <Link href="/acervo/">O acervo</Link>
         <a href="/as-brabas/">As Brabas</a>
+        <a href="/quiz/temporada2026/">Quiz</a>
       </nav>
     </header>
   );

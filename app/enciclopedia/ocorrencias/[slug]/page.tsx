@@ -18,22 +18,6 @@ import "../../linha-do-tempo.css";
 import { Regua } from "../../Regua";
 import { isOccurrenceIndexable, occurrencePageTitle, serializeJsonLd } from "../../seo";
 
-const CONFERENCIAS: Record<string, { titulo: string; texto: string }> = {
-  confirmado: {
-    titulo: "Outra fonte confirma",
-    texto: "Uma fonte independente traz a mesma informação."
-  },
-  repetido: {
-    titulo: "Outra fonte diz o mesmo",
-    texto:
-      "Não sabemos se ela pesquisou por conta própria ou repetiu o mesmo material; por isso não conta como prova independente."
-  },
-  divergente: {
-    titulo: "As fontes não concordam",
-    texto: "Mantemos as duas versões até que um documento da época resolva a dúvida."
-  }
-};
-
 export function generateStaticParams() {
   return getOccurrences().map((occurrence) => ({
     slug: occurrenceSlug(occurrence)
@@ -107,7 +91,6 @@ export default async function OccurrenceArticlePage({
 
   const articleUrl = new URL(occurrencePath(occurrence), siteUrl).toString();
   const relatedOccurrences = getRelatedOccurrences(occurrence.id);
-  const { conferencia } = occurrence;
   const fato = getFato(occurrence.id);
   const estadio = fato.lugar ? getEstadioDoLugar(fato.lugar) : undefined;
   const { anterior, proximo } = getVizinhos(occurrence.id);
@@ -128,15 +111,7 @@ export default async function OccurrenceArticlePage({
       name: "Atlas em Linha do Tempo do Corinthians",
       url: new URL("/enciclopedia/", siteUrl).toString()
     },
-    citation: [
-      occurrence.sourceTitle,
-      occurrence.sourceAuthor,
-      occurrence.pages
-        ? occurrence.pages.startsWith("PDF p. ")
-          ? occurrence.pages
-          : `páginas ${occurrence.pages}`
-        : null
-    ]
+    citation: [occurrence.sourceTitle, occurrence.sourceAuthor]
       .filter(Boolean)
       .join(" — "),
     about: {
@@ -228,7 +203,6 @@ export default async function OccurrenceArticlePage({
                   {occurrence.type}
                 </span>
               )}
-              <span>Registro {occurrence.id}</span>
             </div>
           </header>
 
@@ -249,42 +223,6 @@ export default async function OccurrenceArticlePage({
                 )}
               </section>
 
-              {conferencia && (
-                <section
-                  className="encyclopedia-article-section encyclopedia-occurrence-evidence"
-                  aria-labelledby="occurrence-check-title"
-                >
-                  <span className="eyebrow">Conferência em outras fontes</span>
-                  <h2 id="occurrence-check-title">
-                    {CONFERENCIAS[conferencia.resultado].titulo}
-                  </h2>
-                  <p>{conferencia.fonte}</p>
-                  {conferencia.observacao && <p>{conferencia.observacao}</p>}
-                  <p>
-                    <small>
-                      {conferencia.alcance === "jogo" &&
-                        "Conferimos só o jogo, a data e o placar. "}
-                      {CONFERENCIAS[conferencia.resultado].texto}
-                    </small>
-                  </p>
-                  {conferencia.links.length > 0 && (
-                    <p>
-                      <small>
-                        Onde conferir:{" "}
-                        {conferencia.links.map((link, index) => (
-                          <span key={link.url}>
-                            {index > 0 && " · "}
-                            <a href={link.url} target="_blank" rel="noopener noreferrer">
-                              {link.nome}
-                            </a>
-                          </span>
-                        ))}
-                      </small>
-                    </p>
-                  )}
-                </section>
-              )}
-
               {occurrence.sourceEvidence &&
                 occurrence.sourceEvidence.length > 0 && (
                   <section
@@ -293,34 +231,20 @@ export default async function OccurrenceArticlePage({
                   >
                     <span className="eyebrow">Fonte primária</span>
                     <h2 id="occurrence-evidence-title">
-                      Referências e páginas consultadas
+                      Referências consultadas
                     </h2>
                     <ol>
-                      {occurrence.sourceEvidence.map((source, index) => {
-                        const pageReferences = [
-                          source.printedPages.length
-                            ? `página impressa ${source.printedPages.join(", ")}`
-                            : null,
-                          source.pdfPages.length
-                            ? `PDF p. ${source.pdfPages.join(", ")}`
-                            : null
-                        ].filter(Boolean);
-
-                        return (
-                          <li key={`${occurrence.id}-evidence-${index}`}>
-                            {source.citation && <strong>{source.citation}</strong>}
-                            {source.evidence && <p>{source.evidence}</p>}
-                            {pageReferences.length > 0 && (
-                              <small>{pageReferences.join(" · ")}</small>
-                            )}
-                            {source.uncertainty && (
-                              <p className="encyclopedia-occurrence-evidence-note">
-                                Observação: {source.uncertainty}
-                              </p>
-                            )}
-                          </li>
-                        );
-                      })}
+                      {occurrence.sourceEvidence.map((source, index) => (
+                        <li key={index}>
+                          {source.citation && <strong>{source.citation}</strong>}
+                          {source.evidence && <p>{source.evidence}</p>}
+                          {source.uncertainty && (
+                            <p className="encyclopedia-occurrence-evidence-note">
+                              Observação: {source.uncertainty}
+                            </p>
+                          )}
+                        </li>
+                      ))}
                     </ol>
                   </section>
                 )}
@@ -384,15 +308,7 @@ export default async function OccurrenceArticlePage({
                 {occurrence.sourceAuthor && (
                   <p>{occurrence.sourceAuthor}</p>
                 )}
-                {occurrence.pages && (
-                  <p className="encyclopedia-occurrence-source-pages">
-                    {occurrence.pages.startsWith("PDF p. ")
-                      ? occurrence.pages
-                      : `Páginas ${occurrence.pages}`}
-                  </p>
-                )}
                 <div className="encyclopedia-occurrence-source-note">
-                  <p>Identificador do registro: {occurrence.id}</p>
                   {occurrence.confidence && (
                     <p>
                       Conferência da extração:{" "}
